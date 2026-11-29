@@ -10,9 +10,9 @@
       "opponentName": "Ohio State",
       "source": "Big Ten",
       "sourceUrl": "https://bigten.org/sports/2026/9/10/FB_Availability_Reports.aspx",
-      "reportAt": "2026-11-28T01:00:00.000Z",
-      "checkedAt": "2026-11-28T14:31:20.983Z",
-      "final": false,
+      "reportAt": "2026-11-28T15:00:00.000Z",
+      "checkedAt": "2026-11-29T14:34:21.834Z",
+      "final": true,
       "players": [
         {
           "playerId": "5391402",
@@ -26,7 +26,7 @@
           "name": "Andrew Marsh",
           "position": "WR",
           "jersey": 3,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5079729",
@@ -40,14 +40,14 @@
           "name": "Blake Frazier",
           "position": "OL",
           "jersey": 77,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5152089",
           "name": "Brady Norton",
           "position": "OL",
           "jersey": 70,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5224470",
@@ -61,21 +61,21 @@
           "name": "Bryce Underwood",
           "position": "QB",
           "jersey": 19,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5156349",
           "name": "Jalen Hoffman",
           "position": "TE",
           "jersey": 42,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5209416",
           "name": "Jaylen Pile",
           "position": "WR",
           "jersey": 20,
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "playerId": "5214557",
@@ -89,14 +89,14 @@
           "name": "John Henry Daley",
           "position": "DE",
           "jersey": 90,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5079574",
           "name": "Jordan Marshall",
           "position": "RB",
           "jersey": 23,
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "playerId": "5199856",
@@ -113,18 +113,25 @@
           "status": "Out"
         },
         {
+          "playerId": "5141534",
+          "name": "Nate Marshall",
+          "position": "DE",
+          "jersey": 94,
+          "status": "Out"
+        },
+        {
           "playerId": "5141620",
           "name": "Nathaniel Owusu-Boateng",
           "position": "LB",
           "jersey": 12,
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "playerId": null,
           "name": "Rod Moore",
           "position": "S",
           "jersey": 1,
-          "status": "Questionable"
+          "status": "Available"
         }
       ]
     },
