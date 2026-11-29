@@ -1899,6 +1899,174 @@
           "responseSha256": "3af41acf7cbf62fd9766e0e6028ff1242ac23cfbb1b559f6cba31c12774efebb",
           "fetchedAt": "2026-11-22T21:04:40.899Z"
         }
+      },
+      {
+        "released": "2026-11-29",
+        "observedAt": "2026-11-29T21:03:38.611Z",
+        "kind": "weekly",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+        "publication": {
+          "precision": "observed",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+          "note": "Verified distributor observation; original AP release instant is not asserted."
+        },
+        "rows": [
+          {
+            "id": "61",
+            "team": "Georgia",
+            "rank": 1,
+            "record": "11-1"
+          },
+          {
+            "id": "254",
+            "team": "Utah",
+            "rank": 2,
+            "record": "12-0"
+          },
+          {
+            "id": "87",
+            "team": "Notre Dame",
+            "rank": 3,
+            "record": "11-1"
+          },
+          {
+            "id": "2390",
+            "team": "Miami",
+            "rank": 4,
+            "record": "11-1"
+          },
+          {
+            "id": "251",
+            "team": "Texas",
+            "rank": 5,
+            "record": "10-2"
+          },
+          {
+            "id": "2633",
+            "team": "Tennessee",
+            "rank": 6,
+            "record": "10-2"
+          },
+          {
+            "id": "154",
+            "team": "Wake Forest",
+            "rank": 7,
+            "record": "11-1"
+          },
+          {
+            "id": "2641",
+            "team": "Texas Tech",
+            "rank": 8,
+            "record": "11-1"
+          },
+          {
+            "id": "252",
+            "team": "BYU",
+            "rank": 9,
+            "record": "10-2"
+          },
+          {
+            "id": "84",
+            "team": "Indiana",
+            "rank": 10,
+            "record": "10-2"
+          },
+          {
+            "id": "2294",
+            "team": "Iowa",
+            "rank": 11,
+            "record": "10-2"
+          },
+          {
+            "id": "30",
+            "team": "USC",
+            "rank": 12,
+            "record": "9-3"
+          },
+          {
+            "id": "333",
+            "team": "Alabama",
+            "rank": 13,
+            "record": "9-3"
+          },
+          {
+            "id": "12",
+            "team": "Arizona",
+            "rank": 14,
+            "record": "9-3"
+          },
+          {
+            "id": "26",
+            "team": "UCLA",
+            "rank": 15,
+            "record": "10-2"
+          },
+          {
+            "id": "248",
+            "team": "Houston",
+            "rank": 16,
+            "record": "9-3"
+          },
+          {
+            "id": "201",
+            "team": "Oklahoma",
+            "rank": 17,
+            "record": "8-4"
+          },
+          {
+            "id": "57",
+            "team": "Florida",
+            "rank": 18,
+            "record": "8-4"
+          },
+          {
+            "id": "264",
+            "team": "Washington",
+            "rank": 19,
+            "record": "8-4"
+          },
+          {
+            "id": "194",
+            "team": "Ohio State",
+            "rank": 20,
+            "record": "8-4"
+          },
+          {
+            "id": "2483",
+            "team": "Oregon",
+            "rank": 21,
+            "record": "8-4"
+          },
+          {
+            "id": "2335",
+            "team": "Liberty",
+            "rank": 22,
+            "record": "11-1"
+          },
+          {
+            "id": "68",
+            "team": "Boise State",
+            "rank": 23,
+            "record": "10-2"
+          },
+          {
+            "id": "145",
+            "team": "Ole Miss",
+            "rank": 24,
+            "record": "8-4"
+          },
+          {
+            "id": "2",
+            "team": "Auburn",
+            "rank": 25,
+            "record": "8-4"
+          }
+        ],
+        "provenance": {
+          "provider": "ESPN AP Top 25 distributor",
+          "responseSha256": "92f69884d21f2d59a273ea6b182c4548e41e1320cda85ecc9b27e7ad662b4e3a",
+          "fetchedAt": "2026-11-29T21:03:38.611Z"
+        }
       }
     ],
     "cfp": [
@@ -2613,6 +2781,152 @@
             "rank": 25
           }
         ]
+      },
+      {
+        "week": 13,
+        "released": "2026-11-29",
+        "releaseDateBasis": "observed",
+        "gamesThrough": null,
+        "observedAt": "2026-11-29T21:03:38.876Z",
+        "kind": "weekly",
+        "url": "https://www.afca.com/polls/",
+        "publication": {
+          "precision": "observed",
+          "sourceUrl": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular&week=14"
+        },
+        "provenance": {
+          "provider": "CollegeFootballData",
+          "providerWeek": 14,
+          "providerSeasonType": "regular",
+          "responseSha256": "6082505e4101272c07f0adccbe158cdce7a04a856b27f60a98082d3462432435"
+        },
+        "rows": [
+          {
+            "id": "61",
+            "team": "Georgia",
+            "rank": 1
+          },
+          {
+            "id": "254",
+            "team": "Utah",
+            "rank": 2
+          },
+          {
+            "id": "87",
+            "team": "Notre Dame",
+            "rank": 3
+          },
+          {
+            "id": "2390",
+            "team": "Miami",
+            "rank": 4
+          },
+          {
+            "id": "251",
+            "team": "Texas",
+            "rank": 5
+          },
+          {
+            "id": "2633",
+            "team": "Tennessee",
+            "rank": 6
+          },
+          {
+            "id": "154",
+            "team": "Wake Forest",
+            "rank": 7
+          },
+          {
+            "id": "2641",
+            "team": "Texas Tech",
+            "rank": 8
+          },
+          {
+            "id": "84",
+            "team": "Indiana",
+            "rank": 9
+          },
+          {
+            "id": "252",
+            "team": "BYU",
+            "rank": 10
+          },
+          {
+            "id": "2294",
+            "team": "Iowa",
+            "rank": 11
+          },
+          {
+            "id": "30",
+            "team": "USC",
+            "rank": 12
+          },
+          {
+            "id": "333",
+            "team": "Alabama",
+            "rank": 13
+          },
+          {
+            "id": "26",
+            "team": "UCLA",
+            "rank": 14
+          },
+          {
+            "id": "12",
+            "team": "Arizona",
+            "rank": 15
+          },
+          {
+            "id": "248",
+            "team": "Houston",
+            "rank": 16
+          },
+          {
+            "id": "145",
+            "team": "Ole Miss",
+            "rank": 17
+          },
+          {
+            "id": "201",
+            "team": "Oklahoma",
+            "rank": 18
+          },
+          {
+            "id": "57",
+            "team": "Florida",
+            "rank": 19
+          },
+          {
+            "id": "194",
+            "team": "Ohio State",
+            "rank": 20
+          },
+          {
+            "id": "2483",
+            "team": "Oregon",
+            "rank": 21
+          },
+          {
+            "id": "264",
+            "team": "Washington",
+            "rank": 22
+          },
+          {
+            "id": "68",
+            "team": "Boise State",
+            "rank": 23
+          },
+          {
+            "id": "96",
+            "team": "Kentucky",
+            "rank": 24
+          },
+          {
+            "id": "2",
+            "team": "Auburn",
+            "rank": 25
+          }
+        ]
       }
     ]
   },
@@ -2723,6 +3037,16 @@
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
           "note": "Verified distributor observation; original AP release instant is not asserted."
         }
+      },
+      {
+        "released": "2026-11-29",
+        "kind": "weekly",
+        "observedAt": "2026-11-29T21:03:38.611Z",
+        "publication": {
+          "precision": "observed",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+          "note": "Verified distributor observation; original AP release instant is not asserted."
+        }
       }
     ],
     "cfp": [
@@ -2769,6 +3093,17 @@
           "precision": "observed",
           "sourceUrl": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular&week=13"
         }
+      },
+      {
+        "released": "2026-11-29",
+        "releaseDateBasis": "observed",
+        "kind": "weekly",
+        "week": 13,
+        "observedAt": "2026-11-29T21:03:38.876Z",
+        "publication": {
+          "precision": "observed",
+          "sourceUrl": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular&week=14"
+        }
       }
     ]
   },
@@ -2809,6 +3144,16 @@
       "provider": "College Football Playoff",
       "url": "https://collegefootballplayoff.com/rankings",
       "sha256": "a137ab1ec368b53f9d960e276ca6e1902bc4d87b41ba671fb5d9521436997aa6"
+    },
+    {
+      "provider": "ESPN AP Top 25 distributor",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+      "sha256": "92f69884d21f2d59a273ea6b182c4548e41e1320cda85ecc9b27e7ad662b4e3a"
+    },
+    {
+      "provider": "CollegeFootballData",
+      "url": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular&week=14",
+      "sha256": "6082505e4101272c07f0adccbe158cdce7a04a856b27f60a98082d3462432435"
     }
   ]
 }
