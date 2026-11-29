@@ -4397,6 +4397,845 @@
           "sor": 0
         }
       ]
+    },
+    {
+      "week": 13,
+      "gamesThrough": "2026-11-28",
+      "released": "2026-11-29",
+      "asOf": "2026-11-29T14:30:44.262Z",
+      "modelId": "division-sor-v2",
+      "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+      "publicationHash": "a71b2a88d38a5042ef7d08b789617fd6e7b9563ab2b9334bc487d520e3f0738d",
+      "rows": [
+        {
+          "team": "Utah",
+          "rank": 1,
+          "record": "12–0",
+          "sor": 4.63172496545745
+        },
+        {
+          "team": "Georgia",
+          "rank": 2,
+          "record": "11–1",
+          "sor": 3.620139704487672
+        },
+        {
+          "team": "Texas",
+          "rank": 3,
+          "record": "10–2",
+          "sor": 3.387055712453421
+        },
+        {
+          "team": "Miami",
+          "rank": 4,
+          "record": "11–1",
+          "sor": 3.313046581205973
+        },
+        {
+          "team": "Notre Dame",
+          "rank": 5,
+          "record": "11–1",
+          "sor": 3.1035444838173563
+        },
+        {
+          "team": "Texas Tech",
+          "rank": 6,
+          "record": "11–1",
+          "sor": 3.0983407765874835
+        },
+        {
+          "team": "Wake Forest",
+          "rank": 7,
+          "record": "11–1",
+          "sor": 2.673119403062048
+        },
+        {
+          "team": "Tennessee",
+          "rank": 8,
+          "record": "10–2",
+          "sor": 2.418315100375394
+        },
+        {
+          "team": "BYU",
+          "rank": 9,
+          "record": "10–2",
+          "sor": 2.3403781525454765
+        },
+        {
+          "team": "Iowa",
+          "rank": 10,
+          "record": "10–2",
+          "sor": 2.016475186490899
+        },
+        {
+          "team": "Indiana",
+          "rank": 11,
+          "record": "10–2",
+          "sor": 1.8454690991395892
+        },
+        {
+          "team": "Alabama",
+          "rank": 12,
+          "record": "9–3",
+          "sor": 1.8423723951630404
+        },
+        {
+          "team": "UCLA",
+          "rank": 13,
+          "record": "10–2",
+          "sor": 1.8240595181748842
+        },
+        {
+          "team": "Houston",
+          "rank": 14,
+          "record": "9–3",
+          "sor": 1.7643284131649986
+        },
+        {
+          "team": "USC",
+          "rank": 15,
+          "record": "9–3",
+          "sor": 1.7634401827117503
+        },
+        {
+          "team": "Oklahoma",
+          "rank": 16,
+          "record": "8–4",
+          "sor": 1.709443616694014
+        },
+        {
+          "team": "Florida",
+          "rank": 17,
+          "record": "8–4",
+          "sor": 1.681107125946315
+        },
+        {
+          "team": "UTSA",
+          "rank": 18,
+          "record": "10–2",
+          "sor": 1.641537113647854
+        },
+        {
+          "team": "Ole Miss",
+          "rank": 19,
+          "record": "8–4",
+          "sor": 1.5095057187550938
+        },
+        {
+          "team": "Boise State",
+          "rank": 20,
+          "record": "10–2",
+          "sor": 1.4684513721681378
+        },
+        {
+          "team": "Kentucky",
+          "rank": 21,
+          "record": "8–4",
+          "sor": 1.404479589203501
+        },
+        {
+          "team": "Arizona",
+          "rank": 22,
+          "record": "9–3",
+          "sor": 1.3899342506045977
+        },
+        {
+          "team": "Auburn",
+          "rank": 23,
+          "record": "8–4",
+          "sor": 1.3782226386122574
+        },
+        {
+          "team": "Oregon",
+          "rank": 24,
+          "record": "8–4",
+          "sor": 1.3494708421408814
+        },
+        {
+          "team": "Ohio State",
+          "rank": 25,
+          "record": "8–4",
+          "sor": 1.2816772744384541
+        },
+        {
+          "team": "New Mexico",
+          "rank": 26,
+          "record": "10–2",
+          "sor": 1.2024074089169332
+        },
+        {
+          "team": "LSU",
+          "rank": 27,
+          "record": "7–5",
+          "sor": 1.02906786524739
+        },
+        {
+          "team": "North Dakota State",
+          "rank": 28,
+          "record": "10–2",
+          "sor": 0.9996404223358918
+        },
+        {
+          "team": "Liberty",
+          "rank": 29,
+          "record": "11–1",
+          "sor": 0.9887453939956506
+        },
+        {
+          "team": "Oklahoma State",
+          "rank": 30,
+          "record": "8–4",
+          "sor": 0.9121414151070286
+        },
+        {
+          "team": "Washington",
+          "rank": 31,
+          "record": "8–4",
+          "sor": 0.904989886289217
+        },
+        {
+          "team": "Louisville",
+          "rank": 32,
+          "record": "8–4",
+          "sor": 0.8619085545014091
+        },
+        {
+          "team": "Wisconsin",
+          "rank": 33,
+          "record": "8–4",
+          "sor": 0.8353004430519086
+        },
+        {
+          "team": "Missouri",
+          "rank": 34,
+          "record": "7–5",
+          "sor": 0.7710727203335442
+        },
+        {
+          "team": "Clemson",
+          "rank": 35,
+          "record": "8–4",
+          "sor": 0.7189203076937868
+        },
+        {
+          "team": "Toledo",
+          "rank": 36,
+          "record": "10–2",
+          "sor": 0.7172617460589783
+        },
+        {
+          "team": "Louisiana Tech",
+          "rank": 37,
+          "record": "9–3",
+          "sor": 0.6662315753392917
+        },
+        {
+          "team": "North Texas",
+          "rank": 38,
+          "record": "8–4",
+          "sor": 0.6234740926683291
+        },
+        {
+          "team": "Air Force",
+          "rank": 39,
+          "record": "9–3",
+          "sor": 0.6229943187640271
+        },
+        {
+          "team": "James Madison",
+          "rank": 40,
+          "record": "9–3",
+          "sor": 0.5394110804843057
+        },
+        {
+          "team": "Stanford",
+          "rank": 41,
+          "record": "7–5",
+          "sor": 0.5361436326477839
+        },
+        {
+          "team": "Florida Atlantic",
+          "rank": 42,
+          "record": "8–4",
+          "sor": 0.49287970187971925
+        },
+        {
+          "team": "Duke",
+          "rank": 43,
+          "record": "7–5",
+          "sor": 0.4884266495551632
+        },
+        {
+          "team": "Buffalo",
+          "rank": 44,
+          "record": "9–3",
+          "sor": 0.4752469418836023
+        },
+        {
+          "team": "Northwestern",
+          "rank": 45,
+          "record": "7–5",
+          "sor": 0.47187629138507914
+        },
+        {
+          "team": "South Carolina",
+          "rank": 46,
+          "record": "6–6",
+          "sor": 0.44493466741589205
+        },
+        {
+          "team": "UNLV",
+          "rank": 47,
+          "record": "8–4",
+          "sor": 0.4427513548597753
+        },
+        {
+          "team": "Georgia Southern",
+          "rank": 48,
+          "record": "8–4",
+          "sor": 0.43949717549634393
+        },
+        {
+          "team": "Cincinnati",
+          "rank": 49,
+          "record": "6–6",
+          "sor": 0.4385893896837725
+        },
+        {
+          "team": "Nebraska",
+          "rank": 50,
+          "record": "7–5",
+          "sor": 0.43633375031827437
+        },
+        {
+          "team": "Jacksonville State",
+          "rank": 51,
+          "record": "9–3",
+          "sor": 0.409747306484862
+        },
+        {
+          "team": "Louisiana",
+          "rank": 52,
+          "record": "9–3",
+          "sor": 0.40352902811231883
+        },
+        {
+          "team": "Michigan",
+          "rank": 53,
+          "record": "6–6",
+          "sor": 0.40039648754146007
+        },
+        {
+          "team": "Penn State",
+          "rank": 54,
+          "record": "7–5",
+          "sor": 0.38847703300537295
+        },
+        {
+          "team": "Texas State",
+          "rank": 55,
+          "record": "7–5",
+          "sor": 0.38750765293107736
+        },
+        {
+          "team": "Baylor",
+          "rank": 56,
+          "record": "6–6",
+          "sor": 0.3845188283717413
+        },
+        {
+          "team": "Western Michigan",
+          "rank": 57,
+          "record": "8–4",
+          "sor": 0.3747785539851695
+        },
+        {
+          "team": "Iowa State",
+          "rank": 58,
+          "record": "6–6",
+          "sor": 0.3487966264041118
+        },
+        {
+          "team": "SMU",
+          "rank": 59,
+          "record": "7–5",
+          "sor": 0.3460821050249746
+        },
+        {
+          "team": "Memphis",
+          "rank": 60,
+          "record": "8–4",
+          "sor": 0.3376849732350358
+        },
+        {
+          "team": "Miami (OH)",
+          "rank": 61,
+          "record": "8–4",
+          "sor": 0.3370504912037778
+        },
+        {
+          "team": "North Carolina",
+          "rank": 62,
+          "record": "6–6",
+          "sor": 0.31405688669697335
+        },
+        {
+          "team": "Minnesota",
+          "rank": 63,
+          "record": "6–6",
+          "sor": 0.30273300019684524
+        },
+        {
+          "team": "Oregon State",
+          "rank": 64,
+          "record": "7–5",
+          "sor": 0.30261793300708034
+        },
+        {
+          "team": "Illinois",
+          "rank": 65,
+          "record": "6–6",
+          "sor": 0.26325259028537057
+        },
+        {
+          "team": "Ohio",
+          "rank": 66,
+          "record": "8–4",
+          "sor": 0.24076777240696165
+        },
+        {
+          "team": "Virginia",
+          "rank": 67,
+          "record": "7–5",
+          "sor": 0.23769477269310385
+        },
+        {
+          "team": "Mississippi State",
+          "rank": 68,
+          "record": "5–7",
+          "sor": 0.21374471747628687
+        },
+        {
+          "team": "Colorado",
+          "rank": 69,
+          "record": "5–7",
+          "sor": 0.2017200304234838
+        },
+        {
+          "team": "Arizona State",
+          "rank": 70,
+          "record": "6–6",
+          "sor": 0.18827563590825477
+        },
+        {
+          "team": "UCF",
+          "rank": 71,
+          "record": "6–6",
+          "sor": 0.1851010824468094
+        },
+        {
+          "team": "Tulsa",
+          "rank": 72,
+          "record": "7–5",
+          "sor": 0.1750492754127847
+        },
+        {
+          "team": "South Alabama",
+          "rank": 73,
+          "record": "7–5",
+          "sor": 0.15555479527508634
+        },
+        {
+          "team": "West Virginia",
+          "rank": 74,
+          "record": "5–7",
+          "sor": 0.14230942618651965
+        },
+        {
+          "team": "San Diego State",
+          "rank": 75,
+          "record": "6–6",
+          "sor": 0.14090334822338532
+        },
+        {
+          "team": "Army",
+          "rank": 76,
+          "record": "6–5",
+          "sor": 0.13135847849583793
+        },
+        {
+          "team": "Wyoming",
+          "rank": 77,
+          "record": "7–5",
+          "sor": 0.12761066915502423
+        },
+        {
+          "team": "South Florida",
+          "rank": 78,
+          "record": "7–5",
+          "sor": 0.12207443444602684
+        },
+        {
+          "team": "Arkansas",
+          "rank": 79,
+          "record": "4–8",
+          "sor": 0.11983435874019562
+        },
+        {
+          "team": "Pittsburgh",
+          "rank": 80,
+          "record": "6–6",
+          "sor": 0.11037872322836592
+        },
+        {
+          "team": "Fresno State",
+          "rank": 81,
+          "record": "6–6",
+          "sor": 0.11024504671401789
+        },
+        {
+          "team": "UConn",
+          "rank": 82,
+          "record": "7–5",
+          "sor": 0.10829801312671326
+        },
+        {
+          "team": "Tulane",
+          "rank": 83,
+          "record": "6–6",
+          "sor": 0.10725876327511467
+        },
+        {
+          "team": "East Carolina",
+          "rank": 84,
+          "record": "7–5",
+          "sor": 0.1045624298670382
+        },
+        {
+          "team": "Virginia Tech",
+          "rank": 85,
+          "record": "6–6",
+          "sor": 0.09843325653852653
+        },
+        {
+          "team": "TCU",
+          "rank": 86,
+          "record": "5–7",
+          "sor": 0.09450854721823022
+        },
+        {
+          "team": "Vanderbilt",
+          "rank": 87,
+          "record": "4–8",
+          "sor": 0.09233446218050084
+        },
+        {
+          "team": "Florida State",
+          "rank": 88,
+          "record": "5–7",
+          "sor": 0.08983623667029565
+        },
+        {
+          "team": "Syracuse",
+          "rank": 89,
+          "record": "5–7",
+          "sor": 0.08713056072427543
+        },
+        {
+          "team": "Navy",
+          "rank": 90,
+          "record": "5–6",
+          "sor": 0.08708989262194372
+        },
+        {
+          "team": "Michigan State",
+          "rank": 91,
+          "record": "4–8",
+          "sor": 0.08564498012557116
+        },
+        {
+          "team": "App State",
+          "rank": 92,
+          "record": "7–5",
+          "sor": 0.0849205962906005
+        },
+        {
+          "team": "Texas A&M",
+          "rank": 93,
+          "record": "4–8",
+          "sor": 0.08294783092481416
+        },
+        {
+          "team": "Marshall",
+          "rank": 94,
+          "record": "7–5",
+          "sor": 0.08210731409041874
+        },
+        {
+          "team": "UAB",
+          "rank": 95,
+          "record": "6–6",
+          "sor": 0.07479305821315303
+        },
+        {
+          "team": "Central Michigan",
+          "rank": 96,
+          "record": "6–6",
+          "sor": 0.07197341550128282
+        },
+        {
+          "team": "NC State",
+          "rank": 97,
+          "record": "5–7",
+          "sor": 0.0655586131272993
+        },
+        {
+          "team": "Utah State",
+          "rank": 98,
+          "record": "5–7",
+          "sor": 0.06306167337614281
+        },
+        {
+          "team": "Middle Tennessee",
+          "rank": 99,
+          "record": "7–5",
+          "sor": 0.05872169365776174
+        },
+        {
+          "team": "Boston College",
+          "rank": 100,
+          "record": "5–7",
+          "sor": 0.05601931921175897
+        },
+        {
+          "team": "California",
+          "rank": 101,
+          "record": "4–8",
+          "sor": 0.0321565474397566
+        },
+        {
+          "team": "Kansas",
+          "rank": 102,
+          "record": "4–8",
+          "sor": 0.03166266679241748
+        },
+        {
+          "team": "Delaware",
+          "rank": 103,
+          "record": "6–6",
+          "sor": 0.026408790459772343
+        },
+        {
+          "team": "Purdue",
+          "rank": 104,
+          "record": "3–9",
+          "sor": 0.024801986637570113
+        },
+        {
+          "team": "Kennesaw State",
+          "rank": 105,
+          "record": "6–6",
+          "sor": 0.023273507382814324
+        },
+        {
+          "team": "Maryland",
+          "rank": 106,
+          "record": "4–8",
+          "sor": 0.02163273399659692
+        },
+        {
+          "team": "Kansas State",
+          "rank": 107,
+          "record": "4–8",
+          "sor": 0.01893812850674111
+        },
+        {
+          "team": "Nevada",
+          "rank": 108,
+          "record": "5–7",
+          "sor": 0.016816791474980435
+        },
+        {
+          "team": "Georgia Tech",
+          "rank": 109,
+          "record": "3–9",
+          "sor": 0.01434110713166779
+        },
+        {
+          "team": "Florida International",
+          "rank": 110,
+          "record": "5–7",
+          "sor": 0.009307266994613365
+        },
+        {
+          "team": "Massachusetts",
+          "rank": 111,
+          "record": "6–6",
+          "sor": 0.00860698099898691
+        },
+        {
+          "team": "Eastern Michigan",
+          "rank": 112,
+          "record": "5–7",
+          "sor": 0.008377896362170605
+        },
+        {
+          "team": "Georgia State",
+          "rank": 113,
+          "record": "5–7",
+          "sor": 0.008175416321192452
+        },
+        {
+          "team": "Arkansas State",
+          "rank": 114,
+          "record": "5–7",
+          "sor": 0.007336799441271209
+        },
+        {
+          "team": "San José State",
+          "rank": 115,
+          "record": "5–8",
+          "sor": 0.006817375542488923
+        },
+        {
+          "team": "Colorado State",
+          "rank": 116,
+          "record": "3–9",
+          "sor": 0.006419707467305709
+        },
+        {
+          "team": "Coastal Carolina",
+          "rank": 117,
+          "record": "4–8",
+          "sor": 0.004110512811696043
+        },
+        {
+          "team": "Rutgers",
+          "rank": 118,
+          "record": "3–9",
+          "sor": 0.003218796876039265
+        },
+        {
+          "team": "Washington State",
+          "rank": 119,
+          "record": "3–9",
+          "sor": 0.003163073526448252
+        },
+        {
+          "team": "Southern Miss",
+          "rank": 120,
+          "record": "4–8",
+          "sor": 0.0026752102658135946
+        },
+        {
+          "team": "Troy",
+          "rank": 121,
+          "record": "4–8",
+          "sor": 0.0023560202057807417
+        },
+        {
+          "team": "Hawai'i",
+          "rank": 122,
+          "record": "4–8",
+          "sor": 0.0018072572331010125
+        },
+        {
+          "team": "Western Kentucky",
+          "rank": 123,
+          "record": "4–8",
+          "sor": 0.0016382225996564618
+        },
+        {
+          "team": "Missouri State",
+          "rank": 124,
+          "record": "4–8",
+          "sor": 0.0006979937504019148
+        },
+        {
+          "team": "Ball State",
+          "rank": 125,
+          "record": "3–9",
+          "sor": 0.000530232020325146
+        },
+        {
+          "team": "Bowling Green",
+          "rank": 126,
+          "record": "3–9",
+          "sor": 0.0005138467851343281
+        },
+        {
+          "team": "Old Dominion",
+          "rank": 127,
+          "record": "3–9",
+          "sor": 0.00040489320755192067
+        },
+        {
+          "team": "Rice",
+          "rank": 128,
+          "record": "2–10",
+          "sor": 0.00022420794009053054
+        },
+        {
+          "team": "Temple",
+          "rank": 129,
+          "record": "3–9",
+          "sor": 0.00016885501270085015
+        },
+        {
+          "team": "Kent State",
+          "rank": 130,
+          "record": "3–9",
+          "sor": 0.00010906463101180658
+        },
+        {
+          "team": "Akron",
+          "rank": 131,
+          "record": "2–10",
+          "sor": 0.00007275449820911338
+        },
+        {
+          "team": "New Mexico State",
+          "rank": 132,
+          "record": "3–9",
+          "sor": 0.00006270272267537661
+        },
+        {
+          "team": "UL Monroe",
+          "rank": 133,
+          "record": "2–10",
+          "sor": 0.00004247527049262354
+        },
+        {
+          "team": "Sacramento State",
+          "rank": 134,
+          "record": "2–10",
+          "sor": 0.000002501627470839153
+        },
+        {
+          "team": "Northern Illinois",
+          "rank": 135,
+          "record": "1–11",
+          "sor": 7.002982702215925e-7
+        },
+        {
+          "team": "Charlotte",
+          "rank": 136,
+          "record": "1–11",
+          "sor": 5.092849391792258e-7
+        },
+        {
+          "team": "UTEP",
+          "rank": 137,
+          "record": "1–11",
+          "sor": 2.0752835933467718e-7
+        },
+        {
+          "team": "Sam Houston",
+          "rank": 138,
+          "record": "1–11",
+          "sor": 2.547554049871542e-8
+        }
+      ]
     }
   ],
   "polls": {

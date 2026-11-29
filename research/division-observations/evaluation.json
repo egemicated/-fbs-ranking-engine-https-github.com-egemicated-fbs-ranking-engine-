@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-27T14:35:19.260Z",
+  "asOf": "2026-11-29T14:30:44.262Z",
   "season": 2026,
-  "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+  "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
   "selectionRule": "First eligible immutable seven-day-window forecast per model/game; no selection by eventual outcome",
-  "observationsRead": 15,
+  "observationsRead": 16,
   "eligibleForecasts": 206,
-  "pending": 66,
+  "pending": 0,
   "excluded": [
     {
       "gameId": "401856887",
@@ -51,34 +51,74 @@
     {
       "gameId": "401862836",
       "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856757",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856758",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856760",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856761",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856764",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401856765",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401858312",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401858316",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401858538",
+      "reason": "rescheduled-outside-seven-day-window"
+    },
+    {
+      "gameId": "401858541",
+      "reason": "rescheduled-outside-seven-day-window"
     }
   ],
   "scoresByModel": {
     "division-sor-v2": {
       "overall": {
-        "games": 129,
+        "games": 185,
         "candidate": {
-          "logLoss": 0.5609568357561778,
-          "brier": 0.19029301208401098,
-          "accuracy": 0.7286821705426356
+          "logLoss": 0.556327392499575,
+          "brier": 0.18652423590444242,
+          "accuracy": 0.7243243243243244
         },
         "control": {
-          "logLoss": 0.5742594129794424,
-          "brier": 0.1953663409858516,
-          "accuracy": 0.7364341085271318
+          "logLoss": 0.568948931233823,
+          "brier": 0.19161310119091576,
+          "accuracy": 0.7351351351351352
         }
       },
       "fbsVsFbs": {
-        "games": 125,
+        "games": 181,
         "candidate": {
-          "logLoss": 0.5778301143786119,
-          "brier": 0.19630599835740078,
-          "accuracy": 0.72
+          "logLoss": 0.5678779010895078,
+          "brier": 0.19059356286275983,
+          "accuracy": 0.7182320441988951
         },
         "control": {
-          "logLoss": 0.5851426873848937,
-          "brier": 0.1996042217567557,
-          "accuracy": 0.728
+          "logLoss": 0.5763476460056404,
+          "brier": 0.1944568699046355,
+          "accuracy": 0.7292817679558011
         }
       },
       "fbsVsFcs": {
@@ -118,7 +158,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T22:30:00.000Z"
     },
     {
@@ -142,7 +182,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:00:00.000Z"
     },
     {
@@ -166,7 +206,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -190,7 +230,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T03:15:00.000Z"
     },
     {
@@ -214,7 +254,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -238,7 +278,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T19:00:00.000Z"
     },
     {
@@ -262,7 +302,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T02:30:00.000Z"
     },
     {
@@ -286,7 +326,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T03:30:00.000Z"
     },
     {
@@ -310,7 +350,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:45:00.000Z"
     },
     {
@@ -334,7 +374,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -358,7 +398,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T23:15:00.000Z"
     },
     {
@@ -382,7 +422,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:30:00.000Z"
     },
     {
@@ -406,7 +446,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T21:15:00.000Z"
     },
     {
@@ -430,7 +470,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:00:00.000Z"
     },
     {
@@ -454,7 +494,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:45:00.000Z"
     },
     {
@@ -478,7 +518,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T00:00:00.000Z"
     },
     {
@@ -502,7 +542,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -526,7 +566,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -550,7 +590,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -574,7 +614,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:30:00.000Z"
     },
     {
@@ -598,7 +638,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:00:00.000Z"
     },
     {
@@ -622,7 +662,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:30:00.000Z"
     },
     {
@@ -646,7 +686,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -670,7 +710,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -694,7 +734,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -718,7 +758,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:30:00.000Z"
     },
     {
@@ -742,7 +782,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -766,7 +806,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T22:30:00.000Z"
     },
     {
@@ -790,7 +830,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -814,7 +854,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -838,7 +878,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:00:00.000Z"
     },
     {
@@ -862,7 +902,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:30:00.000Z"
     },
     {
@@ -886,7 +926,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T02:00:00.000Z"
     },
     {
@@ -910,7 +950,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T23:00:00.000Z"
     },
     {
@@ -934,7 +974,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T02:30:00.000Z"
     },
     {
@@ -958,7 +998,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T21:00:00.000Z"
     },
     {
@@ -982,7 +1022,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T03:30:00.000Z"
     },
     {
@@ -1006,7 +1046,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T17:00:00.000Z"
     },
     {
@@ -1030,7 +1070,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-13T01:00:00.000Z"
     },
     {
@@ -1054,7 +1094,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T18:00:00.000Z"
     },
     {
@@ -1078,7 +1118,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:15:00.000Z"
     },
     {
@@ -1102,7 +1142,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T02:00:00.000Z"
     },
     {
@@ -1126,7 +1166,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T21:30:00.000Z"
     },
     {
@@ -1150,7 +1190,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T18:00:00.000Z"
     },
     {
@@ -1174,7 +1214,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -1198,7 +1238,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T04:00:00.000Z"
     },
     {
@@ -1222,7 +1262,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:00:00.000Z"
     },
     {
@@ -1246,7 +1286,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:30:00.000Z"
     },
     {
@@ -1270,7 +1310,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T03:00:00.000Z"
     },
     {
@@ -1294,7 +1334,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-11T00:00:00.000Z"
     },
     {
@@ -1318,7 +1358,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-11T00:00:00.000Z"
     },
     {
@@ -1342,7 +1382,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-11T01:00:00.000Z"
     },
     {
@@ -1366,7 +1406,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-12T00:30:00.000Z"
     },
     {
@@ -1390,7 +1430,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-12T00:30:00.000Z"
     },
     {
@@ -1414,7 +1454,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-12T00:30:00.000Z"
     },
     {
@@ -1438,7 +1478,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T23:00:00.000Z"
     },
     {
@@ -1462,7 +1502,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T18:00:00.000Z"
     },
     {
@@ -1486,7 +1526,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -1510,7 +1550,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-13T02:00:00.000Z"
     },
     {
@@ -1534,7 +1574,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -1558,7 +1598,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T19:00:00.000Z"
     },
     {
@@ -1582,7 +1622,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:00:00.000Z"
     },
     {
@@ -1606,7 +1646,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:00:00.000Z"
     },
     {
@@ -1630,7 +1670,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T20:30:00.000Z"
     },
     {
@@ -1654,7 +1694,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-14T22:00:00.000Z"
     },
     {
@@ -1678,7 +1718,7 @@
       "forecastCapturedAt": "2026-11-08T15:51:34.700Z",
       "resultSha256": "870ac2f94624927cb74b161099ce781fbfdb6934dcd48aef8dbf06d6f69de32e",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-15T00:00:00.000Z"
     },
     {
@@ -1702,7 +1742,7 @@
       "forecastCapturedAt": "2026-11-12T15:42:50.817Z",
       "resultSha256": "ccde13ac73a0b9a3615bbfd9ba59fc12c07bca7c8f739c1da395a27fec931943",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-18T00:00:00.000Z"
     },
     {
@@ -1726,7 +1766,7 @@
       "forecastCapturedAt": "2026-11-12T15:42:50.817Z",
       "resultSha256": "ccde13ac73a0b9a3615bbfd9ba59fc12c07bca7c8f739c1da395a27fec931943",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-17T23:00:00.000Z"
     },
     {
@@ -1750,7 +1790,7 @@
       "forecastCapturedAt": "2026-11-12T15:42:50.817Z",
       "resultSha256": "ccde13ac73a0b9a3615bbfd9ba59fc12c07bca7c8f739c1da395a27fec931943",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-18T00:00:00.000Z"
     },
     {
@@ -1774,7 +1814,7 @@
       "forecastCapturedAt": "2026-11-12T15:42:50.817Z",
       "resultSha256": "ccde13ac73a0b9a3615bbfd9ba59fc12c07bca7c8f739c1da395a27fec931943",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-19T00:00:00.000Z"
     },
     {
@@ -1798,7 +1838,7 @@
       "forecastCapturedAt": "2026-11-12T15:42:50.817Z",
       "resultSha256": "ccde13ac73a0b9a3615bbfd9ba59fc12c07bca7c8f739c1da395a27fec931943",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-19T00:30:00.000Z"
     },
     {
@@ -1822,7 +1862,7 @@
       "forecastCapturedAt": "2026-11-13T18:30:39.730Z",
       "resultSha256": "555d30c74dd359b4fda518b25668bfaf868995b0d78df626f964f7ed628e6756",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-20T00:30:00.000Z"
     },
     {
@@ -1846,7 +1886,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -1870,7 +1910,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -1894,7 +1934,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -1918,7 +1958,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -1942,7 +1982,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-20T23:00:00.000Z"
     },
     {
@@ -1966,7 +2006,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T00:30:00.000Z"
     },
     {
@@ -1990,7 +2030,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2014,7 +2054,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2038,7 +2078,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T01:00:00.000Z"
     },
     {
@@ -2062,7 +2102,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2086,7 +2126,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2110,7 +2150,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2134,7 +2174,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2158,7 +2198,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2182,7 +2222,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:00:00.000Z"
     },
     {
@@ -2206,7 +2246,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T02:00:00.000Z"
     },
     {
@@ -2230,7 +2270,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T01:00:00.000Z"
     },
     {
@@ -2254,7 +2294,7 @@
       "forecastCapturedAt": "2026-11-14T17:02:42.095Z",
       "resultSha256": "73a6a6ba1c880900892ac86b2e738267174a7fc59f0b0d406ea3b1e14e25c5c5",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T00:30:00.000Z"
     },
     {
@@ -2278,7 +2318,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:00:00.000Z"
     },
     {
@@ -2302,7 +2342,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2326,7 +2366,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T18:00:00.000Z"
     },
     {
@@ -2350,7 +2390,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:30:00.000Z"
     },
     {
@@ -2374,7 +2414,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:30:00.000Z"
     },
     {
@@ -2398,7 +2438,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2422,7 +2462,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2446,7 +2486,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T03:15:00.000Z"
     },
     {
@@ -2470,7 +2510,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2494,7 +2534,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T17:30:00.000Z"
     },
     {
@@ -2518,7 +2558,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:30:00.000Z"
     },
     {
@@ -2542,7 +2582,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:30:00.000Z"
     },
     {
@@ -2566,7 +2606,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:30:00.000Z"
     },
     {
@@ -2590,7 +2630,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2614,7 +2654,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T23:15:00.000Z"
     },
     {
@@ -2638,7 +2678,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:30:00.000Z"
     },
     {
@@ -2662,7 +2702,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T03:30:00.000Z"
     },
     {
@@ -2686,7 +2726,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T23:00:00.000Z"
     },
     {
@@ -2710,7 +2750,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T02:30:00.000Z"
     },
     {
@@ -2734,7 +2774,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:30:00.000Z"
     },
     {
@@ -2758,7 +2798,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:00:00.000Z"
     },
     {
@@ -2782,7 +2822,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:30:00.000Z"
     },
     {
@@ -2806,7 +2846,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T03:30:00.000Z"
     },
     {
@@ -2830,7 +2870,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T21:00:00.000Z"
     },
     {
@@ -2854,7 +2894,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:00:00.000Z"
     },
     {
@@ -2878,7 +2918,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:30:00.000Z"
     },
     {
@@ -2902,7 +2942,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-22T00:00:00.000Z"
     },
     {
@@ -2926,7 +2966,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:00:00.000Z"
     },
     {
@@ -2950,7 +2990,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T21:00:00.000Z"
     },
     {
@@ -2974,7 +3014,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T21:00:00.000Z"
     },
     {
@@ -2998,7 +3038,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:00:00.000Z"
     },
     {
@@ -3022,7 +3062,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T20:00:00.000Z"
     },
     {
@@ -3046,7 +3086,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:00:00.000Z"
     },
     {
@@ -3070,7 +3110,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T18:00:00.000Z"
     },
     {
@@ -3094,7 +3134,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T19:00:00.000Z"
     },
     {
@@ -3118,7 +3158,7 @@
       "forecastCapturedAt": "2026-11-15T14:39:17.584Z",
       "resultSha256": "d6dd767759b201392b07f16a37dddec1691948ce89caf0816e8fb9b80f4fb3f3",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-21T21:00:00.000Z"
     },
     {
@@ -3142,7 +3182,7 @@
       "forecastCapturedAt": "2026-11-18T12:30:17.796Z",
       "resultSha256": "0ffa12962bbd2c767d37dfac9d5fccb7335cefc6a9c1ddb8eb746560c9013c1b",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-25T00:00:00.000Z"
     },
     {
@@ -3166,7 +3206,7 @@
       "forecastCapturedAt": "2026-11-18T12:30:17.796Z",
       "resultSha256": "0ffa12962bbd2c767d37dfac9d5fccb7335cefc6a9c1ddb8eb746560c9013c1b",
       "outcome": 0,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-25T00:00:00.000Z"
     },
     {
@@ -3190,8 +3230,1352 @@
       "forecastCapturedAt": "2026-11-20T14:13:31.749Z",
       "resultSha256": "911dadbcbb014c8b5f7c0e1d72bbc05ee69f9f9ad8a0c384a4a321d4d4adb74d",
       "outcome": 1,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
       "resultKickoff": "2026-11-27T01:00:00.000Z"
+    },
+    {
+      "gameId": "401856756",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-28T00:30:00.000Z",
+      "home": "245",
+      "away": "251",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.19990989755199498,
+      "controlHomeWinProbability": 0.24160425012895115,
+      "homeColley": 0.5772894320652899,
+      "awayColley": 0.9873680975032195,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T00:30:00.000Z"
+    },
+    {
+      "gameId": "401856759",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T20:30:00.000Z",
+      "home": "52",
+      "away": "57",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.39247230777321457,
+      "controlHomeWinProbability": 0.44692532827366105,
+      "homeColley": 0.6344433245854642,
+      "awayColley": 0.8248529628418074,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "gameId": "401856762",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T17:00:00.000Z",
+      "home": "145",
+      "away": "344",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7687872376011009,
+      "controlHomeWinProbability": 0.8009628865276683,
+      "homeColley": 0.7932162522096947,
+      "awayColley": 0.6047463846822616,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T17:00:00.000Z"
+    },
+    {
+      "gameId": "401856880",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-28T02:00:00.000Z",
+      "home": "254",
+      "away": "277",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.9101278258530846,
+      "controlHomeWinProbability": 0.9229857749609939,
+      "homeColley": 1.0585182504548798,
+      "awayColley": 0.6125020025094905,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T02:00:00.000Z"
+    },
+    {
+      "gameId": "401858536",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T17:00:00.000Z",
+      "home": "2294",
+      "away": "158",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7348196356370248,
+      "controlHomeWinProbability": 0.770958503275208,
+      "homeColley": 0.8327674274945718,
+      "awayColley": 0.686445177187327,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T17:08:00.000Z"
+    },
+    {
+      "gameId": "401858544",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-28T00:30:00.000Z",
+      "home": "275",
+      "away": "135",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.6917640348680815,
+      "controlHomeWinProbability": 0.7324600965283047,
+      "homeColley": 0.7149716525806794,
+      "awayColley": 0.6174048336647837,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T00:30:00.000Z"
+    },
+    {
+      "gameId": "401862838",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T20:30:00.000Z",
+      "home": "235",
+      "away": "218",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.9404287437641914,
+      "controlHomeWinProbability": 0.948760816327324,
+      "homeColley": 0.8003253402189482,
+      "awayColley": 0.25164256696449416,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "gameId": "401862840",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T17:00:00.000Z",
+      "home": "2636",
+      "away": "202",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.8002979154646002,
+      "controlHomeWinProbability": 0.8285302753641101,
+      "homeColley": 0.8316136808747427,
+      "awayColley": 0.5999739865224002,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T17:00:00.000Z"
+    },
+    {
+      "gameId": "401864546",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T21:30:00.000Z",
+      "home": "167",
+      "away": "2005",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5851582573833336,
+      "controlHomeWinProbability": 0.6346214686962406,
+      "homeColley": 0.7499622843847745,
+      "awayColley": 0.7597859484648812,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T21:30:00.000Z"
+    },
+    {
+      "gameId": "401864549",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T20:30:00.000Z",
+      "home": "23",
+      "away": "2449",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.29724793520388787,
+      "controlHomeWinProbability": 0.34794564495211605,
+      "homeColley": 0.4648071412375982,
+      "awayColley": 0.7531519036735621,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "gameId": "401866472",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T17:00:00.000Z",
+      "home": "2006",
+      "away": "2084",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.1830498625594623,
+      "controlHomeWinProbability": 0.22258372220230283,
+      "homeColley": 0.29023246355023463,
+      "awayColley": 0.7255084116482502,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T17:00:00.000Z"
+    },
+    {
+      "gameId": "401866473",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T17:00:00.000Z",
+      "home": "195",
+      "away": "2649",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.501220089735242,
+      "controlHomeWinProbability": 0.5547339106174245,
+      "homeColley": 0.6487928972096428,
+      "awayColley": 0.7370340901401496,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T17:00:00.000Z"
+    },
+    {
+      "gameId": "401869930",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-21T15:38:18.357Z",
+      "kickoff": "2026-11-27T20:00:00.000Z",
+      "home": "6",
+      "away": "2026",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5998701934084162,
+      "controlHomeWinProbability": 0.6483529151131415,
+      "homeColley": 0.5525780981113176,
+      "awayColley": 0.5483096926584193,
+      "sourceHash": "dfc9e3ae7666d92d9531573ec446b33c9a065b26d419b1d954ea009fc6274631",
+      "snapshotHash": "fd7b592b680086422f7cdd1bb51613ad03ca780f54c454f7d456ec71647fd076",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-21T15:38:22.789Z",
+      "resultSha256": "b47335990a13fe89162069ca52b3da52458614e49103c82dc069fb4a845d3a48",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-27T20:00:00.000Z"
+    },
+    {
+      "gameId": "401856763",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T21:15:00.000Z",
+      "home": "142",
+      "away": "201",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5756777228654794,
+      "controlHomeWinProbability": 0.6257315307685649,
+      "homeColley": 0.7995494198741135,
+      "awayColley": 0.8183757058579495,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T21:15:00.000Z"
+    },
+    {
+      "gameId": "401856873",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T02:00:00.000Z",
+      "home": "12",
+      "away": "9",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7645753659244147,
+      "controlHomeWinProbability": 0.7972591400087444,
+      "homeColley": 0.8255228672058965,
+      "awayColley": 0.642498015505547,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T02:00:00.000Z"
+    },
+    {
+      "gameId": "401856874",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T02:30:00.000Z",
+      "home": "248",
+      "away": "239",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.740650437172046,
+      "controlHomeWinProbability": 0.7761312597748169,
+      "homeColley": 0.8584752825570997,
+      "awayColley": 0.7051838712289765,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T02:30:00.000Z"
+    },
+    {
+      "gameId": "401856875",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "38",
+      "away": "2116",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5032512242913144,
+      "controlHomeWinProbability": 0.5566994818913658,
+      "homeColley": 0.5741064160514636,
+      "awayColley": 0.6604687806490551,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401856876",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "252",
+      "away": "2132",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7728592148793949,
+      "controlHomeWinProbability": 0.8045392597075146,
+      "homeColley": 0.9058141076187007,
+      "awayColley": 0.7120137379079506,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401856877",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T23:15:00.000Z",
+      "home": "197",
+      "away": "2305",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7959127372294517,
+      "controlHomeWinProbability": 0.8247084085125469,
+      "homeColley": 0.7505367070930138,
+      "awayColley": 0.5251905551269619,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T23:15:00.000Z"
+    },
+    {
+      "gameId": "401856878",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "66",
+      "away": "2306",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.755950128900378,
+      "controlHomeWinProbability": 0.789659957486473,
+      "homeColley": 0.651736835238529,
+      "awayColley": 0.47965627563687563,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401858311",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "2390",
+      "away": "103",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.9112698543533967,
+      "controlHomeWinProbability": 0.9239582023815597,
+      "homeColley": 0.9866682596085269,
+      "awayColley": 0.5374046580033851,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401858313",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "153",
+      "away": "152",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.6453960530732493,
+      "controlHomeWinProbability": 0.6903682096219813,
+      "homeColley": 0.6247966250958545,
+      "awayColley": 0.5756802423339813,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401858314",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "183",
+      "away": "87",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.19149206113872227,
+      "controlHomeWinProbability": 0.23213156687269418,
+      "homeColley": 0.5443408958041647,
+      "awayColley": 0.9667882516958946,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401858315",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T00:30:00.000Z",
+      "home": "25",
+      "away": "221",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.40247444332350496,
+      "controlHomeWinProbability": 0.4570620276676879,
+      "homeColley": 0.43872531781325325,
+      "awayColley": 0.6194765522652073,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T00:30:00.000Z"
+    },
+    {
+      "gameId": "401858317",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:00:00.000Z",
+      "home": "259",
+      "away": "258",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5518263055539029,
+      "controlHomeWinProbability": 0.603219646741662,
+      "homeColley": 0.5786059356735145,
+      "awayColley": 0.619863863394809,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:00:00.000Z"
+    },
+    {
+      "gameId": "401858537",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:30:00.000Z",
+      "home": "77",
+      "away": "356",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5869629291870602,
+      "controlHomeWinProbability": 0.6363100320986649,
+      "homeColley": 0.6791173797111899,
+      "awayColley": 0.6872207658548927,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:30:00.000Z"
+    },
+    {
+      "gameId": "401858539",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "120",
+      "away": "213",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.4356805936444103,
+      "controlHomeWinProbability": 0.4903840574094101,
+      "homeColley": 0.48489394557204296,
+      "awayColley": 0.6340902819172061,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401858540",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "194",
+      "away": "130",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.6819499966170042,
+      "controlHomeWinProbability": 0.7236075026267138,
+      "homeColley": 0.7867999232365359,
+      "awayColley": 0.6997853425870864,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401858542",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T21:15:00.000Z",
+      "home": "164",
+      "away": "127",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5021974354880161,
+      "controlHomeWinProbability": 0.555679917236332,
+      "homeColley": 0.4260865093102481,
+      "awayColley": 0.513423651999571,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T21:15:00.000Z"
+    },
+    {
+      "gameId": "401858543",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "26",
+      "away": "30",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7067634477227416,
+      "controlHomeWinProbability": 0.7459336387164254,
+      "homeColley": 0.9424391173609362,
+      "awayColley": 0.8283756936013815,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401860926",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T23:00:00.000Z",
+      "home": "36",
+      "away": "68",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.17805329605304615,
+      "controlHomeWinProbability": 0.21690986289498101,
+      "homeColley": 0.438531050571125,
+      "awayColley": 0.8816169953649253,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T23:00:00.000Z"
+    },
+    {
+      "gameId": "401860927",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T03:00:00.000Z",
+      "home": "278",
+      "away": "204",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5297076062995604,
+      "controlHomeWinProbability": 0.5821510454258473,
+      "homeColley": 0.5793730247474217,
+      "awayColley": 0.6412310210193009,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T03:00:00.000Z"
+    },
+    {
+      "gameId": "401860928",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T02:30:00.000Z",
+      "home": "328",
+      "away": "326",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.3351150007221631,
+      "controlHomeWinProbability": 0.38786076425674143,
+      "homeColley": 0.5020725906598279,
+      "awayColley": 0.7498801131314086,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T02:30:00.000Z"
+    },
+    {
+      "gameId": "401860929",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T23:30:00.000Z",
+      "home": "265",
+      "away": "21",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.2825737535126425,
+      "controlHomeWinProbability": 0.3322692373622125,
+      "homeColley": 0.3377439127474271,
+      "awayColley": 0.6425750825542679,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T23:30:00.000Z"
+    },
+    {
+      "gameId": "401861969",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "2751",
+      "away": "41",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.6696869455198918,
+      "controlHomeWinProbability": 0.7125038519478083,
+      "homeColley": 0.6105537645447868,
+      "awayColley": 0.5364840694870262,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401862837",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T18:00:00.000Z",
+      "home": "151",
+      "away": "2226",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5555823374990382,
+      "controlHomeWinProbability": 0.6067788215795469,
+      "homeColley": 0.6196940738055254,
+      "awayColley": 0.6574371257584924,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "gameId": "401862839",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "58",
+      "away": "2655",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5669954961272671,
+      "controlHomeWinProbability": 0.6175613598012891,
+      "homeColley": 0.5646959326663503,
+      "awayColley": 0.5917203311830922,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401862841",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "242",
+      "away": "349",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.3336398532925251,
+      "controlHomeWinProbability": 0.38631996053768425,
+      "homeColley": 0.34418258692564896,
+      "awayColley": 0.5935227844778131,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401862842",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "2429",
+      "away": "2426",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.2777769269976581,
+      "controlHomeWinProbability": 0.32711871867050546,
+      "homeColley": 0.22223415240890027,
+      "awayColley": 0.5325655997565578,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401862843",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T21:00:00.000Z",
+      "home": "249",
+      "away": "5",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.722747909385307,
+      "controlHomeWinProbability": 0.7602188011854992,
+      "homeColley": 0.6942647992666326,
+      "awayColley": 0.5620675700934304,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T21:00:00.000Z"
+    },
+    {
+      "gameId": "401864547",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T04:00:00.000Z",
+      "home": "62",
+      "away": "16",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.6990315275801873,
+      "controlHomeWinProbability": 0.7389967088159136,
+      "homeColley": 0.32537135657813065,
+      "awayColley": 0.21987015928044767,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T04:00:00.000Z"
+    },
+    {
+      "gameId": "401864548",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-29T02:00:00.000Z",
+      "home": "2439",
+      "away": "2440",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.7279414903787983,
+      "controlHomeWinProbability": 0.764844371297227,
+      "homeColley": 0.6532432205942036,
+      "awayColley": 0.5150172936347283,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-29T02:00:00.000Z"
+    },
+    {
+      "gameId": "401864550",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "2459",
+      "away": "2638",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5296921956908323,
+      "controlHomeWinProbability": 0.5821363005885976,
+      "homeColley": 0.1786525874150719,
+      "awayColley": 0.2405248888880192,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401866474",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "2050",
+      "away": "2117",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.3955199665510195,
+      "controlHomeWinProbability": 0.4500189706645169,
+      "homeColley": 0.3534513069844186,
+      "awayColley": 0.540909193746151,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401866475",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "189",
+      "away": "113",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5667618179992989,
+      "controlHomeWinProbability": 0.61734107941231,
+      "homeColley": 0.3892909024232941,
+      "awayColley": 0.41653538952423774,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401869939",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:00:00.000Z",
+      "home": "2032",
+      "away": "2653",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5519475532081357,
+      "controlHomeWinProbability": 0.6033346228775597,
+      "homeColley": 0.3794000013671611,
+      "awayColley": 0.4205445547511542,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:00:00.000Z"
+    },
+    {
+      "gameId": "401869947",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "256",
+      "away": "324",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.8346907448302054,
+      "controlHomeWinProbability": 0.8583533874940741,
+      "homeColley": 0.6950109053632822,
+      "awayColley": 0.4099329120072266,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401869954",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T17:00:00.000Z",
+      "home": "290",
+      "away": "2348",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.48980959296968246,
+      "controlHomeWinProbability": 0.5436604687671079,
+      "homeColley": 0.6502148109289281,
+      "awayColley": 0.7490119577008411,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T17:00:00.000Z"
+    },
+    {
+      "gameId": "401869959",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "2247",
+      "away": "309",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.3272649122919266,
+      "controlHomeWinProbability": 0.3796483202449946,
+      "homeColley": 0.4414245587869355,
+      "awayColley": 0.6974278366875766,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401870804",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T18:00:00.000Z",
+      "home": "98",
+      "away": "338",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5557486985041383,
+      "controlHomeWinProbability": 0.6069363405065654,
+      "homeColley": 0.4073547399468155,
+      "awayColley": 0.4449419776368983,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "gameId": "401871062",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "home": "48",
+      "away": "55",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.44395034064396893,
+      "controlHomeWinProbability": 0.4986054767471767,
+      "homeColley": 0.5167856169829835,
+      "awayColley": 0.658219832786489,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T20:30:00.000Z"
+    },
+    {
+      "gameId": "401871063",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "2623",
+      "away": "2335",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.19606233051586272,
+      "controlHomeWinProbability": 0.2372803814365822,
+      "homeColley": 0.35024181705078544,
+      "awayColley": 0.7659239884427325,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401871082",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "2229",
+      "away": "2534",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.8035594931166039,
+      "controlHomeWinProbability": 0.8313699350787361,
+      "homeColley": 0.4092981750322983,
+      "awayColley": 0.17290996863444386,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401871083",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "home": "2393",
+      "away": "166",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.8103254690289251,
+      "controlHomeWinProbability": 0.8372527883879335,
+      "homeColley": 0.5213108480330692,
+      "awayColley": 0.2748784116496851,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 1,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "gameId": "401871102",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T18:00:00.000Z",
+      "home": "2433",
+      "away": "276",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.32694490099461443,
+      "controlHomeWinProbability": 0.3793128578684651,
+      "homeColley": 0.27822243891482273,
+      "awayColley": 0.5345619263695298,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T18:00:00.000Z"
+    },
+    {
+      "gameId": "401871103",
+      "modelId": "division-sor-v2",
+      "season": 2026,
+      "asOf": "2026-11-22T14:39:11.294Z",
+      "kickoff": "2026-11-28T18:00:00.000Z",
+      "home": "295",
+      "away": "2572",
+      "neutral": false,
+      "homeDivision": "fbs",
+      "awayDivision": "fbs",
+      "homeWinProbability": 0.5883450208892671,
+      "controlHomeWinProbability": 0.6376024111625251,
+      "homeColley": 0.3517383634540586,
+      "awayColley": 0.3585227859531903,
+      "sourceHash": "fdfcab8e6670a149bc6e869c9a17aff2000ff542bbdc61a2ac393ab08843620b",
+      "snapshotHash": "a425e007e2ebb5b25005f4fba5349c00ea5707844d1126e9fea99c8d6e52b423",
+      "phase": "post-freeze-saved-before-kickoff",
+      "forecastCapturedAt": "2026-11-22T14:39:15.161Z",
+      "resultSha256": "411a6f57d3877912875abdc3a71819152b5d64402cf70e778822ba57256699db",
+      "outcome": 0,
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultKickoff": "2026-11-28T18:00:00.000Z"
     }
   ],
   "interpretation": "Prospective probability evidence only after checksummed forecastCapturedAt precedes actual kickoff. No games evaluated means evidence is pending, not success. No achievement-order superiority claim."

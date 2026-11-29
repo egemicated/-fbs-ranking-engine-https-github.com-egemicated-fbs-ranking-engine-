@@ -4,11 +4,11 @@
   "frozenManifestSha256": "a0ca4661ef41d8e014afad1fee760bd85d5ddb1bb4d6e5d440cd716659bd231f",
   "frozenAt": "2026-11-19T00:17:44.341Z",
   "season": 2026,
-  "evaluatedAt": "2026-11-27T14:35:20.857Z",
-  "asOf": "2026-11-27T14:35:19.260Z",
-  "resultScheduleAsOf": "2026-11-27T14:35:04.795Z",
-  "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
-  "resultSnapshotHash": "08f2ba5a60ca0a70238b7dc04ef0da276b2aad69e6792294a2f6319af77e457e",
+  "evaluatedAt": "2026-11-29T14:30:46.416Z",
+  "asOf": "2026-11-29T14:30:44.262Z",
+  "resultScheduleAsOf": "2026-11-29T14:30:34.423Z",
+  "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+  "resultSnapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
   "status": "collecting-prospective-evidence",
   "observationsRead": 4,
   "otherSeasonObservations": 0,
@@ -254,8 +254,8 @@
       "observationSha256": "7d454ae060a75248f33352270ceb5f216aae3975132b51d72a65521ebca1f446",
       "resultKickoff": "2026-11-21T19:00:00.000Z",
       "correctedKickoff": false,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
-      "resultSnapshotHash": "08f2ba5a60ca0a70238b7dc04ef0da276b2aad69e6792294a2f6319af77e457e",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultSnapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
       "homePoints": 47,
       "awayPoints": 0,
       "outcome": 1
@@ -283,8 +283,8 @@
       "observationSha256": "7d454ae060a75248f33352270ceb5f216aae3975132b51d72a65521ebca1f446",
       "resultKickoff": "2026-11-21T20:30:00.000Z",
       "correctedKickoff": false,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
-      "resultSnapshotHash": "08f2ba5a60ca0a70238b7dc04ef0da276b2aad69e6792294a2f6319af77e457e",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultSnapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
       "homePoints": 59,
       "awayPoints": 17,
       "outcome": 1
@@ -312,8 +312,8 @@
       "observationSha256": "7d454ae060a75248f33352270ceb5f216aae3975132b51d72a65521ebca1f446",
       "resultKickoff": "2026-11-21T17:00:00.000Z",
       "correctedKickoff": false,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
-      "resultSnapshotHash": "08f2ba5a60ca0a70238b7dc04ef0da276b2aad69e6792294a2f6319af77e457e",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultSnapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
       "homePoints": 59,
       "awayPoints": 17,
       "outcome": 1
@@ -341,18 +341,18 @@
       "observationSha256": "7d454ae060a75248f33352270ceb5f216aae3975132b51d72a65521ebca1f446",
       "resultKickoff": "2026-11-21T18:00:00.000Z",
       "correctedKickoff": false,
-      "resultSourceHash": "f256f1e0769e26e1be48124463dc8e508b622fe6409fea227e8e5d1b3a11b461",
-      "resultSnapshotHash": "08f2ba5a60ca0a70238b7dc04ef0da276b2aad69e6792294a2f6319af77e457e",
+      "resultSourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "resultSnapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
       "homePoints": 34,
       "awayPoints": 16,
       "outcome": 1
     }
   ],
   "interpretation": "Only confirmed decisive finals with matching identity, subdivision, venue and a corrected kickoff strictly after capture within seven days are graded. Both models retain the same captured Strength graph. No graded games means evidence is pending, not success. Saved public picks and retrospective replays are not included; no automatic promotion.",
-  "reportSha256": "5341b04bf8fac4cb89e8b3f5e407b68062fa7a00dedccafbe31f9d7b702e521f",
+  "reportSha256": "85120080bebf8ab3deedd32fe207c98da741f2c9b0801fe5533069c313fd44ac",
   "inputSha256": {
-    "snapshot": "139b69f45758fd35f0d02cdd893ab3c2d0192150fbc3d055613da7139ddf6561",
-    "weekly": "6c78861252b59d5f9a5d127979e8134566ec8a4f400242c4ce8f2a0a2fc96363",
+    "snapshot": "652d4ddf07158ef3d683cc613d3cd92f455432d9dad6a3c130a2a649493dd70a",
+    "weekly": "eba58accd1cf7add8b845b54adc83938fcf7bcf67478b141ac85d6e9ea1f5858",
     "evaluatorManifest": "544d400bc96ad715603b39c7bcc7f9285f79541b7f2dafe8a60adc2764e10bc8"
   }
 }

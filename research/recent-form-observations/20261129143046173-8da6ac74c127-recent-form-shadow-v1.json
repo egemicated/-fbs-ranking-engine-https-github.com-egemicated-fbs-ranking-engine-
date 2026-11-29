@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-11-29T14:30:34.423Z",
+  "asOf": "2026-11-29T14:30:44.262Z",
+  "weeklyPicksAsOf": "2026-11-29T14:30:46.173Z",
+  "sourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+  "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+  "inputSha256": {
+    "normalizedSeason": "5c7ade37b7fc55beecbfa4c551aef12baa545494e47d939efded8c457fe1fc8e",
+    "snapshot": "652d4ddf07158ef3d683cc613d3cd92f455432d9dad6a3c130a2a649493dd70a",
+    "weeklyPicks": "eba58accd1cf7add8b845b54adc83938fcf7bcf67478b141ac85d6e9ea1f5858",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-11-29T14:30:46.896Z",
+  "forecasts": [
+    {
+      "gameId": "401869535",
+      "home": "2335",
+      "away": "55",
+      "neutral": false,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.7889858174096529,
+      "challengerProbability": 0.7931078088540722
+    },
+    {
+      "gameId": "401869546",
+      "home": "290",
+      "away": "2348",
+      "neutral": false,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.6569028534570422,
+      "challengerProbability": 0.676471511344162
+    },
+    {
+      "gameId": "401869533",
+      "home": "254",
+      "away": "2641",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.6196319143002845,
+      "challengerProbability": 0.6124247970786555
+    },
+    {
+      "gameId": "401869542",
+      "home": "68",
+      "away": "21",
+      "neutral": false,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.9008466576226828,
+      "challengerProbability": 0.8899260165218821
+    },
+    {
+      "gameId": "401858318",
+      "home": "2390",
+      "away": "154",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.5592952189492446,
+      "challengerProbability": 0.5128529350208062
+    },
+    {
+      "gameId": "401869536",
+      "home": "2084",
+      "away": "2649",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.2805504565301264,
+      "challengerProbability": 0.2963166685374845
+    },
+    {
+      "gameId": "401869545",
+      "home": "61",
+      "away": "251",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.6579645401099767,
+      "challengerProbability": 0.673055154123208
+    },
+    {
+      "gameId": "401869532",
+      "home": "2636",
+      "away": "249",
+      "neutral": false,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.5599985682846069,
+      "challengerProbability": 0.5646916559375142
+    },
+    {
+      "gameId": "401869534",
+      "home": "26",
+      "away": "84",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.3098754719796218,
+      "challengerProbability": 0.2939042353315335
+    }
+  ],
+  "resultSha256": "5addc60a3292507cf527c1a4d428f16a1039e29abd578c26619d497be54e7a91"
+}
