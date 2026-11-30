@@ -1878,6 +1878,152 @@
         "completedWeekGames": 70,
         "timeZone": "America/Denver"
       }
+    },
+    {
+      "week": 13,
+      "gamesThrough": "2026-11-28",
+      "released": "2026-11-29",
+      "kind": "weekly",
+      "rows": [
+        {
+          "team": "Utah",
+          "record": "12–0",
+          "game": "W 52–28 vs West Virginia"
+        },
+        {
+          "team": "Georgia",
+          "record": "11–1",
+          "game": "W 63–0 vs Georgia Tech"
+        },
+        {
+          "team": "Notre Dame",
+          "record": "11–1",
+          "game": "W 52–17 at Syracuse"
+        },
+        {
+          "team": "Miami",
+          "record": "11–1",
+          "game": "W 45–11 vs Boston College"
+        },
+        {
+          "team": "Texas Tech",
+          "record": "11–1",
+          "game": "W 48–27 vs TCU"
+        },
+        {
+          "team": "Texas",
+          "record": "10–2",
+          "game": "W 16–6 at Texas A&M"
+        },
+        {
+          "team": "Wake Forest",
+          "record": "11–1",
+          "game": "W 31–7 vs Duke"
+        },
+        {
+          "team": "Tennessee",
+          "record": "10–2",
+          "game": "W 26–12 at Vanderbilt"
+        },
+        {
+          "team": "BYU",
+          "record": "10–2",
+          "game": "W 42–10 vs Cincinnati"
+        },
+        {
+          "team": "Indiana",
+          "record": "10–2",
+          "game": "W 41–14 vs Purdue"
+        },
+        {
+          "team": "Iowa",
+          "record": "10–2",
+          "game": "W 31–7 vs Nebraska"
+        },
+        {
+          "team": "USC",
+          "record": "9–3",
+          "game": "W 45–10 at UCLA"
+        },
+        {
+          "team": "UCLA",
+          "record": "10–2",
+          "game": "L 10–45 vs USC"
+        },
+        {
+          "team": "Oregon",
+          "record": "8–4",
+          "game": "L 27–33 vs Washington"
+        },
+        {
+          "team": "Ohio State",
+          "record": "8–4",
+          "game": "W 45–0 vs Michigan"
+        },
+        {
+          "team": "Arizona",
+          "record": "9–3",
+          "game": "W 42–21 vs Arizona State"
+        },
+        {
+          "team": "Houston",
+          "record": "9–3",
+          "game": "W 30–27 vs Baylor"
+        },
+        {
+          "team": "Auburn",
+          "record": "8–4",
+          "game": "W 30–23 at Alabama"
+        },
+        {
+          "team": "Alabama",
+          "record": "9–3",
+          "game": "L 23–30 vs Auburn"
+        },
+        {
+          "team": "Oklahoma",
+          "record": "8–4",
+          "game": "W 34–31 at Missouri"
+        },
+        {
+          "team": "Florida",
+          "record": "8–4",
+          "game": "W 26–10 at Florida State"
+        },
+        {
+          "team": "Ole Miss",
+          "record": "8–4",
+          "game": "W 41–17 vs Mississippi State"
+        },
+        {
+          "team": "Washington",
+          "record": "8–4",
+          "game": "W 33–27 at Oregon"
+        },
+        {
+          "team": "Kentucky",
+          "record": "8–4",
+          "game": "W 24–21 vs Louisville"
+        },
+        {
+          "team": "Boise State",
+          "record": "10–2",
+          "game": "W 49–28 at Colorado State"
+        }
+      ],
+      "notes": [
+        "Utah finished 12–0 after beating West Virginia 52–28. Wins over BYU, Houston and Arizona, the last on the road, give the unbeaten record depth. Georgia leads the one-loss teams after beating Georgia Tech 63–0 and winning 20–17 at Alabama and 42–7 at Ole Miss. Notre Dame stays ahead of Miami after winning their meeting 31–24. Miami’s 33–20 road win at Wake Forest keeps it fourth.",
+        "Texas Tech went 11–1 with wins over Houston and Arizona and a 52–27 road win at Oklahoma State. Texas’ 20–17 win at Tennessee gives it the edge between those two 10–2 teams. BYU paired a 42–10 win over Cincinnati with earlier wins over Notre Dame and Arizona, but its road losses at Utah and UCF put it ninth.",
+        "USC moved ahead of UCLA after winning 45–10 on the road. UCLA still owns a road win at Oregon, and Oregon won 41–28 at Ohio State. Auburn made the ballot after winning 30–23 at Alabama, adding to its road win at Georgia. Boise State took the final spot with wins over eight-win Memphis and Western Michigan and a seven-point road loss at Oregon."
+      ],
+      "evidence": {
+        "sourceCommit": "ce940ba9027b2e887df426759db7ee1f8c2fe586",
+        "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+        "publicationHash": "a71b2a88d38a5042ef7d08b789617fd6e7b9563ab2b9334bc487d520e3f0738d",
+        "checkpointPublishedAt": "2026-11-29T14:30:44.322Z",
+        "completedWeekGames": 69,
+        "timeZone": "America/Denver"
+      }
     }
   ],
   "sor": [
@@ -6980,9 +7126,9 @@
       },
       {
         "week": 13,
-        "gamesThrough": null,
+        "gamesThrough": "2026-11-28",
         "released": "2026-11-29",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+        "url": "https://apnews.com/live/top-25-college-football-poll-11-29-2026",
         "kind": "weekly",
         "publication": {
           "precision": "observed",
@@ -7141,7 +7287,16 @@
             "rank": 25,
             "record": "8-4"
           }
-        ]
+        ],
+        "cutoffEvidence": {
+          "datedEditionUrl": "https://apnews.com/live/top-25-college-football-poll-11-29-2026",
+          "officialTableUrl": "https://www.ncaa.com/rankings/football/fbs/associated-press",
+          "verifiedAt": "2026-11-30T00:41:24.112Z",
+          "matchedPublishedTeamRecords": 25,
+          "sundayFbsGames": 0,
+          "sundayFcsGames": 0,
+          "timeZone": "America/Denver"
+        }
       }
     ],
     "coaches": [
@@ -7623,10 +7778,10 @@
         "week": 13,
         "released": "2026-11-29",
         "releaseDateBasis": "observed",
-        "gamesThrough": null,
+        "gamesThrough": "2026-11-28",
         "observedAt": "2026-11-29T21:03:38.876Z",
         "kind": "weekly",
-        "url": "https://www.afca.com/polls/",
+        "url": "https://www.afca.com/washington-knocks-oregon-out-of-big-ten-title-game/",
         "publication": {
           "precision": "observed",
           "sourceUrl": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular&week=14"
@@ -7757,7 +7912,17 @@
             "team": "Auburn",
             "rank": 25
           }
-        ]
+        ],
+        "cutoffEvidence": {
+          "officialTableUrl": "https://www.afca.com/polls/",
+          "datedEditionUrl": "https://www.afca.com/washington-knocks-oregon-out-of-big-ten-title-game/",
+          "publisherCoverageUrl": "https://www.afca.com/washington-knocks-oregon-out-of-big-ten-title-game/",
+          "verifiedAt": "2026-11-30T00:41:24.112Z",
+          "matchedPublishedTeamRecords": 25,
+          "completedWeekGames": 69,
+          "sundayFbsGames": 0,
+          "timeZone": "America/Denver"
+        }
       }
     ],
     "cfp": [
@@ -10036,6 +10201,159 @@
           "verifiedAt": "2026-11-22T21:08:18.610Z",
           "matchedPublishedTeamRecords": 25,
           "completedWeekGames": 70,
+          "sundayFbsGames": 0,
+          "timeZone": "America/Denver"
+        }
+      }
+    },
+    {
+      "week": 13,
+      "gamesThrough": "2026-11-28",
+      "released": "2026-11-29",
+      "rows": [
+        {
+          "team": "Utah",
+          "record": "12–0",
+          "game": "W 52–28 vs West Virginia"
+        },
+        {
+          "team": "Georgia",
+          "record": "11–1",
+          "game": "W 63–0 vs Georgia Tech"
+        },
+        {
+          "team": "Notre Dame",
+          "record": "11–1",
+          "game": "W 52–17 at Syracuse"
+        },
+        {
+          "team": "Miami",
+          "record": "11–1",
+          "game": "W 45–11 vs Boston College"
+        },
+        {
+          "team": "Texas Tech",
+          "record": "11–1",
+          "game": "W 48–27 vs TCU"
+        },
+        {
+          "team": "Texas",
+          "record": "10–2",
+          "game": "W 16–6 at Texas A&M"
+        },
+        {
+          "team": "Wake Forest",
+          "record": "11–1",
+          "game": "W 31–7 vs Duke"
+        },
+        {
+          "team": "Tennessee",
+          "record": "10–2",
+          "game": "W 26–12 at Vanderbilt"
+        },
+        {
+          "team": "BYU",
+          "record": "10–2",
+          "game": "W 42–10 vs Cincinnati"
+        },
+        {
+          "team": "Indiana",
+          "record": "10–2",
+          "game": "W 41–14 vs Purdue"
+        },
+        {
+          "team": "Iowa",
+          "record": "10–2",
+          "game": "W 31–7 vs Nebraska"
+        },
+        {
+          "team": "USC",
+          "record": "9–3",
+          "game": "W 45–10 at UCLA"
+        },
+        {
+          "team": "UCLA",
+          "record": "10–2",
+          "game": "L 10–45 vs USC"
+        },
+        {
+          "team": "Oregon",
+          "record": "8–4",
+          "game": "L 27–33 vs Washington"
+        },
+        {
+          "team": "Ohio State",
+          "record": "8–4",
+          "game": "W 45–0 vs Michigan"
+        },
+        {
+          "team": "Arizona",
+          "record": "9–3",
+          "game": "W 42–21 vs Arizona State"
+        },
+        {
+          "team": "Houston",
+          "record": "9–3",
+          "game": "W 30–27 vs Baylor"
+        },
+        {
+          "team": "Auburn",
+          "record": "8–4",
+          "game": "W 30–23 at Alabama"
+        },
+        {
+          "team": "Alabama",
+          "record": "9–3",
+          "game": "L 23–30 vs Auburn"
+        },
+        {
+          "team": "Oklahoma",
+          "record": "8–4",
+          "game": "W 34–31 at Missouri"
+        },
+        {
+          "team": "Florida",
+          "record": "8–4",
+          "game": "W 26–10 at Florida State"
+        },
+        {
+          "team": "Ole Miss",
+          "record": "8–4",
+          "game": "W 41–17 vs Mississippi State"
+        },
+        {
+          "team": "Washington",
+          "record": "8–4",
+          "game": "W 33–27 at Oregon"
+        },
+        {
+          "team": "Kentucky",
+          "record": "8–4",
+          "game": "W 24–21 vs Louisville"
+        },
+        {
+          "team": "Boise State",
+          "record": "10–2",
+          "game": "W 49–28 at Colorado State"
+        }
+      ],
+      "notes": [
+        "The Nov. 29 Coaches Poll and the full Forge ballot cover the same 69 completed Week 13 games through Saturday, Nov. 28. All 25 official Coaches Poll team records match the saved SOR edition. The separate cutoff ballot uses the same independent Forge order because there were no Sunday FBS games in the week."
+      ],
+      "evidence": {
+        "sourceCommit": "ce940ba9027b2e887df426759db7ee1f8c2fe586",
+        "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+        "publicationHash": "a71b2a88d38a5042ef7d08b789617fd6e7b9563ab2b9334bc487d520e3f0738d",
+        "checkpointPublishedAt": "2026-11-29T14:30:44.322Z",
+        "completedWeekGames": 69,
+        "timeZone": "America/Denver",
+        "coachPoll": {
+          "officialTableUrl": "https://www.afca.com/polls/",
+          "datedEditionUrl": "https://www.afca.com/washington-knocks-oregon-out-of-big-ten-title-game/",
+          "publisherCoverageUrl": "https://www.afca.com/washington-knocks-oregon-out-of-big-ten-title-game/",
+          "verifiedAt": "2026-11-30T00:41:24.112Z",
+          "matchedPublishedTeamRecords": 25,
+          "completedWeekGames": 69,
           "sundayFbsGames": 0,
           "timeZone": "America/Denver"
         }
