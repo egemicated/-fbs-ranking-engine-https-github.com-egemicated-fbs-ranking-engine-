@@ -4,6 +4,33 @@
   "teamId": "254",
   "reports": [
     {
+      "gameId": "401869533",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "opponentId": "2641",
+      "opponentName": "Texas Tech",
+      "source": "Big 12",
+      "sourceUrl": "https://big12sports.com/sports/2025/8/14/FBreporting.aspx",
+      "reportAt": "2026-12-02T03:00:00.000Z",
+      "checkedAt": "2026-12-02T14:31:16.566Z",
+      "final": false,
+      "players": [
+        {
+          "playerId": "5167750",
+          "name": "Karson Kaufusi",
+          "position": "DT",
+          "jersey": 51,
+          "status": "Doubtful"
+        },
+        {
+          "playerId": "5084830",
+          "name": "Logan Castor",
+          "position": "LS",
+          "jersey": 65,
+          "status": "Questionable"
+        }
+      ]
+    },
+    {
       "gameId": "401856880",
       "kickoff": "2026-11-28T02:00:00.000Z",
       "opponentId": "277",
