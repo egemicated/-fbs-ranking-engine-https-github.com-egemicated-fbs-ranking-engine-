@@ -4,6 +4,61 @@
   "teamId": "61",
   "reports": [
     {
+      "gameId": "401869545",
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "opponentId": "251",
+      "opponentName": "Texas",
+      "source": "SEC",
+      "sourceUrl": "https://www.secsports.com/fbreports",
+      "reportAt": "2026-12-03T01:10:00.000Z",
+      "checkedAt": "2026-12-03T14:34:06.430Z",
+      "final": false,
+      "players": [
+        {
+          "playerId": "5210161",
+          "name": "AJ Kruah",
+          "position": "ILB",
+          "jersey": 13,
+          "status": "Out"
+        },
+        {
+          "playerId": "5139139",
+          "name": "Amaris Williams",
+          "position": "OLB",
+          "jersey": 17,
+          "status": "Out"
+        },
+        {
+          "playerId": "4896304",
+          "name": "Drew Bobo",
+          "position": "OL",
+          "jersey": 74,
+          "status": "Questionable"
+        },
+        {
+          "playerId": "5104150",
+          "name": "Kyron Jones",
+          "position": "DB",
+          "jersey": 31,
+          "status": "Out"
+        },
+        {
+          "playerId": "5215017",
+          "name": "Landon Roldan",
+          "position": "WR",
+          "jersey": 8,
+          "status": "Questionable"
+        },
+        {
+          "playerId": "5084047",
+          "name": "Nate Frazier",
+          "position": "RB",
+          "jersey": 3,
+          "status": "Questionable"
+        }
+      ]
+    },
+    {
       "gameId": "401856753",
       "kickoff": "2026-11-22T00:30:00.000Z",
       "opponentId": "2579",

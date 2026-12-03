@@ -4,6 +4,68 @@
   "teamId": "2390",
   "reports": [
     {
+      "gameId": "401858318",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "opponentId": "154",
+      "opponentName": "Wake Forest",
+      "source": "ACC",
+      "sourceUrl": "https://theacc.com/sports/2025/8/28/availability-reporting-football.aspx",
+      "reportAt": "2026-12-03T01:00:00.000Z",
+      "checkedAt": "2026-12-03T14:34:06.727Z",
+      "final": false,
+      "players": [
+        {
+          "playerId": "5156998",
+          "name": "CharMar Brown",
+          "position": "RB",
+          "jersey": 6,
+          "status": "Out"
+        },
+        {
+          "playerId": "5079503",
+          "name": "Elija Lofton",
+          "position": "TE",
+          "jersey": 9,
+          "status": "Probable"
+        },
+        {
+          "playerId": "5158979",
+          "name": "Jackson Cantwell",
+          "position": "OL",
+          "jersey": 79,
+          "status": "Questionable"
+        },
+        {
+          "playerId": "5141593",
+          "name": "Joshua Moore",
+          "position": "WR",
+          "jersey": 3,
+          "status": "Out"
+        },
+        {
+          "playerId": "5141467",
+          "name": "Luka Gilbert",
+          "position": "TE",
+          "jersey": 88,
+          "status": "Out"
+        },
+        {
+          "playerId": "5159175",
+          "name": "Malachi Toney",
+          "position": "WR",
+          "jersey": 1,
+          "status": "Probable"
+        },
+        {
+          "playerId": null,
+          "name": "Romanas \"OJ\" Frederique Jr.",
+          "position": "DB",
+          "jersey": 29,
+          "status": "Out"
+        }
+      ]
+    },
+    {
       "gameId": "401858311",
       "kickoff": "2026-11-28T17:00:00.000Z",
       "opponentId": "103",
