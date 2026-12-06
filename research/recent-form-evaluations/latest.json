@@ -5,27 +5,15 @@
   "frozenAt": "2026-11-16T14:53:35.000Z",
   "season": 2026,
   "status": "collecting-evidence",
-  "asOf": "2026-12-05T14:33:54.040Z",
-  "generatedAt": "2026-12-05T14:33:55.514Z",
-  "resultSourceHash": "0d8ec9a5f3b34016a3712eca4cf5a2b02e2e5e7b4e42711f5ea367f2cda2a68c",
-  "observationsRead": 5,
-  "selectedForecasts": 68,
+  "asOf": "2026-12-06T14:36:45.059Z",
+  "generatedAt": "2026-12-06T14:36:47.432Z",
+  "resultSourceHash": "f55939a731dddbe5f1bc2447723a1018c85f75d1f94bd1ca17ba9a6ee2daf8a6",
+  "observationsRead": 6,
+  "selectedForecasts": 69,
   "duplicateCheckpoints": 0,
   "pending": [
     {
-      "gameId": "401858318",
-      "reason": "awaiting-confirmed-final"
-    },
-    {
-      "gameId": "401869532",
-      "reason": "awaiting-confirmed-final"
-    },
-    {
-      "gameId": "401869536",
-      "reason": "awaiting-confirmed-final"
-    },
-    {
-      "gameId": "401869545",
+      "gameId": "401862844",
       "reason": "awaiting-confirmed-final"
     }
   ],
@@ -48,29 +36,29 @@
     }
   ],
   "scores": {
-    "games": 61,
+    "games": 65,
     "baseline": {
-      "correct": 48,
-      "missed": 13,
+      "correct": 51,
+      "missed": 14,
       "even": 0,
-      "accuracy": 0.7868852459016393,
-      "brier": 0.1617222597500595,
-      "logLoss": 0.49894742436751544
+      "accuracy": 0.7846153846153846,
+      "brier": 0.16257180093978696,
+      "logLoss": 0.5012748787474441
     },
     "challenger": {
-      "correct": 49,
-      "missed": 12,
+      "correct": 52,
+      "missed": 13,
       "even": 0,
-      "accuracy": 0.8032786885245902,
-      "brier": 0.16314306484928487,
-      "logLoss": 0.5032760291570376
+      "accuracy": 0.8,
+      "brier": 0.1630605375919201,
+      "logLoss": 0.5036593426837563
     },
     "changedFavorites": 1,
     "challengerMinusBaseline": {
       "correct": 1,
-      "accuracy": 0.016393442622950838,
-      "brier": 0.0014208050992253751,
-      "logLoss": 0.0043286047895221835
+      "accuracy": 0.015384615384615441,
+      "brier": 0.0004887366521331427,
+      "logLoss": 0.0023844639363121978
     }
   },
   "evaluated": [
@@ -412,6 +400,26 @@
       "resultKickoff": "2026-11-28T20:00:00.000Z",
       "homePoints": 13,
       "awayPoints": 37,
+      "outcome": 0
+    },
+    {
+      "gameId": "401858318",
+      "home": "2390",
+      "away": "154",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.5592952189492446,
+      "challengerProbability": 0.5128529350208062,
+      "forecastCapturedAt": "2026-11-29T14:30:46.896Z",
+      "asOf": "2026-11-29T14:30:44.262Z",
+      "sourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+      "resultKickoff": "2026-12-05T17:00:00.000Z",
+      "homePoints": 31,
+      "awayPoints": 34,
       "outcome": 0
     },
     {
@@ -995,6 +1003,26 @@
       "outcome": 0
     },
     {
+      "gameId": "401869532",
+      "home": "2636",
+      "away": "249",
+      "neutral": false,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.5599985682846069,
+      "challengerProbability": 0.5646916559375142,
+      "forecastCapturedAt": "2026-11-29T14:30:46.896Z",
+      "asOf": "2026-11-29T14:30:44.262Z",
+      "sourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+      "resultKickoff": "2026-12-06T01:00:00.000Z",
+      "homePoints": 39,
+      "awayPoints": 38,
+      "outcome": 1
+    },
+    {
       "gameId": "401869533",
       "home": "254",
       "away": "2641",
@@ -1015,6 +1043,26 @@
       "outcome": 1
     },
     {
+      "gameId": "401869536",
+      "home": "2084",
+      "away": "2649",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.2805504565301264,
+      "challengerProbability": 0.2963166685374845,
+      "forecastCapturedAt": "2026-11-29T14:30:46.896Z",
+      "asOf": "2026-11-29T14:30:44.262Z",
+      "sourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+      "resultKickoff": "2026-12-05T17:00:00.000Z",
+      "homePoints": 16,
+      "awayPoints": 17,
+      "outcome": 0
+    },
+    {
       "gameId": "401869542",
       "home": "68",
       "away": "21",
@@ -1031,6 +1079,26 @@
       "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
       "resultKickoff": "2026-12-05T01:00:00.000Z",
       "homePoints": 28,
+      "awayPoints": 17,
+      "outcome": 1
+    },
+    {
+      "gameId": "401869545",
+      "home": "61",
+      "away": "251",
+      "neutral": true,
+      "seasonType": "regular",
+      "week": 14,
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "baselineCapturedAt": "2026-11-29T14:30:46.173Z",
+      "baselineProbability": 0.6579645401099767,
+      "challengerProbability": 0.673055154123208,
+      "forecastCapturedAt": "2026-11-29T14:30:46.896Z",
+      "asOf": "2026-11-29T14:30:44.262Z",
+      "sourceHash": "9ab72a01548fe53115785baa63f0a3f33272f44835102d76a8219c6480136661",
+      "snapshotHash": "8da6ac74c12797a6e53cde75fc8c37b4228f2e84aba56f640e8e56181fc22cc6",
+      "resultKickoff": "2026-12-05T21:00:00.000Z",
+      "homePoints": 34,
       "awayPoints": 17,
       "outcome": 1
     },
@@ -1296,5 +1364,5 @@
     }
   ],
   "interpretation": "Compare the same FBS vs. FBS outcomes from the first valid paired pregame forecast for each game. A 50% forecast receives half credit for accuracy. Brier score and log loss reward the probabilities themselves, with lower values better. Early summaries are descriptive.",
-  "reportSha256": "78fb48b9a0c024a0aae1da05572bc1e2d5526202564e31efe5d16f00d37f2b21"
+  "reportSha256": "ff8e2b33cfb67513fa4c3b6a86190905ed66083a53af2185c1e8ede5120e0b3d"
 }
