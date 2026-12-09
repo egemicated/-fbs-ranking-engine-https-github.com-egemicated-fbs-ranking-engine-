@@ -83,3 +83,17 @@ test('FCS-only kickoffs can trigger an overnight check without adding games to F
   assert.equal(dailyRefreshNeeded(fcsSunday, picks, mondayMorning), true);
   assert.equal(dailyRefreshNeeded({ ...snapshot, pendingFcsKickoffs: ['no time supplied'] }, picks, mondayMorning), false);
 });
+
+
+test('selection-window discovery refreshes unknown postseason matchups at most once per Mountain day', () => {
+  const dec = { ...snapshot, asOf: '2026-12-06T14:00:01Z',
+    source: { ...snapshot.source, fetchedAt: '2026-12-06T14:00:00Z' } };
+  const aligned = { ...picks, source: { ...picks.source, scheduleAsOf: dec.source.fetchedAt, rankingAsOf: dec.asOf }, games: [] };
+  assert.equal(dailyRefreshNeeded(dec, aligned, '2026-12-06T22:00:00Z'), false);
+  assert.equal(dailyRefreshNeeded(dec, aligned, '2026-12-07T06:59:00Z'), false);
+  assert.equal(dailyRefreshNeeded(dec, aligned, '2026-12-07T14:30:00Z'), true);
+  const later = { ...dec, asOf: '2026-12-14T14:00:01Z',
+    source: { ...dec.source, fetchedAt: '2026-12-14T14:00:00Z' } };
+  const laterAligned = { ...aligned, source: { ...aligned.source, scheduleAsOf: later.source.fetchedAt, rankingAsOf: later.asOf } };
+  assert.equal(dailyRefreshNeeded(later, laterAligned, '2026-12-15T14:30:00Z'), false);
+});
