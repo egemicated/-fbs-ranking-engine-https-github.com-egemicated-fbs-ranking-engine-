@@ -16,8 +16,8 @@
       "https://api.collegefootballdata.com/games?year=2026&seasonType=both",
       "https://api.collegefootballdata.com/teams/fbs?year=2026"
     ],
-    "fetchedAt": "2026-12-06T14:36:44.289Z",
-    "sha256": "f55939a731dddbe5f1bc2447723a1018c85f75d1f94bd1ca17ba9a6ee2daf8a6",
+    "fetchedAt": "2026-12-09T14:04:32.559Z",
+    "sha256": "bab87b1617ff0881cdf7cfa0d71b538c11b4283ba2adeef8f7cd03fb19e766b3",
     "audit": {
       "incompleteFinals": [
         "401907219",
@@ -140043,6 +140043,326 @@
       "startDate": "2026-12-13T00:45:00.000Z",
       "neutral": false,
       "startTimeTbd": false
+    },
+    {
+      "id": "401874403",
+      "home": "202",
+      "away": "338",
+      "startDate": "2026-12-15T22:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874404",
+      "home": "249",
+      "away": "2084",
+      "startDate": "2026-12-16T02:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401932016",
+      "home": "278",
+      "away": "6",
+      "startDate": "2026-12-17T00:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874405",
+      "home": "2226",
+      "away": "41",
+      "startDate": "2026-12-18T16:00:00.000Z",
+      "neutral": false,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874406",
+      "home": "333",
+      "away": "2132",
+      "startDate": "2026-12-18T19:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874295",
+      "home": "252",
+      "away": "84",
+      "startDate": "2026-12-19T01:00:00.000Z",
+      "neutral": false,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874296",
+      "home": "2633",
+      "away": "2294",
+      "startDate": "2026-12-19T17:00:00.000Z",
+      "neutral": false,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874297",
+      "home": "251",
+      "away": "68",
+      "startDate": "2026-12-19T20:30:00.000Z",
+      "neutral": false,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874298",
+      "home": "2390",
+      "away": "2641",
+      "startDate": "2026-12-20T00:30:00.000Z",
+      "neutral": false,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874407",
+      "home": "2393",
+      "away": "2026",
+      "startDate": "2026-12-21T16:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874408",
+      "home": "326",
+      "away": "2711",
+      "startDate": "2026-12-21T19:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874409",
+      "home": "193",
+      "away": "48",
+      "startDate": "2026-12-22T18:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874410",
+      "home": "290",
+      "away": "2649",
+      "startDate": "2026-12-22T22:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874411",
+      "home": "264",
+      "away": "9",
+      "startDate": "2026-12-23T01:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874412",
+      "home": "55",
+      "away": "309",
+      "startDate": "2026-12-23T19:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874413",
+      "home": "2005",
+      "away": "2636",
+      "startDate": "2026-12-23T22:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401915245",
+      "home": "204",
+      "away": "24",
+      "startDate": "2026-12-24T00:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874414",
+      "home": "167",
+      "away": "2335",
+      "startDate": "2026-12-24T02:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874415",
+      "home": "2655",
+      "away": "2751",
+      "startDate": "2026-12-24T19:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874416",
+      "home": "2439",
+      "away": "21",
+      "startDate": "2026-12-25T00:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874417",
+      "home": "77",
+      "away": "258",
+      "startDate": "2026-12-26T17:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874418",
+      "home": "221",
+      "away": "256",
+      "startDate": "2026-12-26T19:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874419",
+      "home": "153",
+      "away": "356",
+      "startDate": "2026-12-26T20:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874420",
+      "home": "2117",
+      "away": "276",
+      "startDate": "2026-12-26T22:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874422",
+      "home": "2116",
+      "away": "135",
+      "startDate": "2026-12-27T00:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874423",
+      "home": "259",
+      "away": "349",
+      "startDate": "2026-12-28T19:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401915453",
+      "home": "12",
+      "away": "150",
+      "startDate": "2026-12-28T22:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874424",
+      "home": "2579",
+      "away": "151",
+      "startDate": "2026-12-29T19:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874425",
+      "home": "228",
+      "away": "197",
+      "startDate": "2026-12-29T22:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874426",
+      "home": "2483",
+      "away": "248",
+      "startDate": "2026-12-30T02:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874427",
+      "home": "2",
+      "away": "97",
+      "startDate": "2026-12-30T16:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874428",
+      "home": "96",
+      "away": "213",
+      "startDate": "2026-12-30T20:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874429",
+      "home": "158",
+      "away": "57",
+      "startDate": "2026-12-31T17:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874396",
+      "home": "26",
+      "away": "2567",
+      "startDate": "2026-12-31T19:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874430",
+      "home": "145",
+      "away": "30",
+      "startDate": "2026-12-31T20:45:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874431",
+      "home": "142",
+      "away": "239",
+      "startDate": "2027-01-01T00:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874432",
+      "home": "275",
+      "away": "201",
+      "startDate": "2027-01-02T17:00:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874433",
+      "home": "2348",
+      "away": "235",
+      "startDate": "2027-01-02T20:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401923399",
+      "home": "2449",
+      "away": "195",
+      "startDate": "2027-01-02T21:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
+    },
+    {
+      "id": "401874395",
+      "home": "99",
+      "away": "66",
+      "startDate": "2027-01-03T00:30:00.000Z",
+      "neutral": true,
+      "startTimeTbd": false
     }
   ],
   "pendingFcsKickoffs": [
@@ -140051,7 +140371,7 @@
     "2026-12-12T20:00:00.000Z",
     "2026-12-13T00:45:00.000Z"
   ],
-  "asOf": "2026-12-06T14:36:45.059Z",
+  "asOf": "2026-12-09T14:04:33.778Z",
   "update": {
     "schedule": {
       "day": "Daily",
@@ -140059,7 +140379,7 @@
       "minute": 30,
       "timeZone": "Etc/GMT+7"
     },
-    "lastSuccessfulUpdate": "2026-12-06T14:36:45.059Z",
+    "lastSuccessfulUpdate": "2026-12-09T14:04:33.778Z",
     "provider": "CollegeFootballData",
     "apiCallsThisUpdate": 2,
     "policy": "Confirmed completed games available from CFBD at retrieval time"
@@ -140086,6 +140406,6 @@
     "frozenCandidate": "research/frozen-division-comparison-v2.json",
     "promotedAt": "2026-11-06T13:14:17Z"
   },
-  "modelPublishedAt": "2026-12-06T14:36:45.111Z",
+  "modelPublishedAt": "2026-12-09T14:04:33.829Z",
   "publicationHash": "1a9920e5135f7298d1dc49b98f1cf0ea2db674436786b6f174232f66eee2f360"
 }
