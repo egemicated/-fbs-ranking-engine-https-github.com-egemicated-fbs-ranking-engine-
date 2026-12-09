@@ -1,7 +1,8 @@
 name: Cloud refresh orchestration
 on:
   schedule:
-    - cron: '30 14 * * *'
+    - cron: '30 7 * * *'
+      timezone: 'America/Denver'
   workflow_dispatch:
 permissions:
   actions: write
@@ -11,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && vars.CLOUD_REFRESH_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -21,7 +22,7 @@ jobs:
         id: football
         run: |
           set -euo pipefail
-          run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' "repos/$GITHUB_REPOSITORY/actions/workflows/weekly.yml/dispatches" -f ref=main -F 'inputs[scheduled_fallback]=true' --jq .workflow_run_id)
+          run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' "repos/$GITHUB_REPOSITORY/actions/workflows/weekly.yml/dispatches" --input - <<<'{"ref":"main","inputs":{"scheduled_fallback":"true"}}' --jq .workflow_run_id)
           [[ "$run_id" =~ ^[0-9]+$ ]]
           gh run watch "$run_id" --repo "$GITHUB_REPOSITORY" --exit-status
           echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
