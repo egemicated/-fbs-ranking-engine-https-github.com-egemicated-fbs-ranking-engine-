@@ -5,6 +5,7 @@ import { extname, resolve, sep } from 'node:path';
 import { chromium } from 'playwright';
 import { routeHref } from '../frontend/clean-routes.js';
 import { conferenceRecords } from '../frontend/conference-metrics.js';
+import { SCENARIO_CFP_SEASON, SCENARIO_CFP_SELECTION_AT } from '../frontend/cfp-scenario-field.js';
 
 const directory = resolve('static-dist');
 const types = {'.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.css':'text/css','.html':'text/html','.svg':'image/svg+xml','.woff2':'font/woff2','.png':'image/png','.webp':'image/webp','.xml':'application/xml'};
@@ -83,6 +84,10 @@ async function verifyConferenceRecordsSort(page, data) {
 const browser = await chromium.launch({headless:true, ...(process.env.QUALITY_BROWSER ? {executablePath:process.env.QUALITY_BROWSER}:{}), args:['--no-sandbox']});
 const snapshot=JSON.parse(await readFile('static-dist/data/rankings.json','utf8'));
 const fcs=snapshot.fcsRankings[0], fbs=snapshot.rankings[0];
+const scenarioRetired = snapshot.season !== SCENARIO_CFP_SEASON ||
+  Date.parse(snapshot.asOf) >= Date.parse(SCENARIO_CFP_SELECTION_AT);
+const scenarioFill = '[data-scenario-action="fill"]';
+const scenarioEntry = scenarioRetired ? '[data-scenario-page] a[href="/playoff-bracket/"]' : scenarioFill;
 const routes = [
   ['home','.home-hero'], ['polls/ap/-1','.edition-panel'],
   ['rankings','#ranking-results'], ['rankings/fcs','#ranking-results'], ['teams/fcs','.team-grid'], ['team/'+fbs.id,'.team-narrative'],
@@ -90,7 +95,7 @@ const routes = [
   ['conference-strength/quality','.conference-quality-list'], ['compare','.compare-picker'],
   ['sor-compare','[data-sor-evidence] .intelligence-panel'], ['model-report/fbs','.model-report'],
   ['model-report/fcs','.model-report'], ['my-teams','.my-teams-page'],
-  ['bracket/demo','[data-bracket-action="sample"]'], ['cfp-scenarios','[data-scenario-action="fill"]'],
+  ['bracket/demo','[data-bracket-action="sample"]'], ['cfp-scenarios',scenarioEntry],
   ['about','[data-connected-feature] .platform-info'], ['privacy','[data-connected-feature] .platform-info'],
   ['terms','[data-connected-feature] .platform-info'], ['support','[data-connected-feature] .platform-info'],
   ['conference-strength/compare/2025/SEC/Big%20Ten','.conference-game'],
@@ -121,6 +126,11 @@ try {
       await page.locator(selector).first().waitFor({timeout:15000});
       assert.equal(page.url(),address(route),route+' clean URL');
       assert.equal(await page.locator('main h1').count(),1,route+' primary heading');
+      if (route === 'cfp-scenarios' && scenarioRetired) {
+        const scenario = page.locator('[data-scenario-page]');
+        assert.equal(await scenario.getByRole('heading',{name:'Pre-Selection Day scenarios',exact:true}).count(),1);
+        assert.equal(await scenario.locator(scenarioFill).count(),0);
+      }
       if (unifiedSite) {
         assert.equal(await page.locator('header[data-gd-sport="football"] [data-header-account]').count(),1,route+' shared header account slot');
         assert.equal(await page.locator('footer.gd-footer').count(),1,route+' shared footer');

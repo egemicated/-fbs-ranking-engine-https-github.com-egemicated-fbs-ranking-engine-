@@ -18,23 +18,27 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - name: Dispatch guarded football refresh and wait for its result
         id: football
         run: |
           set -euo pipefail
           run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' "repos/$GITHUB_REPOSITORY/actions/workflows/weekly.yml/dispatches" --input - <<<'{"ref":"main","inputs":{"scheduled_fallback":"true"}}' --jq .workflow_run_id)
           [[ "$run_id" =~ ^[0-9]+$ ]]
-          gh run watch "$run_id" --repo "$GITHUB_REPOSITORY" --exit-status
           echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+          node scripts/wait-for-workflow-run.mjs "$run_id" --football
       - name: Dispatch incremental stats only after a source refresh
+        if: steps.football.outputs.refreshed == 'true'
         env:
           RUN_ID: ${{ steps.football.outputs.run_id }}
         run: |
           set -euo pipefail
-          refreshed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs" --jq '[.jobs[].steps[] | select(.conclusion == "success") | .name] | index("Fetch CFBD and calculate rankings") != null and index("Save the weekly snapshot") != null')
-          if [[ "$refreshed" == true ]]; then
-            gh workflow run player-stats.yml --repo "$GITHUB_REPOSITORY" --ref main -f daily=true -f football_run_id="$RUN_ID"
-          fi
+          gh workflow run player-stats.yml --repo "$GITHUB_REPOSITORY" --ref main -f daily=true -f football_run_id="$RUN_ID"
       - name: Dispatch guarded availability refresh during football season
         if: always() && !cancelled()
         run: |
