@@ -7,6 +7,9 @@ permissions:
   contents: read
 jobs:
   collect:
+    concurrency:
+      group: shared-cfbd-provider-production
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
