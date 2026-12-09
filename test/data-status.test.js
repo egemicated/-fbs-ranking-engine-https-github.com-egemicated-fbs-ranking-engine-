@@ -7,6 +7,8 @@ test('public data status preserves distinct publication and retrieval dates', ()
     football: {source:{fetchedAt:'2026-12-06T14:36:44.289Z'}},
     schedule: {source:{scheduleAsOf:'2026-12-06T14:36:44.289Z'}},
     editions: {polls:{ap:[{released:'2026-11-29'},{released:'2026-11-22'}],
+      coaches:[{released:'2026-11-29'},
+        {released:'2026-12-09',releaseDateBasis:'observed',observedAt:'2026-12-09T14:09:30.507Z'}],
       cfp:[{released:'2026-12-01'}]},forge:[{released:'2026-12-06'}]},
     basketball: {snapshot:{asOf:'2026-12-06T14:39:59.049Z'}},
     basketballPolls:{polls:{ap:{pollDate:'2026-11-30'}}},
@@ -14,7 +16,8 @@ test('public data status preserves distinct publication and retrieval dates', ()
   });
   const map = new Map(rows.map(row => [row.name,row]));
   assert.equal(map.get('Football AP poll').date,'2026-11-29');
-  assert.equal(map.get('Football Coaches poll').date,'Not available');
+  assert.equal(map.get('Football Coaches poll').date,'2026-12-09T14:09:30.507Z');
+  assert.equal(map.get('Football Coaches poll').note,'Provider observation time');
   assert.equal(map.get('Basketball results and rankings').date,'2026-12-06T14:39:59.049Z');
   assert.equal(map.get('CFP reviewed field').date,'2026-12-19T01:00:00Z');
   assert.match(map.get('CFP reviewed field').note,/not a synchronization timestamp/);

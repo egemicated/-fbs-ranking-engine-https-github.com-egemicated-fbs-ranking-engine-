@@ -16,13 +16,22 @@ const latest = editions => (Array.isArray(editions) ? editions : [])
   .map(edition => safeDate(edition?.released)).filter(Boolean).sort().at(-1);
 const displayDate = value => safeDate(value) ?? 'Not available';
 
+function pollStatus(name, editions) {
+  const saved = (Array.isArray(editions) ? editions : []).map(edition => {
+    const observed = edition?.releaseDateBasis === 'observed';
+    const date = (observed ? safeDate(edition.observedAt) : null) ?? safeDate(edition?.released);
+    return { date, observed };
+  }).filter(edition => edition.date).sort((a, b) => a.date.localeCompare(b.date)).at(-1);
+  return [name, saved?.date, saved?.observed ? 'Provider observation time' : 'Published poll edition'];
+}
+
 export function dataStatusRows({ football, schedule, editions, basketball, basketballPolls, bracket }) {
   const rows = [
     ['Football results and statistical rankings', football?.source?.fetchedAt, 'Provider retrieval cutoff'],
     ['Football schedules and weekly picks', schedule?.source?.scheduleAsOf, 'Saved schedule cutoff'],
-    ['Football AP poll', latest(editions?.polls?.ap), 'Published poll edition'],
-    ['Football Coaches poll', latest(editions?.polls?.coaches), 'Published poll edition'],
-    ['College Football Playoff rankings', latest(editions?.polls?.cfp), 'Published poll edition'],
+    pollStatus('Football AP poll', editions?.polls?.ap),
+    pollStatus('Football Coaches poll', editions?.polls?.coaches),
+    pollStatus('College Football Playoff rankings', editions?.polls?.cfp),
     ['Forge football ballot', latest(editions?.forge), 'AI-authored edition; separate from provider refresh'],
     ['Basketball results and rankings', basketball?.snapshot?.asOf, 'Model data cutoff'],
     ['Basketball AP poll', basketballPolls?.polls?.ap?.pollDate, 'Published poll edition'],
