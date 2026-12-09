@@ -1,0 +1,46 @@
+name: Cloud poll orchestration
+on:
+  schedule:
+    - cron: '30 16 * 8-12,1 0,1'
+      timezone: 'America/New_York'
+    - cron: '30 20 * 11-12 *'
+      timezone: 'America/New_York'
+    - cron: '15 16 * 1-4,11-12 1'
+      timezone: 'America/New_York'
+    - cron: '15 10 * 1-4,11-12 2'
+      timezone: 'America/New_York'
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: cloud-poll-orchestration
+  queue: max
+jobs:
+  dispatch:
+    if: github.ref == 'refs/heads/main' && vars.CLOUD_REFRESH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SLOT: ${{ github.event.schedule }}
+      BASKETBALL_ENABLED: ${{ vars.BASKETBALL_REFRESH_ENABLED }}
+    steps:
+      - name: Dispatch the existing bounded poll publisher
+        run: |
+          set -euo pipefail
+          case "$SLOT" in
+            '30 16 * 8-12,1 0,1')
+              workflow=ap-archive.yml; payload='{"ref":"main","inputs":{"scope":"weekend"}}' ;;
+            '30 20 * 11-12 *')
+              workflow=ap-archive.yml; payload='{"ref":"main","inputs":{"scope":"cfp"}}' ;;
+            '15 16 * 1-4,11-12 1')
+              [[ "$BASKETBALL_ENABLED" == true ]] || exit 0
+              workflow=basketball-polls.yml; payload='{"ref":"main","inputs":{"mode":"primary"}}' ;;
+            '15 10 * 1-4,11-12 2')
+              [[ "$BASKETBALL_ENABLED" == true ]] || exit 0
+              workflow=basketball-polls.yml; payload='{"ref":"main","inputs":{"mode":"recovery"}}' ;;
+            *) echo '::error::Unknown poll schedule'; exit 1 ;;
+          esac
+          run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/dispatches" --input - --jq .workflow_run_id <<<"$payload")
+          [[ "$run_id" =~ ^[0-9]+$ ]]
+          gh run watch "$run_id" --repo "$GITHUB_REPOSITORY" --exit-status
