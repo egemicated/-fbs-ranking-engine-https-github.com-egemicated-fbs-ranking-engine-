@@ -18,6 +18,9 @@ concurrency:
 
 jobs:
   archive:
+    concurrency:
+      group: shared-cfbd-provider-production
+      queue: max
     if: github.ref == 'refs/heads/main' && vars.BASKETBALL_REFRESH_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
