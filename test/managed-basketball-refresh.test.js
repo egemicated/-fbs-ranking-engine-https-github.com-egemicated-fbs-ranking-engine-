@@ -22,6 +22,15 @@ const decision = (mode, checks, now, games = dataset.games) => decideManagedBask
   dataset: { ...dataset, games }, now,
 });
 
+test('basketball refresh and poll publications remain queued across both workflow and provider locks', async () => {
+  const workflows = await Promise.all(['basketball-refresh', 'basketball-polls'].map(name =>
+    readFile(new URL(`../.github/workflows/${name}.yml`, import.meta.url), 'utf8')));
+  for (const workflow of workflows) {
+    assert.match(workflow, /^concurrency:\s+group: production-basketball-refresh\s+queue: max$/m);
+    assert.match(workflow, /^    concurrency:\s+group: shared-cfbd-provider-production\s+queue: max$/m);
+  }
+});
+
 test('workflow dispatch slots and operational guard agree across Denver DST and delayed starts', async () => {
   const workflow = await readFile(new URL('../.github/workflows/basketball-refresh.yml', import.meta.url), 'utf8');
   const slots = Object.entries(managedBasketballSlots).map(([cron, { mode }]) => [mode, cron]);

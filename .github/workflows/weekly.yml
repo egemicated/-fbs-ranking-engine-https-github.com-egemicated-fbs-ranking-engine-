@@ -223,11 +223,21 @@ jobs:
           # exact-main quality gate explicitly so Render can verify it.
           gh workflow run test.yml --ref main
       - name: Grade playoff brackets from the saved finals
-        if: steps.weekly-picks.outcome == 'success'
+        # A scheduled no-change check can retry grading from the committed slate.
+        if: >-
+          ${{ !cancelled() && ((steps.saved-snapshot.outcome == 'success' &&
+          (steps.weekly-picks.outcome == 'success' || steps.kickoff-check.outputs.updated == 'true')) ||
+          (inputs.scheduled_fallback && steps.kickoff-check.outcome == 'success' &&
+          steps.kickoff-check.outputs.updated == 'false')) }}
         continue-on-error: true
         env:
           CFP_SUPABASE_SECRET_KEY: ${{ secrets.CFP_SUPABASE_SECRET_KEY }}
-        run: node scripts/sync-cfp-bracket.js
+        run: |
+          if ! node scripts/sync-cfp-bracket.js --weekly; then
+            echo '::warning::CFP grading failed. The next football check can retry from saved finals.'
+            echo 'CFP grading failed. The next football check can retry from saved finals.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
       - name: Retry configured support-request notifications
         if: ${{ !cancelled() && (!inputs.scheduled_fallback || steps.schedule.outputs.needed == 'true') }}
         continue-on-error: true

@@ -24,6 +24,11 @@ export function pageHero({
 
 export const platformEmpty = message => `<p class="gd-empty">${escapeHtml(message)}</p>`;
 
+export function officialFcsBracketLink(season) {
+  if (!Number.isInteger(season) || season < 1000 || season > 9999) return '';
+  return `<p class="compact-note"><a href="https://www.ncaa.com/brackets/football/fcs/${season}">Official NCAA FCS championship bracket</a></p>`;
+}
+
 export function rankingComparisonTable({ caption, columns, renderTeam }) {
   const rows = Array.from({ length: 25 }, (_, index) => {
     const rank = index + 1;

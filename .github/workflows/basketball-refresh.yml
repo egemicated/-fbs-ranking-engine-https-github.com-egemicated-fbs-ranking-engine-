@@ -24,7 +24,7 @@ permissions:
 
 concurrency:
   group: production-basketball-refresh
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   refresh:

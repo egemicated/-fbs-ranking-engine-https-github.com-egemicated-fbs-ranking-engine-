@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { buildWeeklySnapshot } from '../src/weekly.js';
 import { UPDATE_SCHEDULE } from '../src/refresh-schedule.js';
 import { rankSeason } from '../src/engine.js';
@@ -52,7 +53,9 @@ test('weekly CFBD input saves only timed unresolved FCS kickoffs for the refresh
   assert.equal(Object.hasOwn(publicRankings(snapshot, '/teams'), 'pendingFcsKickoffs'), false);
   assert.equal(Object.hasOwn(publicRankings(snapshot, '/teams'), 'futureFixtures'), false);
 });
-test('the single daily update uses a fixed Mountain Standard Time slot', () => {
+test('the single daily update uses a fixed Mountain Standard Time slot', async () => {
+  const cloudWorkflow = await readFile(new URL('../.github/workflows/cloud-refresh.yml', import.meta.url), 'utf8');
+  assert.match(cloudWorkflow, /^  schedule:\r?\n    - cron: '30 14 \* \* \*'\r?\n  workflow_dispatch:$/m);
   const localTime = new Intl.DateTimeFormat('en-US', { timeZone: UPDATE_SCHEDULE.timeZone, weekday: 'long',
     hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
   assert.equal(localTime.format(new Date('2026-10-25T14:30:00Z')), 'Sunday 07:30');
