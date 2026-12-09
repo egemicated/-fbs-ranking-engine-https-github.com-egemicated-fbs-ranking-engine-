@@ -26,6 +26,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    concurrency:
+      group: shared-cfbd-provider-production
+      queue: max
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
