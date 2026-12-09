@@ -22,6 +22,15 @@ const decision = (mode, checks, now, games = dataset.games) => decideManagedBask
   dataset: { ...dataset, games }, now,
 });
 
+test('basketball refresh and poll publications remain queued across both workflow and provider locks', async () => {
+  const workflows = await Promise.all(['basketball-refresh', 'basketball-polls'].map(name =>
+    readFile(new URL(`../.github/workflows/${name}.yml`, import.meta.url), 'utf8')));
+  for (const workflow of workflows) {
+    assert.match(workflow, /^concurrency:\s+group: production-basketball-refresh\s+queue: max$/m);
+    assert.match(workflow, /^    concurrency:\s+group: shared-cfbd-provider-production\s+queue: max$/m);
+  }
+});
+
 test('workflow dispatch slots and operational guard agree across Denver DST and delayed starts', async () => {
   const workflow = await readFile(new URL('../.github/workflows/basketball-refresh.yml', import.meta.url), 'utf8');
   const slots = Object.entries(managedBasketballSlots).map(([cron, { mode }]) => [mode, cron]);
@@ -30,7 +39,13 @@ test('workflow dispatch slots and operational guard agree across Denver DST and 
   assert.deepEqual(dispatchSlots, slots);
   assert.deepEqual(workflow.match(/options: \[([^\]]+)\]/)?.[1].split(', '),
     ['seed', 'manual', ...slots.map(([mode]) => mode)]);
-  assert.doesNotMatch(workflow, /^  schedule:/m);
+  // Native schedules must agree exactly with the established local slot contract.
+  const nativeSlots = [...workflow.matchAll(/^    - cron: '([^']+)'\r?\n      timezone: '([^']+)'$/gm)]
+    .map(([, cron, zone]) => [cron, zone]);
+  assert.deepEqual(nativeSlots, slots.map(([, cron]) => [cron, 'America/Denver']));
+  assert.ok(workflow.includes("github.event_name != 'schedule' || vars.CLOUD_REFRESH_ENABLED == 'true'"));
+  assert.ok(workflow.includes('SCHEDULE_CRON: ${{ github.event.schedule }}'));
+  assert.ok(workflow.includes('node scripts/run-basketball-refresh.mjs --mode scheduled --cron "$SCHEDULE_CRON" --queued "$created_at"'));
   assert.ok(workflow.includes('created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)'));
   assert.ok(workflow.includes('node scripts/run-basketball-refresh.mjs --mode scheduled --cron "$cron" --queued "$created_at"'));
   const cron = Object.keys(managedBasketballSlots)[0];

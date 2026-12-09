@@ -58,6 +58,11 @@ export function dailyRefreshNeeded(snapshot, picks, now = new Date()) {
   if (fetchedDay < mountainSunday(currentTime)) return true;
   if (fetchedDay === mountainDay(currentTime)) return false;
 
+  // Selection week: new bowl and playoff matchups may not exist in the saved slate.
+  // Limit extra acquisition to one guarded refresh per day in this window.
+  const calendar = new Date(mountainDay(currentTime));
+  if (calendar.getUTCMonth() === 11 && calendar.getUTCDate() <= 14) return true;
+
   // Include recent games still unconfirmed at an earlier refresh.
   return hasUnresolvedKickoff(snapshot, picks, kickoff =>
     kickoff >= currentTime - resultsLookback && kickoff < currentTime - minimumElapsed);

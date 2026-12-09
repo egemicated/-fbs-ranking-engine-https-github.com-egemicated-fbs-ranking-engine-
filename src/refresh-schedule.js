@@ -1,4 +1,4 @@
-// Live publication schedule for the daily Codex refresh.
+// Live publication schedule for the daily football refresh.
 // The older value in src/weekly.js is kept in that frozen research input.
 // The production publisher replaces it before committing the snapshot.
 export const UPDATE_SCHEDULE = Object.freeze({

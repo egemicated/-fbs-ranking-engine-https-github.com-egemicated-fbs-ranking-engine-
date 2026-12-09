@@ -104,3 +104,14 @@ test('the daily dispatch retains provider guards and stats require a completed f
   assert.match(bracket, /\bpush\) mode=selection/);
   assert.match(weekly, /node scripts\/sync-cfp-bracket\.js/);
 });
+
+test('CFP grading retries from a committed slate without acquiring new provider data', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/weekly.yml', import.meta.url), 'utf8');
+  const grading = workflow.split(/\n      - /).find(step => step.startsWith('name: Grade playoff brackets'));
+  assert.ok(grading);
+  assert.match(grading, /!cancelled\(\) && \(\(steps\.saved-snapshot\.outcome == 'success' &&\s+\(steps\.weekly-picks\.outcome == 'success' \|\| steps\.kickoff-check\.outputs\.updated == 'true'\)\)/);
+  assert.match(grading, /inputs\.scheduled_fallback && steps\.kickoff-check\.outcome == 'success' &&\s+steps\.kickoff-check\.outputs\.updated == 'false'/);
+  assert.match(grading, /node scripts\/sync-cfp-bracket\.js --weekly\b/);
+  assert.doesNotMatch(grading, /CFBD_API_KEY|--game-night/);
+  assert.match(grading, /continue-on-error: true[\s\S]+::warning::CFP grading failed\.[\s\S]+GITHUB_STEP_SUMMARY/);
+});

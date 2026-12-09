@@ -1,0 +1,117 @@
+{
+  "season": 2026,
+  "lockAt": "2026-12-19T01:00:00Z",
+  "slots": [
+    {
+      "id": "r1-1",
+      "round": 1,
+      "kickoff": "2026-12-19T20:30:00Z",
+      "home": "Texas",
+      "away": "Boise State",
+      "homeFrom": null,
+      "awayFrom": null,
+      "homeSeed": 5,
+      "awaySeed": 12
+    },
+    {
+      "id": "r1-2",
+      "round": 1,
+      "kickoff": "2026-12-19T01:00:00Z",
+      "home": "BYU",
+      "away": "Indiana",
+      "homeFrom": null,
+      "awayFrom": null,
+      "homeSeed": 8,
+      "awaySeed": 9
+    },
+    {
+      "id": "r1-3",
+      "round": 1,
+      "kickoff": "2026-12-19T17:00:00Z",
+      "home": "Tennessee",
+      "away": "Iowa",
+      "homeFrom": null,
+      "awayFrom": null,
+      "homeSeed": 6,
+      "awaySeed": 11
+    },
+    {
+      "id": "r1-4",
+      "round": 1,
+      "kickoff": "2026-12-20T00:30:00Z",
+      "home": "Miami",
+      "away": "Texas Tech",
+      "homeFrom": null,
+      "awayFrom": null,
+      "homeSeed": 7,
+      "awaySeed": 10
+    },
+    {
+      "id": "qf-1",
+      "round": 2,
+      "kickoff": "2027-01-02T01:00:00Z",
+      "home": "Wake Forest",
+      "away": null,
+      "homeFrom": null,
+      "awayFrom": "r1-1",
+      "homeSeed": 4
+    },
+    {
+      "id": "qf-2",
+      "round": 2,
+      "kickoff": "2027-01-01T21:00:00Z",
+      "home": "Georgia",
+      "away": null,
+      "homeFrom": null,
+      "awayFrom": "r1-2",
+      "homeSeed": 1
+    },
+    {
+      "id": "qf-3",
+      "round": 2,
+      "kickoff": "2027-01-01T17:00:00Z",
+      "home": "Notre Dame",
+      "away": null,
+      "homeFrom": null,
+      "awayFrom": "r1-3",
+      "homeSeed": 3
+    },
+    {
+      "id": "qf-4",
+      "round": 2,
+      "kickoff": "2026-12-31T00:30:00Z",
+      "home": "Utah",
+      "away": null,
+      "homeFrom": null,
+      "awayFrom": "r1-4",
+      "homeSeed": 2
+    },
+    {
+      "id": "sf-1",
+      "round": 3,
+      "kickoff": "2027-01-15T00:30:00Z",
+      "home": null,
+      "away": null,
+      "homeFrom": "qf-2",
+      "awayFrom": "qf-1"
+    },
+    {
+      "id": "sf-2",
+      "round": 3,
+      "kickoff": "2027-01-16T00:30:00Z",
+      "home": null,
+      "away": null,
+      "homeFrom": "qf-3",
+      "awayFrom": "qf-4"
+    },
+    {
+      "id": "final",
+      "round": 4,
+      "kickoff": "2027-01-26T00:30:00Z",
+      "home": null,
+      "away": null,
+      "homeFrom": "sf-1",
+      "awayFrom": "sf-2"
+    }
+  ]
+}

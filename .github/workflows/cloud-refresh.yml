@@ -1,0 +1,43 @@
+name: Cloud refresh orchestration
+on:
+  # 14:30 UTC is 7:30 a.m. MST year-round.
+  schedule:
+    - cron: '30 14 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: cloud-refresh-orchestration
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && vars.CLOUD_REFRESH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Dispatch guarded football refresh and wait for its result
+        id: football
+        run: |
+          set -euo pipefail
+          run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' "repos/$GITHUB_REPOSITORY/actions/workflows/weekly.yml/dispatches" --input - <<<'{"ref":"main","inputs":{"scheduled_fallback":"true"}}' --jq .workflow_run_id)
+          [[ "$run_id" =~ ^[0-9]+$ ]]
+          gh run watch "$run_id" --repo "$GITHUB_REPOSITORY" --exit-status
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+      - name: Dispatch incremental stats only after a source refresh
+        env:
+          RUN_ID: ${{ steps.football.outputs.run_id }}
+        run: |
+          set -euo pipefail
+          refreshed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/jobs" --jq '[.jobs[].steps[] | select(.conclusion == "success") | .name] | index("Fetch CFBD and calculate rankings") != null and index("Save the weekly snapshot") != null')
+          if [[ "$refreshed" == true ]]; then
+            gh workflow run player-stats.yml --repo "$GITHUB_REPOSITORY" --ref main -f daily=true -f football_run_id="$RUN_ID"
+          fi
+      - name: Dispatch guarded availability refresh during football season
+        if: always() && !cancelled()
+        run: |
+          case "$(TZ=Etc/GMT+7 date +%m)" in
+            08|09|10|11|12|01) gh workflow run player-availability.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=overnight ;;
+          esac

@@ -1,6 +1,15 @@
 name: Basketball source refresh
-run-name: ${{ format('Basketball refresh ({0})', inputs.mode) }}
+run-name: ${{ format('Basketball refresh ({0})', github.event.schedule || inputs.mode) }}
 on:
+  schedule:
+    - cron: '15 4 * 1-4,11-12 *'
+      timezone: 'America/Denver'
+    - cron: '15 6 * 1-4,11-12 *'
+      timezone: 'America/Denver'
+    - cron: '15 10 * 1-4,11-12 *'
+      timezone: 'America/Denver'
+    - cron: '45 22 * 3-4 *'
+      timezone: 'America/Denver'
   workflow_dispatch:
     inputs:
       mode:
@@ -15,11 +24,14 @@ permissions:
 
 concurrency:
   group: production-basketball-refresh
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main' && (inputs.mode == 'seed' || vars.BASKETBALL_REFRESH_ENABLED == 'true')
+    concurrency:
+      group: shared-cfbd-provider-production
+      queue: max
+    if: github.ref == 'refs/heads/main' && (inputs.mode == 'seed' || vars.BASKETBALL_REFRESH_ENABLED == 'true') && (github.event_name != 'schedule' || vars.CLOUD_REFRESH_ENABLED == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 14
     steps:
@@ -41,12 +53,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REFRESH_MODE: ${{ inputs.mode }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
           BASKETBALL_SHARED_ACCOUNT_VERIFIED: ${{ vars.BASKETBALL_SHARED_ACCOUNT_VERIFIED }}
           BASKETBALL_REFRESH_CACHE_KEY: ${{ secrets.BASKETBALL_REFRESH_CACHE_KEY }}
           BASKETBALL_REFRESH_SEED_URL: ${{ inputs.mode == 'seed' && secrets.BASKETBALL_REFRESH_SEED_URL || '' }}
         run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+            node scripts/run-basketball-refresh.mjs --mode scheduled --cron "$SCHEDULE_CRON" --queued "$created_at"
+            exit 0
+          fi
           case "$REFRESH_MODE" in
             primary) cron='15 4 * 1-4,11-12 *' ;;
             recovery) cron='15 6 * 1-4,11-12 *' ;;

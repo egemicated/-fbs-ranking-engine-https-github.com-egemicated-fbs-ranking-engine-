@@ -4,7 +4,7 @@ import { ACCOUNT_ROUTE_EVENT, isAccountCallbackUrl, pendingAccountRoute, safeAcc
 import { routeFromUrl, routeHref } from './clean-routes.js';
 import { APP_NAVIGATION_EVENT, internalNavigationTarget, navigateApp, replaceLegacyAppUrl } from './clean-navigation.js';
 import { formatNumber, formatProbability, formatRecord, formatSorScore, indefiniteArticle, sorEligibleRecord } from './format.js?v=sor-transparency';
-import { matchupTeamCard, pageHero, rankingComparisonTable } from './platform-presentation.js';
+import { matchupTeamCard, officialFcsBracketLink, pageHero, rankingComparisonTable } from './platform-presentation.js';
 
 const BRAND = 'The Games Decide';
 const main = document.querySelector('#main');
@@ -1329,7 +1329,7 @@ function renderWeeklyPicks(picks) {
   }
   main.innerHTML = `${banner('Matchup lab · Predictive Strength', 'WEEKLY PICKS', 'See the model’s win chances for scheduled games and how its saved picks did once the scores were final.')}
     <div class="wrap page-content">${matchupNav('weekly')}<section class="panel weekly-picks" aria-labelledby="weekly-picks-title">
-    <div class="panel-body"><h2 id="weekly-picks-title">${state.snapshot.season} ${label} schedule and picks</h2>${group}${body}</div></section></div>`;
+    <div class="panel-body"><h2 id="weekly-picks-title">${state.snapshot.season} ${label} schedule and picks</h2>${group}${fcs ? officialFcsBracketLink(state.snapshot.season) : ''}${body}</div></section></div>`;
   if (status === 'loading') picks.request ??= loadWeeklyPicks(picks);
   if (status === 'ready') focusLinkedGame('weekly-game-', route()[fcs ? 4 : 3]);
 }

@@ -18,6 +18,7 @@ import { loadConferencePublications } from '../src/conference-publication.js';
 import { requireRenderReleaseChecks } from './require-release-checks.mjs';
 import { assertPublicationBundle } from '../src/publication-integrity.js';
 import { applySecurityMetadata } from '../src/security-policy.js';
+import { writeDataStatus } from './data-status.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const { values: options } = parseArgs({ options: {
@@ -163,4 +164,5 @@ if (basketballExists) {
     football:publicSnapshot, authUrl:accountConfig.url});
   console.log(`Prerendered ${basketball.pages} basketball and shared pages from publication ${basketball.version}`);
 }
+await writeDataStatus({ root, output, basketballDirectory, football:input, schedule:fbsPicks });
 console.log(`Ready: ${snapshot.season} static rankings for ${snapshot.fbsTeams} FBS and ${snapshot.fcsTeams ?? 0} FCS teams${performance ? ' with experimental Performance' : ''}`);
