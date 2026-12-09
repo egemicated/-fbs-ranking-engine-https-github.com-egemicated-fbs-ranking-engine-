@@ -21,7 +21,9 @@ export function footballWeekendPollWindow(now, slate, releaseAt) {
   const { date, hour } = easternTime(releaseAt ?? now);
   const calendar = new Date(date + 'T00:00:00Z');
   const weekday = calendar.getUTCDay();
-  if (!releaseAt && weekday > 1) return null;
+  // A missed Sunday/Monday check can recover through Wednesday. Do not
+  // turn late-week or bowl-only slates into new regular-season editions.
+  if (!releaseAt && weekday > 3) return null;
   const sunday = new Date(calendar.getTime() - weekday * dayMs);
   const firstDay = new Date(sunday.getTime() - 7 * dayMs).toISOString().slice(0, 10);
   const sundayDay = sunday.toISOString().slice(0, 10);
@@ -38,5 +40,5 @@ export function footballWeekendPollWindow(now, slate, releaseAt) {
   const week = [...weeks].filter(([, games]) => games >= 2).map(([week]) => week).sort((a, b) => b - a)[0];
   if (week == null) return null;
   return { week, expectedAfter: releaseAt ? date : sundayDay,
-    open: releaseAt ? now >= releaseAt : weekday === 1 || hour >= 14 };
+    open: releaseAt ? now >= releaseAt : weekday >= 1 || hour >= 14 };
 }
