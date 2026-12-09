@@ -1,6 +1,11 @@
 name: Basketball source refresh
 run-name: ${{ format('Basketball refresh ({0})', inputs.mode) }}
 on:
+  schedule:
+    - cron: '15 4 * 1-4,11-12 *'
+    - cron: '15 6 * 1-4,11-12 *'
+    - cron: '15 10 * 1-4,11-12 *'
+    - cron: '45 22 * 3-4 *'
   workflow_dispatch:
     inputs:
       mode:
@@ -41,12 +46,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REFRESH_MODE: ${{ inputs.mode }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
           BASKETBALL_SHARED_ACCOUNT_VERIFIED: ${{ vars.BASKETBALL_SHARED_ACCOUNT_VERIFIED }}
           BASKETBALL_REFRESH_CACHE_KEY: ${{ secrets.BASKETBALL_REFRESH_CACHE_KEY }}
           BASKETBALL_REFRESH_SEED_URL: ${{ inputs.mode == 'seed' && secrets.BASKETBALL_REFRESH_SEED_URL || '' }}
         run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+            node scripts/run-basketball-refresh.mjs --mode scheduled --cron "$SCHEDULE_CRON" --queued "$created_at"
+            exit 0
+          fi
           case "$REFRESH_MODE" in
             primary) cron='15 4 * 1-4,11-12 *' ;;
             recovery) cron='15 6 * 1-4,11-12 *' ;;
