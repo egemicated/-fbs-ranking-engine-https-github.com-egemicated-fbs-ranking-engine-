@@ -169,3 +169,25 @@ test('a conflicting official CFP response cannot leave partial changes in either
     assert.deepEqual(await archive(), history);
   });
 });
+
+
+test('Wednesday recovery targets the original Sunday and never re-fetches complete editions', async () => {
+  const clock = () => new Date('2026-11-25T21:30:00Z');
+  assert.deepEqual(footballWeekendPollWindow(clock(), slate),
+    { week: 12, expectedAfter: '2026-11-22', open: true });
+  assert.equal(footballWeekendPollWindow(new Date('2026-11-26T15:00:00Z'), slate), null);
+  await withArchive(async options => {
+    let calls = 0;
+    const run = { ...options, scope: 'weekend', key: 'test-only', clock,
+      fetcher: async url => {
+        calls++;
+        return new URL(url).hostname === 'site.api.espn.com' ? ap('2026-11-22T08:00Z') : coaches();
+      } };
+    assert.deepEqual((await publishFootballPolls(run)).map(row => row.status), ['saved', 'saved']);
+    assert.deepEqual((await publishFootballPolls(run)).map(row => row.status), ['current', 'current']);
+    assert.equal(calls, 2);
+    const late = await publishFootballPolls({ ...run, clock: () => new Date('2026-11-26T15:00:00Z') });
+    assert.deepEqual(late.map(row => row.status), ['no-due', 'no-due']);
+    assert.equal(calls, 2);
+  });
+});
