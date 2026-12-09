@@ -28,6 +28,9 @@ concurrency:
 
 jobs:
   refresh:
+    concurrency:
+      group: shared-cfbd-provider-production
+      queue: max
     if: github.ref == 'refs/heads/main' && (inputs.mode == 'seed' || vars.BASKETBALL_REFRESH_ENABLED == 'true') && (github.event_name != 'schedule' || vars.CLOUD_REFRESH_ENABLED == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 14
