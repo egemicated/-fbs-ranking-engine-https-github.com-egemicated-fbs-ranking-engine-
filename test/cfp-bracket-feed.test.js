@@ -104,3 +104,27 @@ test('makes one metered CFBD request and does not send either secret to the wron
   await assert.rejects(publishCfpSync(creds, 2025, bracket, results, { observedAt: finalCutoff,
     fetcher: async () => new Response('untrusted content', { status: 403 }) }), /^Error: Supabase CFP sync failed \(HTTP 403\)$/);
 });
+
+test('validates the reviewed 2026 selection field, seeds, lock and all feeder paths', async () => {
+  const field = JSON.parse(await readFile(new URL('../data/cfp-bracket-2026.json', import.meta.url), 'utf8'));
+  const latest = JSON.parse(await readFile(new URL('../published/latest.json', import.meta.url), 'utf8'));
+  const verified = validateCfpBracket(field, 2026, new Set(latest.rankings.map(team => team.name)));
+  assert.equal(verified.lockAt, '2026-12-19T01:00:00Z');
+  assert.deepEqual(verified.slots.slice(0, 4).map(slot => [slot.home, slot.away, slot.homeSeed, slot.awaySeed]), [
+    ['Texas', 'Boise State', 5, 12], ['BYU', 'Indiana', 8, 9],
+    ['Tennessee', 'Iowa', 6, 11], ['Miami', 'Texas Tech', 7, 10],
+  ]);
+  assert.deepEqual(verified.slots.slice(4, 8).map(slot => [slot.home, slot.homeSeed, slot.awayFrom]), [
+    ['Wake Forest', 4, 'r1-1'], ['Georgia', 1, 'r1-2'],
+    ['Notre Dame', 3, 'r1-3'], ['Utah', 2, 'r1-4'],
+  ]);
+  assert.deepEqual(verified.slots.slice(8).map(slot => [slot.homeFrom, slot.awayFrom]), [
+    ['qf-2', 'qf-1'], ['qf-3', 'qf-4'], ['sf-1', 'sf-2'],
+  ]);
+  assert.deepEqual(verified.slots.map(slot => slot.kickoff), [
+    '2026-12-19T20:30:00Z', '2026-12-19T01:00:00Z', '2026-12-19T17:00:00Z', '2026-12-20T00:30:00Z',
+    '2027-01-02T01:00:00Z', '2027-01-01T21:00:00Z', '2027-01-01T17:00:00Z', '2026-12-31T00:30:00Z',
+    '2027-01-15T00:30:00Z', '2027-01-16T00:30:00Z', '2027-01-26T00:30:00Z',
+  ]);
+  assert.deepEqual(selectCfpResults(verified, [], '2026-12-18T00:00:00Z'), {});
+});
