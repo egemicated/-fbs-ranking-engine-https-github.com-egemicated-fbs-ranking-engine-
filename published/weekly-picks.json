@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "asOf": "2026-12-09T14:04:35.394Z",
-  "kickoffVerificationAsOf": "2026-12-09T14:04:35.394Z",
+  "asOf": "2026-12-11T07:15:18.593Z",
+  "kickoffVerificationAsOf": "2026-12-11T07:15:18.593Z",
   "source": {
     "provider": "cfbd",
-    "scheduleAsOf": "2026-12-09T14:04:32.559Z",
-    "rankingAsOf": "2026-12-09T14:04:33.778Z",
+    "scheduleAsOf": "2026-12-11T07:15:15.681Z",
+    "rankingAsOf": "2026-12-11T07:15:16.778Z",
     "snapshotHash": "84e1346e7d90fc6a42d5f51ae31893c36fa74943ce07a68ed30e404466326604",
     "modelVersion": "0.2.0",
     "probabilityScale": 6.147406563247917,
@@ -19047,7 +19047,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-11T07:15:18.593Z",
+        "homeWinProbability": 0.6513424954692918,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
