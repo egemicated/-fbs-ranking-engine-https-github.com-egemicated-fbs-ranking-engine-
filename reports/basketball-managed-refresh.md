@@ -4,7 +4,7 @@ The candidate workflow uses the existing GitHub Actions and Render release path.
 
 ## Schedule and freshness
 
-Times are Mountain Time. The basketball scheduler uses `America/Denver`, so the local hour stays fixed when UTC offsets change. GitHub may delay or drop a scheduled run. The backup uses the nominal schedule date and the encrypted primary outcome. [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+Times are Mountain Time. GitHub starts an hourly UTC check during basketball season. The workflow calculates each slot in `America/Denver`, keeping the nominal local time fixed through daylight saving changes. A run can enter only the two-hour window that was open when GitHub queued it. A repeated automatic run reuses successful cached inputs or leaves a failed acquisition for the separate recovery slot. GitHub may delay or drop a scheduled check. [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
 | Operation | Local time | Metered requests | Evidence and recovery |
 | --- | --- | --- | --- |

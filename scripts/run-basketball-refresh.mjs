@@ -9,7 +9,8 @@ import { acquireBasketballSeason, loadBasketballPrevious, planBasketballSeason, 
 import { CAPTURE_HOURS } from '../basketball/model-ledger.js';
 import { localRefreshDay } from '../basketball/refresh-orchestration.js';
 import {
-  activeBasketballYear, assembleBasketballState, basketballRefreshPaths, basketballScheduleEvent, checkBasketballDeployment,
+  activeBasketballYear, assembleBasketballState, basketballAutomaticScheduleEvent, basketballRefreshPaths,
+  basketballScheduleEvent, checkBasketballDeployment,
   decideManagedBasketballRefresh, openBasketballState, readBasketballSeed, reconcileSharedBasketballQuota,
   restoreBasketballState, saveSealedBasketballState, unresolvedBasketballGames,
 } from '../basketball/managed-refresh.mjs';
@@ -68,7 +69,7 @@ async function monitor(ops, detail = {}, now = new Date()) {
     `- Production verification: ${deployment}`,
     `- Games reconciled in this run: ${detail.reconciled ?? 0}. Cached elapsed games awaiting results: ${detail.pending ?? 'unknown'}.`,
     `- Shared quota: ${detail.quotaVerified ? 'verified before acquisition' : 'no metered acquisition started or quota could not be verified'}. Basketball attempts this run: ${detail.metered ?? 0}.`,
-    '- Scheduled refresh: 7:30 a.m. MST on eligible days.',
+    '- Basketball windows: 4:15 a.m. primary, 6:15 a.m. recovery, and 10:15 a.m. pregame in Denver.',
     ...(basketballAge > 34 && [1, 2, 3, 4, 11, 12].includes(Number(localRefreshDay(now).slice(5, 7)))
       ? ['- Basketball source check is late. Review the latest daily refresh.'] : []),
     '',
@@ -153,6 +154,23 @@ async function main() {
     input: { type: 'string' }, output: { type: 'string' },
   } });
   const now = new Date(), activeYear = activeBasketballYear(now);
+  let automaticEvent;
+  if (['plan-automatic', 'automatic'].includes(values.mode)) {
+    assertManagedRunner();
+    if (process.env.GITHUB_EVENT_NAME !== 'schedule') throw new Error('Only native wake-ups can use automatic basketball slots.');
+    automaticEvent = basketballAutomaticScheduleEvent(new Date(values.queued), now);
+    const eligible = automaticEvent.mode !== 'expired';
+    if (values.mode === 'plan-automatic') {
+      if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `eligible=${eligible}\n`);
+      console.log(eligible ? `Basketball ${automaticEvent.mode} slot: ${automaticEvent.at.toISOString()}.`
+        : 'No Denver basketball slot is due within the automatic window.');
+      return;
+    }
+    if (!eligible) {
+      console.log('The automatic basketball window closed before processing. No acquisition started.');
+      return;
+    }
+  }
   const cacheKey = process.env.BASKETBALL_REFRESH_CACHE_KEY;
   if (values.mode === 'verify' || values.mode === 'verify-seed') {
     const { footballKey, basketballKey } = managedCredentials();
@@ -188,7 +206,7 @@ async function main() {
     return;
   }
   assertManagedRunner();
-  if (!['seed', 'scheduled', 'manual'].includes(values.mode)) throw new Error('Unknown basketball refresh mode.');
+  if (!['seed', 'scheduled', 'manual', 'automatic'].includes(values.mode)) throw new Error('Unknown basketball refresh mode.');
   const existingEnvelope = await readOptionalJson(paths.sealedPath);
   if (values.mode === 'seed' && existingEnvelope) throw new Error('A validated working cache already exists. Retain it instead of overwriting live forecast history.');
   const envelope = existingEnvelope ?? (values.mode === 'seed' && await readBasketballSeed(process.env.BASKETBALL_REFRESH_SEED_URL));
@@ -206,19 +224,13 @@ async function main() {
     await monitor(ops, { ...detail, note: 'Authenticated and retained the private working seed. No provider calls or publication.' }, now);
     return;
   }
-  const event = values.mode === 'scheduled'
+  const event = automaticEvent ?? (values.mode === 'scheduled'
     ? basketballScheduleEvent(values.cron, new Date(values.queued), now)
-    : { mode: 'manual', day: localRefreshDay(now), at: now };
+    : { mode: 'manual', day: localRefreshDay(now), at: now });
   let active = state.season;
   let dataset = (await loadBasketballPrevious(activeYear, paths.artifactsDir, paths.cacheDir)).artifact;
   const stage = async () => {
-    if (!dataset && !['primary', 'recovery', 'manual'].includes(event.mode)) {
-      detail.note = 'No active season is available for this window.';
-      return;
-    }
-    const plan = dataset ? decideManagedBasketballRefresh({ event, state: ops, dataset, now })
-      : { operation: 'fetch', window: `${activeYear}:${event.day}:${event.mode}`, refreshTeams: true, boxes: true, players: true,
-          reason: 'Initialize the new basketball season while preserving older live forecasts.' };
+    const plan = decideManagedBasketballRefresh({ event, state: ops, dataset, season: dataset?.season ?? activeYear, now });
     detail.note = plan.reason;
     if (plan.operation === 'fetch') {
       const before = new Map(dataset?.games.map(game => [game.id, game]));
@@ -258,6 +270,7 @@ async function main() {
     if (detail.quota) ops.quota = detail.quota;
     ops.checks = ops.checks.slice(-110);
     await saveSealedBasketballState(paths.sealedPath, await assembleBasketballState(paths, active, ops), cacheKey);
+    if (automaticEvent && process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, 'retained=true\n');
     await monitor(ops, detail, now);
   }
 }

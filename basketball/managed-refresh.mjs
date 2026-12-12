@@ -40,6 +40,26 @@ export function basketballScheduleEvent(cron, queuedAt, now) {
   return { mode: 'expired', day: today };
 }
 
+// UTC wake-ups only ask whether a Denver slot is already due. A delayed runner
+// cannot switch to a newer slot or extend the two-hour automatic window.
+export function basketballAutomaticScheduleEvent(queuedAt, now) {
+  if (!Number.isFinite(queuedAt?.getTime()) || !Number.isFinite(now?.getTime()) || queuedAt > now) {
+    throw new Error('Invalid automatic basketball refresh event');
+  }
+  const today = localRefreshDay(queuedAt);
+  const previous = new Date(Date.parse(today) - DAY).toISOString().slice(0, 10);
+  let latest;
+  for (const day of [today, previous]) {
+    for (const { mode, time, months } of Object.values(managedBasketballSlots)) {
+      if (!months.includes(Number(day.slice(5, 7)))) continue;
+      const at = localRefreshSlot(day, time);
+      if (at <= queuedAt && (!latest || at > latest.at)) latest = { mode, day, at, automatic: true };
+    }
+  }
+  if (latest && now - latest.at < 2 * HOUR) return latest;
+  return { mode: 'expired', day: today, automatic: true };
+}
+
 export function activeBasketballYear(now) {
   const localDay = localRefreshDay(now);
   return Number(localDay.slice(0, 4)) + Number(Number(localDay.slice(5, 7)) >= 7);
@@ -54,13 +74,21 @@ export function unresolvedBasketballGames(dataset, now, { postseason = false, da
   });
 }
 
-export function decideManagedBasketballRefresh({ event, state, dataset, now }) {
-  const window = `${dataset.season}:${event.day}:${event.mode}`;
+export function decideManagedBasketballRefresh({ event, state, dataset, season = dataset?.season, now }) {
+  const window = `${season}:${event.day}:${event.mode}`;
   const finish = (operation, reason, options = {}) => ({ operation, reason, window, ...options });
   if (event.mode === 'expired') return finish('skip', 'The GitHub trigger arrived after its reconciliation window.');
-  if (event.mode === 'manual') return finish('fetch', 'Manual rolling recovery requested.', { refreshTeams: true, boxes: true, players: true });
-  if (state.checks.some(item => item.window === window && item.status === 'complete')) {
+  if (dataset && event.mode === 'manual') return finish('fetch', 'Manual rolling recovery requested.', { refreshTeams: true, boxes: true, players: true });
+  if (dataset && state.checks.some(item => item.window === window && item.status === 'complete')) {
     return finish('publish-cached', 'This window was already checked. Reuse its validated inputs.');
+  }
+  if (event.automatic && state.checks.some(item => item.window === window && ['failed', 'complete'].includes(item.status))) {
+    return finish('skip', 'This automatic window already attempted acquisition. Keep the prior publication.');
+  }
+  if (!dataset) {
+    return ['primary', 'recovery', 'manual'].includes(event.mode)
+      ? finish('fetch', 'Initialize the new basketball season while preserving older live forecasts.', { refreshTeams: true, boxes: true, players: true })
+      : finish('skip', 'No active season is available for this window.');
   }
   if (event.mode === 'pregame') return finish('publish-cached', 'Capture eligible pregame predictions from the saved slate.');
   const due = unresolvedBasketballGames(dataset, now, { postseason: event.mode === 'postseason', days: event.mode === 'primary' ? 7 : 2 });
