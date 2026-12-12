@@ -1,15 +1,10 @@
 name: Basketball source refresh
-run-name: ${{ format('Basketball refresh ({0})', github.event.schedule || inputs.mode) }}
+run-name: ${{ format('Basketball refresh ({0})', github.event_name == 'schedule' && 'Denver window check' || inputs.mode) }}
 on:
   schedule:
-    - cron: '15 4 * 1-4,11-12 *'
-      timezone: 'America/Denver'
-    - cron: '15 6 * 1-4,11-12 *'
-      timezone: 'America/Denver'
-    - cron: '15 10 * 1-4,11-12 *'
-      timezone: 'America/Denver'
-    - cron: '45 22 * 3-4 *'
-      timezone: 'America/Denver'
+    # UTC May can contain the last April evening in Denver.
+    - cron: '35 * * 1-4,11-12 *'
+    - cron: '35 * 1 5 *'
   workflow_dispatch:
     inputs:
       mode:
@@ -27,11 +22,41 @@ concurrency:
   queue: max
 
 jobs:
+  window:
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.BASKETBALL_REFRESH_ENABLED == 'true' && vars.CLOUD_REFRESH_ENABLED == 'true'
+    permissions:
+      actions: read
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      eligible: ${{ steps.plan.outputs.eligible }}
+      queued: ${{ steps.plan.outputs.queued }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check the due Denver window
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          node scripts/run-basketball-refresh.mjs --mode plan-automatic --queued "$created_at"
+          echo "queued=$created_at" >> "$GITHUB_OUTPUT"
   refresh:
+    needs: window
     concurrency:
       group: shared-cfbd-provider-production
       queue: max
-    if: github.ref == 'refs/heads/main' && (inputs.mode == 'seed' || vars.BASKETBALL_REFRESH_ENABLED == 'true') && (github.event_name != 'schedule' || vars.CLOUD_REFRESH_ENABLED == 'true')
+    if: >-
+      ${{ !cancelled() && github.ref == 'refs/heads/main' &&
+      (inputs.mode == 'seed' || vars.BASKETBALL_REFRESH_ENABLED == 'true') &&
+      (github.event_name != 'schedule' || needs.window.outputs.eligible == 'true') }}
     runs-on: ubuntu-latest
     timeout-minutes: 14
     steps:
@@ -42,18 +67,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Confirm the same window is still open after waiting for the provider lock
+        if: github.event_name == 'schedule'
+        id: window
+        env:
+          AUTOMATIC_QUEUED_AT: ${{ needs.window.outputs.queued }}
+        run: node scripts/run-basketball-refresh.mjs --mode plan-automatic --queued "$AUTOMATIC_QUEUED_AT"
       - name: Restore encrypted working state
+        if: github.event_name != 'schedule' || steps.window.outputs.eligible == 'true'
         uses: actions/cache/restore@v4
         with:
           path: research/cache/basketball/managed-refresh.encrypted.json
           key: basketball-refresh-sealed-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: basketball-refresh-sealed-v1-${{ runner.os }}-
       - name: Recover cache or calculate a coherent candidate
+        if: github.event_name != 'schedule' || steps.window.outputs.eligible == 'true'
         id: refresh
         env:
           GH_TOKEN: ${{ github.token }}
           REFRESH_MODE: ${{ inputs.mode }}
-          SCHEDULE_CRON: ${{ github.event.schedule }}
+          AUTOMATIC_QUEUED_AT: ${{ needs.window.outputs.queued }}
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
           BASKETBALL_SHARED_ACCOUNT_VERIFIED: ${{ vars.BASKETBALL_SHARED_ACCOUNT_VERIFIED }}
@@ -61,8 +94,7 @@ jobs:
           BASKETBALL_REFRESH_SEED_URL: ${{ inputs.mode == 'seed' && secrets.BASKETBALL_REFRESH_SEED_URL || '' }}
         run: |
           if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
-            created_at=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
-            node scripts/run-basketball-refresh.mjs --mode scheduled --cron "$SCHEDULE_CRON" --queued "$created_at"
+            node scripts/run-basketball-refresh.mjs --mode automatic --queued "$AUTOMATIC_QUEUED_AT"
             exit 0
           fi
           case "$REFRESH_MODE" in
@@ -84,7 +116,9 @@ jobs:
       # Save debited call reservations and immutable forecasts even if a later
       # validation/deployment step fails. Raw and normalized data stay sealed.
       - name: Retain authenticated working state
-        if: always() && hashFiles('research/cache/basketball/managed-refresh.encrypted.json') != ''
+        if: >-
+          ${{ always() && (github.event_name != 'schedule' || steps.refresh.outputs.retained == 'true') &&
+          hashFiles('research/cache/basketball/managed-refresh.encrypted.json') != '' }}
         uses: actions/cache/save@v4
         with:
           path: research/cache/basketball/managed-refresh.encrypted.json
