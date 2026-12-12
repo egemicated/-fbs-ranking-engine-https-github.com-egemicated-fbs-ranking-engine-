@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-12T07:11:29.616Z",
+  "asOf": "2026-12-12T07:11:33.245Z",
+  "weeklyPicksAsOf": "2026-12-12T07:11:34.371Z",
+  "sourceHash": "4b2ae3afba161907f168d5208fd902089f652da9dca6fa7db53026313aa422db",
+  "snapshotHash": "c24854377441cb3513db86ece06110a3d26564435e17cc73b2dad6c12550f465",
+  "inputSha256": {
+    "normalizedSeason": "b0e5b05a505611312c602dbc798851a3137e1825c9074b0dc4afec6e547f4708",
+    "snapshot": "1f1fc591e9157e9a587b49fc4a9656eaaf1b70501546fb192439b873d0845e2e",
+    "weeklyPicks": "a7928d10380b6764a05c398eb2f43bb598f6bd35237239f2b7dbc68bb1822675",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-12T07:11:34.886Z",
+  "forecasts": [
+    {
+      "gameId": "401874405",
+      "home": "2226",
+      "away": "41",
+      "neutral": false,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-18T16:00:00.000Z",
+      "baselineCapturedAt": "2026-12-12T07:11:34.371Z",
+      "baselineProbability": 0.5747273892931823,
+      "challengerProbability": 0.5903822897723531
+    },
+    {
+      "gameId": "401874406",
+      "home": "333",
+      "away": "2132",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-18T19:30:00.000Z",
+      "baselineCapturedAt": "2026-12-12T07:11:34.371Z",
+      "baselineProbability": 0.9045837082809239,
+      "challengerProbability": 0.9058984220205657
+    },
+    {
+      "gameId": "401874295",
+      "home": "252",
+      "away": "84",
+      "neutral": false,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-19T01:00:00.000Z",
+      "baselineCapturedAt": "2026-12-12T07:11:34.371Z",
+      "baselineProbability": 0.537887088605835,
+      "challengerProbability": 0.5457441679433154
+    }
+  ],
+  "resultSha256": "23cb9c2af902f6d0d114e6f5348cff5083809ae53fd3523661b07844f25b04d1"
+}

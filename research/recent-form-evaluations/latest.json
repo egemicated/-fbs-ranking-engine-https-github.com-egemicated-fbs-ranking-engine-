@@ -5,15 +5,19 @@
   "frozenAt": "2026-11-16T14:53:35.000Z",
   "season": 2026,
   "status": "collecting-evidence",
-  "asOf": "2026-12-11T07:15:16.778Z",
-  "generatedAt": "2026-12-11T07:15:19.477Z",
-  "resultSourceHash": "f52831f6e454b85229bfd78a9af317fa745addfc2d3df9c18126e39f498079c4",
-  "observationsRead": 8,
-  "selectedForecasts": 72,
+  "asOf": "2026-12-12T07:11:33.245Z",
+  "generatedAt": "2026-12-12T07:11:34.975Z",
+  "resultSourceHash": "4b2ae3afba161907f168d5208fd902089f652da9dca6fa7db53026313aa422db",
+  "observationsRead": 9,
+  "selectedForecasts": 75,
   "duplicateCheckpoints": 0,
   "pending": [
     {
       "gameId": "401862844",
+      "reason": "awaiting-confirmed-final"
+    },
+    {
+      "gameId": "401874295",
       "reason": "awaiting-confirmed-final"
     },
     {
@@ -22,6 +26,14 @@
     },
     {
       "gameId": "401874404",
+      "reason": "awaiting-confirmed-final"
+    },
+    {
+      "gameId": "401874405",
+      "reason": "awaiting-confirmed-final"
+    },
+    {
+      "gameId": "401874406",
       "reason": "awaiting-confirmed-final"
     },
     {
@@ -1376,5 +1388,5 @@
     }
   ],
   "interpretation": "Compare the same FBS vs. FBS outcomes from the first valid paired pregame forecast for each game. A 50% forecast receives half credit for accuracy. Brier score and log loss reward the probabilities themselves, with lower values better. Early summaries are descriptive.",
-  "reportSha256": "72ce1b8f4016ee5d48796f43a8af2bb327c7b3254eb12524e7285968b20826e9"
+  "reportSha256": "5f39245f3255c67da7fa9573d4cf75a3aa8736957f9d89b3c59c37915ced5cd7"
 }
