@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-14T05:15:27.570Z",
+  "asOf": "2026-12-14T05:15:29.119Z",
+  "weeklyPicksAsOf": "2026-12-14T05:15:30.930Z",
+  "sourceHash": "4291ea98f81a1bdf8ac19fa63ec9869c3b97a9a67b62cb5e0282e82f21d77a8f",
+  "snapshotHash": "6d09438d4a0fcba6fa8f564fa079a6b1cd3786bf09777a3301642fca1f465f0b",
+  "inputSha256": {
+    "normalizedSeason": "08ae0059b1d24ca3b8b8be17c9d4a09362928b4293e74d4b2ddca459b5f48739",
+    "snapshot": "c75c36310c80ad7e0192eb16e09530bb6048a8af9ddd9369444b2209cbf36100",
+    "weeklyPicks": "ab6e47476beffb84c6e435d98b29f8a8e87c63709ec31b8d1861267553645be0",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-14T05:15:31.715Z",
+  "forecasts": [
+    {
+      "gameId": "401874296",
+      "home": "2633",
+      "away": "2294",
+      "neutral": false,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-19T17:00:00.000Z",
+      "baselineCapturedAt": "2026-12-14T05:15:30.930Z",
+      "baselineProbability": 0.6745185594754022,
+      "challengerProbability": 0.6629880082053743
+    },
+    {
+      "gameId": "401874297",
+      "home": "251",
+      "away": "68",
+      "neutral": false,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-19T20:30:00.000Z",
+      "baselineCapturedAt": "2026-12-14T05:15:30.930Z",
+      "baselineProbability": 0.7854189156024619,
+      "challengerProbability": 0.7913689998314538
+    },
+    {
+      "gameId": "401874298",
+      "home": "2390",
+      "away": "2641",
+      "neutral": false,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-20T00:30:00.000Z",
+      "baselineCapturedAt": "2026-12-14T05:15:30.930Z",
+      "baselineProbability": 0.651214238438209,
+      "challengerProbability": 0.6321695167796928
+    }
+  ],
+  "resultSha256": "398fabf7338c787adde69b936644eb3b826eabca0938615965b7b12c5232f96c"
+}
