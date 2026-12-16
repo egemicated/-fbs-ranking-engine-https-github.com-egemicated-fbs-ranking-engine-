@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "asOf": "2026-12-14T05:15:30.930Z",
-  "kickoffVerificationAsOf": "2026-12-14T05:15:30.930Z",
+  "asOf": "2026-12-16T07:07:18.486Z",
+  "kickoffVerificationAsOf": "2026-12-16T07:07:18.486Z",
   "source": {
     "provider": "cfbd",
-    "scheduleAsOf": "2026-12-14T05:15:27.570Z",
-    "rankingAsOf": "2026-12-14T05:15:29.119Z",
-    "snapshotHash": "6d09438d4a0fcba6fa8f564fa079a6b1cd3786bf09777a3301642fca1f465f0b",
+    "scheduleAsOf": "2026-12-16T07:07:15.977Z",
+    "rankingAsOf": "2026-12-16T07:07:16.818Z",
+    "snapshotHash": "c3f518f5caa9a6dfb939254904e75163b294216c6882652ceefddba8be7fe798",
     "modelVersion": "0.2.0",
     "probabilityScale": 6.147406563247917,
     "calibrated": true,
@@ -19003,10 +19003,10 @@
       "away": "338",
       "startDate": "2026-12-15T22:30:00.000Z",
       "neutral": true,
-      "status": "scheduled",
+      "status": "final",
       "startTimeTbd": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "homePoints": 29,
+      "awayPoints": 23,
       "pick": {
         "capturedAt": "2026-12-09T14:04:35.394Z",
         "homeWinProbability": 0.6972367031013641,
@@ -19023,10 +19023,10 @@
       "away": "2084",
       "startDate": "2026-12-16T02:00:00.000Z",
       "neutral": true,
-      "status": "scheduled",
+      "status": "final",
       "startTimeTbd": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "homePoints": 44,
+      "awayPoints": 35,
       "pick": {
         "capturedAt": "2026-12-09T14:04:35.394Z",
         "homeWinProbability": 0.7704623859314959,
@@ -19187,7 +19187,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-16T07:07:18.486Z",
+        "homeWinProbability": 0.4946962156011778,
+        "favored": "away"
+      },
       "estimate": null,
       "replay": null
     },
@@ -19203,7 +19207,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-16T07:07:18.486Z",
+        "homeWinProbability": 0.6641426514011869,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
@@ -19219,7 +19227,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-16T07:07:18.486Z",
+        "homeWinProbability": 0.5860975790386401,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
@@ -19235,7 +19247,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-16T07:07:18.486Z",
+        "homeWinProbability": 0.6157748511492163,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
@@ -19251,7 +19267,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-16T07:07:18.486Z",
+        "homeWinProbability": 0.6770146071876558,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
