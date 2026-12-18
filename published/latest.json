@@ -16,8 +16,8 @@
       "https://api.collegefootballdata.com/games?year=2026&seasonType=both",
       "https://api.collegefootballdata.com/teams/fbs?year=2026"
     ],
-    "fetchedAt": "2026-12-17T19:13:19.562Z",
-    "sha256": "846244f90eda656a80a28df97722a006463ac0f1e92742755e9463ff476037df",
+    "fetchedAt": "2026-12-18T19:11:17.370Z",
+    "sha256": "c35e7296df0ba29e1f199d73f0f014525f201442c2f1c1c41fd6f28d80decc34",
     "audit": {
       "incompleteFinals": [
         "401907219",
@@ -140453,14 +140453,6 @@
   ],
   "futureFixtures": [
     {
-      "id": "401874405",
-      "home": "2226",
-      "away": "41",
-      "startDate": "2026-12-18T16:00:00.000Z",
-      "neutral": false,
-      "startTimeTbd": false
-    },
-    {
       "id": "401874406",
       "home": "333",
       "away": "2132",
@@ -140769,7 +140761,7 @@
     "2026-12-19T21:00:00.000Z",
     "2026-12-20T01:00:00.000Z"
   ],
-  "asOf": "2026-12-17T19:13:20.380Z",
+  "asOf": "2026-12-18T19:11:18.307Z",
   "update": {
     "schedule": {
       "day": "Daily",
@@ -140777,7 +140769,7 @@
       "minute": 30,
       "timeZone": "Etc/GMT+7"
     },
-    "lastSuccessfulUpdate": "2026-12-17T19:13:20.380Z",
+    "lastSuccessfulUpdate": "2026-12-18T19:11:18.307Z",
     "provider": "CollegeFootballData",
     "apiCallsThisUpdate": 2,
     "policy": "Confirmed completed games available from CFBD at retrieval time"
@@ -140804,6 +140796,6 @@
     "frozenCandidate": "research/frozen-division-comparison-v2.json",
     "promotedAt": "2026-11-06T13:14:17Z"
   },
-  "modelPublishedAt": "2026-12-17T19:13:20.451Z",
+  "modelPublishedAt": "2026-12-18T19:11:18.342Z",
   "publicationHash": "e14905ea00eaf55678f97031a91fed8dcd00568c3e0068a51fff502a95c1a110"
 }

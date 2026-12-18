@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "asOf": "2026-12-17T19:13:20.380Z",
+  "asOf": "2026-12-18T19:11:18.307Z",
   "baseSnapshotHash": "51159c0e9d3aec04ca7298dd1549f9cd2774a9ef9e96bad22410e03d700a1dcd",
-  "generatedAt": "2026-12-17T19:13:42.502Z",
-  "modelPublishedAt": "2026-12-17T19:13:42.502Z",
+  "generatedAt": "2026-12-18T19:11:36.228Z",
+  "modelPublishedAt": "2026-12-18T19:11:36.228Z",
   "status": "experimental",
   "method": {
     "id": "experimental-performance-recent-prior-v1",
@@ -89,11 +89,11 @@
   },
   "source": {
     "endpoint": "https://api.collegefootballdata.com/stats/game/advanced?year=2026&seasonType=both&excludeGarbageTime=false",
-    "fetchedAt": "2026-12-17T19:13:42.260Z",
+    "fetchedAt": "2026-12-18T19:11:36.060Z",
     "loadedAt": null,
     "sha256": "1f3d5bbb90544e6bc822f13bd44f536e21198de1231da5e971dd878e52cdc985",
     "requestCount": 1,
-    "remainingCalls": 918
+    "remainingCalls": 907
   },
   "reference": {
     "measuredFbsMean": 0.1136614239931812,
@@ -21076,7 +21076,7 @@
       }
     }
   ],
-  "publicationHash": "14776f448557ad153a5226e5b4137375a625c839dd4646dcc77f05ec9990a05a",
+  "publicationHash": "6f73962182943e6d5e9cf419448e9f2ea37c77bcfd2d4ae713a1e99059eb07d2",
   "fcsRankings": [
     {
       "id": "2916",
