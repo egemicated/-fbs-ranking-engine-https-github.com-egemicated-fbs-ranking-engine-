@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-19T18:41:38.590Z",
+  "asOf": "2026-12-19T18:41:41.936Z",
+  "weeklyPicksAsOf": "2026-12-19T18:41:43.800Z",
+  "sourceHash": "b46ca807c2d44816067f13d2aaf5594b65f41c7b229272c5e8056f38acf134f4",
+  "snapshotHash": "e381210e1d7417e8c7578bc9274c7f9dd30cc3f56b01d801423ac6245e77cad6",
+  "inputSha256": {
+    "normalizedSeason": "2273dc460bc06392d25e7955af7eaec36224b423b6284b84631aa9749b3c0cba",
+    "snapshot": "8a6f46078d4289c026722e0cc87e4813247157d71decf89e2db079ba96dc5fd4",
+    "weeklyPicks": "eed86affb2dec414aa6d26766114aa2456c025d03fccd3978b1262a68391bd67",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-19T18:41:44.633Z",
+  "forecasts": [
+    {
+      "gameId": "401874417",
+      "home": "77",
+      "away": "258",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-26T17:00:00.000Z",
+      "baselineCapturedAt": "2026-12-19T18:41:43.800Z",
+      "baselineProbability": 0.646551754237237,
+      "challengerProbability": 0.6172428113167349
+    }
+  ],
+  "resultSha256": "96c5394a860e05296277cf83f43562df222eafee340d1bbc5ed9ac00c0c44698"
+}
