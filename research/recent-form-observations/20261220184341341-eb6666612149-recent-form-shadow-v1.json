@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-20T18:43:39.187Z",
+  "asOf": "2026-12-20T18:43:40.220Z",
+  "weeklyPicksAsOf": "2026-12-20T18:43:41.341Z",
+  "sourceHash": "990a6b53ffd7a1ac17748ad9b1440e7e799e331455f7a74872defdada16a3f12",
+  "snapshotHash": "eb66666121498284840b1bb2be67c3a9d79871fe02c26a23643f1f645a3b6c86",
+  "inputSha256": {
+    "normalizedSeason": "2c3f440581bfe50be0254a7c7615ff1a898557bbfa6d3bd3ea2d8e640903bf1b",
+    "snapshot": "2888a5d98efd97d6702b02d1e9b3ddb9e47894d029cef58f41d6f9a495ae65e3",
+    "weeklyPicks": "633f05d2155ade148f0c4535b4cdcbe0be40fca52bd99b0bf3a34f1c2bbfa896",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-20T18:43:41.864Z",
+  "forecasts": [
+    {
+      "gameId": "401874418",
+      "home": "221",
+      "away": "256",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-26T19:00:00.000Z",
+      "baselineCapturedAt": "2026-12-20T18:43:41.341Z",
+      "baselineProbability": 0.27467532868912325,
+      "challengerProbability": 0.24761664325697114
+    },
+    {
+      "gameId": "401874419",
+      "home": "153",
+      "away": "356",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-26T20:30:00.000Z",
+      "baselineCapturedAt": "2026-12-20T18:43:41.341Z",
+      "baselineProbability": 0.5382815299711546,
+      "challengerProbability": 0.5512032268856079
+    },
+    {
+      "gameId": "401874420",
+      "home": "2117",
+      "away": "276",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-26T22:30:00.000Z",
+      "baselineCapturedAt": "2026-12-20T18:43:41.341Z",
+      "baselineProbability": 0.5830148392035887,
+      "challengerProbability": 0.5869983913844693
+    },
+    {
+      "gameId": "401874422",
+      "home": "2116",
+      "away": "135",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-27T00:30:00.000Z",
+      "baselineCapturedAt": "2026-12-20T18:43:41.341Z",
+      "baselineProbability": 0.5294825867278048,
+      "challengerProbability": 0.530106109933172
+    }
+  ],
+  "resultSha256": "f1d3393255b1b87b868e13f5555a05bdffc84155cdef607159bf0a52113db10f"
+}
