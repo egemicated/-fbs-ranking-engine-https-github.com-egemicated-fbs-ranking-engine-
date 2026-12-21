@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "asOf": "2026-12-20T18:43:41.341Z",
-  "kickoffVerificationAsOf": "2026-12-20T18:43:41.341Z",
+  "asOf": "2026-12-21T22:11:59.734Z",
+  "kickoffVerificationAsOf": "2026-12-21T22:11:59.734Z",
   "source": {
     "provider": "cfbd",
-    "scheduleAsOf": "2026-12-20T18:43:39.187Z",
-    "rankingAsOf": "2026-12-20T18:43:40.220Z",
-    "snapshotHash": "eb66666121498284840b1bb2be67c3a9d79871fe02c26a23643f1f645a3b6c86",
+    "scheduleAsOf": "2026-12-21T22:11:56.868Z",
+    "rankingAsOf": "2026-12-21T22:11:58.581Z",
+    "snapshotHash": "3d544229a59c0017063844ba53f5699f03a189d4b9c4e62afa290219effaf9b4",
     "modelVersion": "0.2.0",
     "probabilityScale": 6.147406563247917,
     "calibrated": true,
@@ -19183,10 +19183,10 @@
       "away": "2026",
       "startDate": "2026-12-21T16:00:00.000Z",
       "neutral": true,
-      "status": "scheduled",
+      "status": "final",
       "startTimeTbd": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "homePoints": 10,
+      "awayPoints": 45,
       "pick": {
         "capturedAt": "2026-12-16T07:07:18.486Z",
         "homeWinProbability": 0.4946962156011778,
@@ -19203,7 +19203,7 @@
       "away": "2711",
       "startDate": "2026-12-21T19:30:00.000Z",
       "neutral": true,
-      "status": "scheduled",
+      "status": "pending",
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
@@ -19507,7 +19507,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-21T22:11:59.734Z",
+        "homeWinProbability": 0.3905539934060593,
+        "favored": "away"
+      },
       "estimate": null,
       "replay": null
     },
@@ -19523,7 +19527,11 @@
       "startTimeTbd": false,
       "homePoints": null,
       "awayPoints": null,
-      "pick": null,
+      "pick": {
+        "capturedAt": "2026-12-21T22:11:59.734Z",
+        "homeWinProbability": 0.6659389345490874,
+        "favored": "home"
+      },
       "estimate": null,
       "replay": null
     },
