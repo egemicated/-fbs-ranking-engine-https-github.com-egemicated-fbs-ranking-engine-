@@ -5,17 +5,13 @@
   "frozenAt": "2026-11-16T14:53:35.000Z",
   "season": 2026,
   "status": "collecting-evidence",
-  "asOf": "2026-12-21T22:11:58.581Z",
-  "generatedAt": "2026-12-21T22:12:00.354Z",
-  "resultSourceHash": "f9e4fa337cf5d4d1621bae9a929c4b6c4658740ceeae3bf03ec67e2b8f0ea08d",
-  "observationsRead": 16,
-  "selectedForecasts": 96,
+  "asOf": "2026-12-22T20:30:00.369Z",
+  "generatedAt": "2026-12-22T20:30:03.286Z",
+  "resultSourceHash": "7960daf82522d5485635b8d7d5e5244a3ae764406f05dec0b4a130401355889e",
+  "observationsRead": 17,
+  "selectedForecasts": 97,
   "duplicateCheckpoints": 0,
   "pending": [
-    {
-      "gameId": "401874408",
-      "reason": "awaiting-confirmed-final"
-    },
     {
       "gameId": "401874409",
       "reason": "awaiting-confirmed-final"
@@ -73,6 +69,10 @@
       "reason": "awaiting-confirmed-final"
     },
     {
+      "gameId": "401874424",
+      "reason": "awaiting-confirmed-final"
+    },
+    {
       "gameId": "401915245",
       "reason": "awaiting-confirmed-final"
     },
@@ -100,29 +100,29 @@
     }
   ],
   "scores": {
-    "games": 76,
+    "games": 77,
     "baseline": {
-      "correct": 60,
+      "correct": 61,
       "missed": 16,
       "even": 0,
-      "accuracy": 0.7894736842105263,
-      "brier": 0.16353726930350163,
-      "logLoss": 0.5029808740384816
+      "accuracy": 0.7922077922077922,
+      "brier": 0.1628783457879734,
+      "logLoss": 0.5017636979617763
     },
     "challenger": {
-      "correct": 60,
+      "correct": 61,
       "missed": 16,
       "even": 0,
-      "accuracy": 0.7894736842105263,
-      "brier": 0.1645432584617901,
-      "logLoss": 0.5062612019024361
+      "accuracy": 0.7922077922077922,
+      "brier": 0.16378938776311133,
+      "logLoss": 0.5048165613114087
     },
     "changedFavorites": 2,
     "challengerMinusBaseline": {
       "correct": 0,
       "accuracy": 0,
-      "brier": 0.0010059891582884783,
-      "logLoss": 0.003280327863954491
+      "brier": 0.0009110419751379439,
+      "logLoss": 0.0030528633496323954
     }
   },
   "evaluated": [
@@ -1627,6 +1627,26 @@
       "outcome": 0
     },
     {
+      "gameId": "401874408",
+      "home": "326",
+      "away": "2711",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "baselineCapturedAt": "2026-12-16T07:07:18.486Z",
+      "baselineProbability": 0.6641426514011869,
+      "challengerProbability": 0.6736639543912967,
+      "forecastCapturedAt": "2026-12-16T07:07:19.175Z",
+      "asOf": "2026-12-16T07:07:16.818Z",
+      "sourceHash": "9ff2ec2c4162ed59f004a92370868689e0311644a28dbbae09a0c2793fe92ddf",
+      "snapshotHash": "c3f518f5caa9a6dfb939254904e75163b294216c6882652ceefddba8be7fe798",
+      "resultKickoff": "2026-12-21T19:30:00.000Z",
+      "homePoints": 65,
+      "awayPoints": 17,
+      "outcome": 1
+    },
+    {
       "gameId": "401932016",
       "home": "278",
       "away": "6",
@@ -1648,5 +1668,5 @@
     }
   ],
   "interpretation": "Compare the same FBS vs. FBS outcomes from the first valid paired pregame forecast for each game. A 50% forecast receives half credit for accuracy. Brier score and log loss reward the probabilities themselves, with lower values better. Early summaries are descriptive.",
-  "reportSha256": "fc929176771fc2e084c26da97b61342d37df326e07e6ffcfb461d447e4876813"
+  "reportSha256": "581e59fbe83412d636ca97216ac8d6edf09b556e13018ad96471cd32a03652b0"
 }
