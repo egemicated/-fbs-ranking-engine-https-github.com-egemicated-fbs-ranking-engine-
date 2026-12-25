@@ -4,22 +4,22 @@
   "protocolSha256": "667669f3315fabd1eb9c0ee28642f05e6f8d475971f68410cf320a982fd4b5eb",
   "frozenAt": "2026-11-06T22:49:59.146Z",
   "season": 2026,
-  "asOf": "2026-12-24T20:10:24.092Z",
-  "generatedAt": "2026-12-24T20:10:51.651Z",
-  "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+  "asOf": "2026-12-25T20:01:00.399Z",
+  "generatedAt": "2026-12-25T20:01:22.250Z",
+  "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
   "selectionRule": "First valid immutable captured-before-kickoff forecast per season/game; choose before reading eventual outcomes or rescheduling exclusions.",
-  "observationsRead": 30,
+  "observationsRead": 31,
   "ignoredOtherSeasonObservations": 0,
   "ignoredAfterResultCutoffObservations": 1,
-  "eligibleForecasts": 240,
-  "duplicateCheckpoints": 930,
+  "eligibleForecasts": 243,
+  "duplicateCheckpoints": 943,
   "pending": [
     {
-      "gameId": "401874415",
+      "gameId": "401874299",
       "reason": "unfinished-or-not-yet-at-result-cutoff"
     },
     {
-      "gameId": "401874416",
+      "gameId": "401874396",
       "reason": "unfinished-or-not-yet-at-result-cutoff"
     },
     {
@@ -64,6 +64,10 @@
     },
     {
       "gameId": "401874428",
+      "reason": "unfinished-or-not-yet-at-result-cutoff"
+    },
+    {
+      "gameId": "401874429",
       "reason": "unfinished-or-not-yet-at-result-cutoff"
     },
     {
@@ -159,8 +163,8 @@
   ],
   "trackingCoverage": {
     "rule": "All currently sourced confirmed-completed FBS-FBS games with corrected kickoff from protocol freeze through result asOf; no claim of complete contemporaneous schedule availability.",
-    "completedFbsFbsGamesSinceFreeze": 286,
-    "scored": 205,
+    "completedFbsFbsGamesSinceFreeze": 288,
+    "scored": 207,
     "selectedButExcluded": 21,
     "selectedButPending": 0,
     "noSavedForecastCount": 60,
@@ -191,11 +195,6 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401858289",
-        "kickoff": "2026-11-07T17:00:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
         "gameId": "401858292",
         "kickoff": "2026-11-07T17:00:00.000Z",
         "reason": "no-valid-saved-forecast"
@@ -206,12 +205,12 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401856853",
+        "gameId": "401862822",
         "kickoff": "2026-11-07T17:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401856849",
+        "gameId": "401858289",
         "kickoff": "2026-11-07T17:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -221,22 +220,27 @@
         "reason": "no-valid-saved-forecast"
       },
       {
+        "gameId": "401856849",
+        "kickoff": "2026-11-07T17:00:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
         "gameId": "401858285",
         "kickoff": "2026-11-07T17:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401862822",
+        "gameId": "401856853",
         "kickoff": "2026-11-07T17:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401858515",
+        "gameId": "401858286",
         "kickoff": "2026-11-07T17:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401858286",
+        "gameId": "401858515",
         "kickoff": "2026-11-07T17:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -246,12 +250,12 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401856854",
+        "gameId": "401869945",
         "kickoff": "2026-11-07T18:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401869945",
+        "gameId": "401856854",
         "kickoff": "2026-11-07T18:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -266,27 +270,17 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401869936",
-        "kickoff": "2026-11-07T20:00:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
         "gameId": "401871073",
         "kickoff": "2026-11-07T20:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401871076",
-        "kickoff": "2026-11-07T20:30:00.000Z",
+        "gameId": "401869936",
+        "kickoff": "2026-11-07T20:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401856851",
-        "kickoff": "2026-11-07T20:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
-        "gameId": "401869951",
+        "gameId": "401862819",
         "kickoff": "2026-11-07T20:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -296,12 +290,7 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401862819",
-        "kickoff": "2026-11-07T20:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
-        "gameId": "401858514",
+        "gameId": "401862820",
         "kickoff": "2026-11-07T20:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -311,7 +300,22 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401862820",
+        "gameId": "401856851",
+        "kickoff": "2026-11-07T20:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401858514",
+        "kickoff": "2026-11-07T20:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401871076",
+        "kickoff": "2026-11-07T20:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401869951",
         "kickoff": "2026-11-07T20:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -326,7 +330,7 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401871074",
+        "gameId": "401862821",
         "kickoff": "2026-11-07T21:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -336,7 +340,7 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401862821",
+        "gameId": "401871074",
         "kickoff": "2026-11-07T21:00:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -371,27 +375,7 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401858511",
-        "kickoff": "2026-11-08T00:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
-        "gameId": "401856741",
-        "kickoff": "2026-11-08T00:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
-        "gameId": "401856852",
-        "kickoff": "2026-11-08T00:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
         "gameId": "401858287",
-        "kickoff": "2026-11-08T00:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
-        "gameId": "401858513",
         "kickoff": "2026-11-08T00:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -401,7 +385,27 @@
         "reason": "no-valid-saved-forecast"
       },
       {
+        "gameId": "401858513",
+        "kickoff": "2026-11-08T00:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
         "gameId": "401858291",
+        "kickoff": "2026-11-08T00:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401856852",
+        "kickoff": "2026-11-08T00:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401856741",
+        "kickoff": "2026-11-08T00:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401858511",
         "kickoff": "2026-11-08T00:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -421,22 +425,22 @@
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401860913",
-        "kickoff": "2026-11-08T02:30:00.000Z",
-        "reason": "no-valid-saved-forecast"
-      },
-      {
         "gameId": "401856856",
         "kickoff": "2026-11-08T02:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
-        "gameId": "401860912",
-        "kickoff": "2026-11-08T03:30:00.000Z",
+        "gameId": "401860913",
+        "kickoff": "2026-11-08T02:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
       {
         "gameId": "401864535",
+        "kickoff": "2026-11-08T03:30:00.000Z",
+        "reason": "no-valid-saved-forecast"
+      },
+      {
+        "gameId": "401860912",
         "kickoff": "2026-11-08T03:30:00.000Z",
         "reason": "no-valid-saved-forecast"
       },
@@ -469,124 +473,124 @@
   },
   "scores": {
     "primary": {
-      "games": 205,
+      "games": 207,
       "models": {
         "sor": {
-          "accuracy": 0.7121951219512195,
+          "accuracy": 0.714975845410628,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7073170731707317,
-          "brier": 0.20196084671485565,
-          "logLoss": 0.5934376416922678,
-          "probabilityError": 0.010775584727277755
+          "probabilityAccuracy": 0.7101449275362319,
+          "brier": 0.20177126461657766,
+          "logLoss": 0.5930644159117191,
+          "probabilityError": 0.011272104110469515
         },
         "strength": {
-          "accuracy": 0.7463414634146341,
+          "accuracy": 0.7439613526570048,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7414634146341463,
-          "brier": 0.1908603753809361,
-          "logLoss": 0.5689359823359262,
-          "probabilityError": 0.02155970912752458
+          "probabilityAccuracy": 0.7391304347826086,
+          "brier": 0.19122394237226537,
+          "logLoss": 0.5697167020638673,
+          "probabilityError": 0.02178574053233588
         },
         "performance": {
-          "accuracy": 0.6731707317073171,
+          "accuracy": 0.6763285024154589,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.6536585365853659,
-          "brier": 0.2128970921210645,
-          "logLoss": 0.6189583960074135,
-          "probabilityError": 0.0184002129588775
+          "probabilityAccuracy": 0.6570048309178744,
+          "brier": 0.21215436743964766,
+          "logLoss": 0.6174136838194005,
+          "probabilityError": 0.01855675747520385
         },
         "triple": {
-          "accuracy": 0.7439024390243902,
+          "accuracy": 0.7463768115942029,
           "rankingTies": 3,
-          "probabilityAccuracy": 0.7463414634146341,
-          "brier": 0.19342771449107143,
-          "logLoss": 0.5777157476250964,
-          "probabilityError": 0.01797395805946892
+          "probabilityAccuracy": 0.748792270531401,
+          "brier": 0.1931625721583781,
+          "logLoss": 0.5771679967756339,
+          "probabilityError": 0.01836093886795131
         },
         "sor+strength": {
-          "accuracy": 0.7195121951219512,
-          "rankingTies": 1,
-          "probabilityAccuracy": 0.7414634146341463,
-          "brier": 0.19309362947472983,
-          "logLoss": 0.5750888647487495,
-          "probabilityError": 0.01616604033018808
+          "accuracy": 0.7198067632850241,
+          "rankingTies": 2,
+          "probabilityAccuracy": 0.7415458937198067,
+          "brier": 0.19313034397210813,
+          "logLoss": 0.575184053741678,
+          "probabilityError": 0.016593456490911755
         },
         "sor+performance": {
-          "accuracy": 0.7121951219512195,
+          "accuracy": 0.714975845410628,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7170731707317073,
-          "brier": 0.19844322655148294,
-          "logLoss": 0.5884629384841469,
-          "probabilityError": 0.01517979441424653
+          "probabilityAccuracy": 0.7198067632850241,
+          "brier": 0.19792396610491272,
+          "logLoss": 0.5873736979254406,
+          "probabilityError": 0.015606070183580378
         },
         "strength+performance": {
-          "accuracy": 0.7219512195121951,
+          "accuracy": 0.7246376811594203,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.6878048780487804,
-          "brier": 0.1965802244712125,
-          "logLoss": 0.5842083904440615,
-          "probabilityError": 0.021683720072810955
+          "probabilityAccuracy": 0.6908212560386473,
+          "brier": 0.1963009069811504,
+          "logLoss": 0.5836407358644501,
+          "probabilityError": 0.02190666213290545
         }
       }
     },
     "allEligible": {
-      "games": 205,
+      "games": 207,
       "models": {
         "sor": {
-          "accuracy": 0.7121951219512195,
+          "accuracy": 0.714975845410628,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7073170731707317,
-          "brier": 0.20196084671485565,
-          "logLoss": 0.5934376416922678,
-          "probabilityError": 0.010775584727277755
+          "probabilityAccuracy": 0.7101449275362319,
+          "brier": 0.20177126461657766,
+          "logLoss": 0.5930644159117191,
+          "probabilityError": 0.011272104110469515
         },
         "strength": {
-          "accuracy": 0.7463414634146341,
+          "accuracy": 0.7439613526570048,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7414634146341463,
-          "brier": 0.1908603753809361,
-          "logLoss": 0.5689359823359262,
-          "probabilityError": 0.02155970912752458
+          "probabilityAccuracy": 0.7391304347826086,
+          "brier": 0.19122394237226537,
+          "logLoss": 0.5697167020638673,
+          "probabilityError": 0.02178574053233588
         },
         "performance": {
-          "accuracy": 0.6731707317073171,
+          "accuracy": 0.6763285024154589,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.6536585365853659,
-          "brier": 0.2128970921210645,
-          "logLoss": 0.6189583960074135,
-          "probabilityError": 0.0184002129588775
+          "probabilityAccuracy": 0.6570048309178744,
+          "brier": 0.21215436743964766,
+          "logLoss": 0.6174136838194005,
+          "probabilityError": 0.01855675747520385
         },
         "triple": {
-          "accuracy": 0.7439024390243902,
+          "accuracy": 0.7463768115942029,
           "rankingTies": 3,
-          "probabilityAccuracy": 0.7463414634146341,
-          "brier": 0.19342771449107143,
-          "logLoss": 0.5777157476250964,
-          "probabilityError": 0.01797395805946892
+          "probabilityAccuracy": 0.748792270531401,
+          "brier": 0.1931625721583781,
+          "logLoss": 0.5771679967756339,
+          "probabilityError": 0.01836093886795131
         },
         "sor+strength": {
-          "accuracy": 0.7195121951219512,
-          "rankingTies": 1,
-          "probabilityAccuracy": 0.7414634146341463,
-          "brier": 0.19309362947472983,
-          "logLoss": 0.5750888647487495,
-          "probabilityError": 0.01616604033018808
+          "accuracy": 0.7198067632850241,
+          "rankingTies": 2,
+          "probabilityAccuracy": 0.7415458937198067,
+          "brier": 0.19313034397210813,
+          "logLoss": 0.575184053741678,
+          "probabilityError": 0.016593456490911755
         },
         "sor+performance": {
-          "accuracy": 0.7121951219512195,
+          "accuracy": 0.714975845410628,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.7170731707317073,
-          "brier": 0.19844322655148294,
-          "logLoss": 0.5884629384841469,
-          "probabilityError": 0.01517979441424653
+          "probabilityAccuracy": 0.7198067632850241,
+          "brier": 0.19792396610491272,
+          "logLoss": 0.5873736979254406,
+          "probabilityError": 0.015606070183580378
         },
         "strength+performance": {
-          "accuracy": 0.7219512195121951,
+          "accuracy": 0.7246376811594203,
           "rankingTies": 0,
-          "probabilityAccuracy": 0.6878048780487804,
-          "brier": 0.1965802244712125,
-          "logLoss": 0.5842083904440615,
-          "probabilityError": 0.021683720072810955
+          "probabilityAccuracy": 0.6908212560386473,
+          "brier": 0.1963009069811504,
+          "logLoss": 0.5836407358644501,
+          "probabilityError": 0.02190666213290545
         }
       }
     },
@@ -653,124 +657,124 @@
         }
       },
       "postseason": {
-        "games": 18,
+        "games": 20,
         "models": {
           "sor": {
-            "accuracy": 0.6666666666666666,
+            "accuracy": 0.7,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.22684234131951866,
-            "logLoss": 0.6480238491138856,
-            "probabilityError": -0.14359496920469317
+            "probabilityAccuracy": 0.7,
+            "brier": 0.22239201714187504,
+            "logLoss": 0.6387023415430448,
+            "probabilityError": -0.12301893819546136
           },
           "strength": {
-            "accuracy": 0.7777777777777778,
+            "accuracy": 0.75,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.7777777777777778,
-            "brier": 0.19497872499501476,
-            "logLoss": 0.5765012629016988,
-            "probabilityError": -0.09005996170396174
+            "probabilityAccuracy": 0.75,
+            "brier": 0.19832980839386466,
+            "logLoss": 0.5838251840293106,
+            "probabilityError": -0.07655856958101617
           },
           "performance": {
-            "accuracy": 0.6111111111111112,
+            "accuracy": 0.65,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.21841499974646733,
-            "logLoss": 0.6265529784109306,
-            "probabilityError": -0.09679216415768002
+            "probabilityAccuracy": 0.7,
+            "brier": 0.21017600853126311,
+            "logLoss": 0.6098057490246444,
+            "probabilityError": -0.08365269070204656
           },
           "triple": {
-            "accuracy": 0.6666666666666666,
+            "accuracy": 0.7,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.7222222222222222,
-            "brier": 0.20307121440225884,
-            "logLoss": 0.5928579495922296,
-            "probabilityError": -0.09239057565490072
+            "probabilityAccuracy": 0.75,
+            "brier": 0.1993626412677643,
+            "logLoss": 0.5856745081035803,
+            "probabilityError": -0.07734887091567101
           },
           "sor+strength": {
-            "accuracy": 0.6666666666666666,
-            "rankingTies": 0,
-            "probabilityAccuracy": 0.7222222222222222,
-            "brier": 0.20647242388919104,
-            "logLoss": 0.6014411696529067,
-            "probabilityError": -0.1109305704265033
+            "accuracy": 0.675,
+            "rankingTies": 1,
+            "probabilityAccuracy": 0.725,
+            "brier": 0.2055145394956103,
+            "logLoss": 0.599791145239301,
+            "probabilityError": -0.0937971520873441
           },
           "sor+performance": {
-            "accuracy": 0.6111111111111112,
+            "accuracy": 0.65,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.20961768110636989,
-            "logLoss": 0.609177483836882,
-            "probabilityError": -0.10180275583372264
+            "probabilityAccuracy": 0.7,
+            "brier": 0.20312589002887918,
+            "logLoss": 0.5958323895189985,
+            "probabilityError": -0.08569254659632039
           },
           "strength+performance": {
-            "accuracy": 0.6111111111111112,
+            "accuracy": 0.65,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.20262160271999075,
-            "logLoss": 0.5928704712604319,
-            "probabilityError": -0.08166538283244286
+            "probabilityAccuracy": 0.7,
+            "brier": 0.19912652887297017,
+            "logLoss": 0.5861290382798165,
+            "probabilityError": -0.06902302221993942
           }
         }
       },
       "neutral": {
-        "games": 18,
+        "games": 20,
         "models": {
           "sor": {
-            "accuracy": 0.7222222222222222,
+            "accuracy": 0.75,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.7222222222222222,
-            "brier": 0.21241942283074677,
-            "logLoss": 0.6150749274497113,
-            "probabilityError": -0.18282079790175237
+            "probabilityAccuracy": 0.75,
+            "brier": 0.20941139050198038,
+            "logLoss": 0.6090483120452881,
+            "probabilityError": -0.15832218402281467
           },
           "strength": {
-            "accuracy": 0.8333333333333334,
+            "accuracy": 0.8,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.8333333333333334,
-            "brier": 0.17782537063488593,
-            "logLoss": 0.5403520385032644,
-            "probabilityError": -0.1226824695466718
+            "probabilityAccuracy": 0.8,
+            "brier": 0.18289178946974874,
+            "logLoss": 0.5512908820707196,
+            "probabilityError": -0.10591882663945525
           },
           "performance": {
-            "accuracy": 0.6666666666666666,
+            "accuracy": 0.7,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.21891598808888074,
-            "logLoss": 0.6255112257094679,
-            "probabilityError": -0.1655764927446353
+            "probabilityAccuracy": 0.7,
+            "brier": 0.21062689803943518,
+            "logLoss": 0.608868171593328,
+            "probabilityError": -0.1455585864303063
           },
           "triple": {
-            "accuracy": 0.7777777777777778,
+            "accuracy": 0.8,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.7777777777777778,
-            "brier": 0.1879564325577079,
-            "logLoss": 0.5600750857585651,
-            "probabilityError": -0.14495582741138907
+            "probabilityAccuracy": 0.8,
+            "brier": 0.18575933760766844,
+            "logLoss": 0.5561699306532824,
+            "probabilityError": -0.12465759749651055
           },
           "sor+strength": {
-            "accuracy": 0.7777777777777778,
-            "rankingTies": 0,
-            "probabilityAccuracy": 0.7777777777777778,
-            "brier": 0.18816929889783693,
-            "logLoss": 0.5631956263374591,
-            "probabilityError": -0.14941626602395855
+            "accuracy": 0.775,
+            "rankingTies": 1,
+            "probabilityAccuracy": 0.775,
+            "brier": 0.1890417270033916,
+            "logLoss": 0.5653701562553982,
+            "probabilityError": -0.12843427812505387
           },
           "sor+performance": {
-            "accuracy": 0.6666666666666666,
+            "accuracy": 0.7,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.19745145482455817,
-            "logLoss": 0.5804275226497606,
-            "probabilityError": -0.1617350793324691
+            "probabilityAccuracy": 0.7,
+            "brier": 0.19217628637524864,
+            "logLoss": 0.5699574244505892,
+            "probabilityError": -0.13963163774519222
           },
           "strength+performance": {
-            "accuracy": 0.6666666666666666,
+            "accuracy": 0.7,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6666666666666666,
-            "brier": 0.19276164053234968,
-            "logLoss": 0.5704962931162856,
-            "probabilityError": -0.13694213223708462
+            "probabilityAccuracy": 0.7,
+            "brier": 0.19025256290409323,
+            "logLoss": 0.5659922779500849,
+            "probabilityError": -0.11877209668411703
           }
         }
       },
@@ -897,63 +901,63 @@
         }
       },
       "componentsDisagree": {
-        "games": 62,
+        "games": 63,
         "models": {
           "sor": {
-            "accuracy": 0.5645161290322581,
+            "accuracy": 0.5714285714285714,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6451612903225806,
-            "brier": 0.225353243969368,
-            "logLoss": 0.64377637693149,
-            "probabilityError": -0.04501930963349596
+            "probabilityAccuracy": 0.6507936507936508,
+            "brier": 0.22550421074889787,
+            "logLoss": 0.6440793870450998,
+            "probabilityError": -0.03661221189291101
           },
           "strength": {
-            "accuracy": 0.6774193548387096,
+            "accuracy": 0.6666666666666666,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.7258064516129032,
-            "brier": 0.21024046841026556,
-            "logLoss": 0.6101661939613626,
-            "probabilityError": -0.02570681350389453
+            "probabilityAccuracy": 0.7142857142857143,
+            "brier": 0.21120927992392,
+            "logLoss": 0.6121591637229875,
+            "probabilityError": -0.017031447628810835
           },
           "performance": {
-            "accuracy": 0.43548387096774194,
+            "accuracy": 0.4444444444444444,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.5161290322580645,
-            "brier": 0.26912452395340847,
-            "logLoss": 0.7366558874392615,
-            "probabilityError": -0.03490886736666539
+            "probabilityAccuracy": 0.5238095238095238,
+            "brier": 0.26741518949236015,
+            "logLoss": 0.7331187465902068,
+            "probabilityError": -0.02797711464573734
           },
           "triple": {
-            "accuracy": 0.6693548387096774,
+            "accuracy": 0.6746031746031746,
             "rankingTies": 3,
-            "probabilityAccuracy": 0.6774193548387096,
-            "brier": 0.22083026564685762,
-            "logLoss": 0.6330731757109753,
-            "probabilityError": -0.03219303068008078
+            "probabilityAccuracy": 0.6825396825396826,
+            "brier": 0.22070256241384406,
+            "logLoss": 0.6328429799021398,
+            "probabilityError": -0.024360026955580406
           },
           "sor+strength": {
-            "accuracy": 0.5887096774193549,
-            "rankingTies": 1,
-            "probabilityAccuracy": 0.7096774193548387,
-            "brier": 0.21263581820285318,
-            "logLoss": 0.6155677357055175,
-            "probabilityError": -0.03529195808910685
+            "accuracy": 0.5873015873015873,
+            "rankingTies": 2,
+            "probabilityAccuracy": 0.7063492063492064,
+            "brier": 0.21322890045360154,
+            "logLoss": 0.6167991554651115,
+            "probabilityError": -0.026795260341660708
           },
           "sor+performance": {
-            "accuracy": 0.5645161290322581,
+            "accuracy": 0.5714285714285714,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.6129032258064516,
-            "brier": 0.2321016317047967,
-            "logLoss": 0.6569507853272063,
-            "probabilityError": -0.03739431161761245
+            "probabilityAccuracy": 0.6190476190476191,
+            "brier": 0.2314216451610827,
+            "logLoss": 0.6555865791228273,
+            "probabilityError": -0.029895305438038453
           },
           "strength+performance": {
-            "accuracy": 0.5967741935483871,
+            "accuracy": 0.6031746031746031,
             "rankingTies": 0,
-            "probabilityAccuracy": 0.5483870967741935,
-            "brier": 0.23337827497053643,
-            "logLoss": 0.6592816767406279,
-            "probabilityError": -0.02742415450754093
+            "probabilityAccuracy": 0.5555555555555556,
+            "brier": 0.2329136372669131,
+            "logLoss": 0.6583578484227242,
+            "probabilityError": -0.019817722997330558
           }
         }
       }
@@ -1019,7 +1023,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -1082,7 +1086,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-22T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -1145,7 +1149,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-22T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -1208,7 +1212,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-21T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -1271,7 +1275,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -1334,7 +1338,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -1397,7 +1401,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-27T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -1460,7 +1464,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-27T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -1523,7 +1527,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T21:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -1586,7 +1590,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T22:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1649,7 +1653,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1712,7 +1716,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1775,7 +1779,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T03:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1838,7 +1842,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1901,7 +1905,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -1964,7 +1968,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-15T02:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -2027,7 +2031,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T03:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -2090,7 +2094,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -2153,7 +2157,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -2216,7 +2220,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-20T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -2279,7 +2283,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-22T03:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -2342,7 +2346,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2405,7 +2409,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T02:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2468,7 +2472,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2531,7 +2535,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2594,7 +2598,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T23:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2657,7 +2661,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2720,7 +2724,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-27T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2783,7 +2787,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -2846,7 +2850,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:45:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -2909,7 +2913,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -2972,7 +2976,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T23:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3035,7 +3039,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-15T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3098,7 +3102,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T21:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3161,7 +3165,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3224,7 +3228,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T17:45:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3287,7 +3291,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3350,7 +3354,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3413,7 +3417,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3476,7 +3480,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3539,7 +3543,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T17:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3602,7 +3606,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3665,7 +3669,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3728,7 +3732,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3791,7 +3795,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -3854,7 +3858,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -3917,7 +3921,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -3980,7 +3984,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -4043,7 +4047,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-22T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -4106,7 +4110,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-22T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -4169,7 +4173,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -4232,7 +4236,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -4295,7 +4299,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -4358,7 +4362,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -4421,7 +4425,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -4484,7 +4488,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -4547,7 +4551,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -4610,7 +4614,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-12-05T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 14
     },
@@ -4673,7 +4677,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -4736,7 +4740,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -4799,7 +4803,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -4862,7 +4866,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T22:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -4925,7 +4929,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -4988,7 +4992,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -5051,7 +5055,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -5114,7 +5118,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T17:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -5177,7 +5181,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -5240,7 +5244,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T19:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5303,7 +5307,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5366,7 +5370,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5429,7 +5433,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5492,7 +5496,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5555,7 +5559,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5618,7 +5622,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T23:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -5681,7 +5685,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-27T17:08:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -5744,7 +5748,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T17:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -5807,7 +5811,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -5870,7 +5874,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -5933,7 +5937,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T21:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -5996,7 +6000,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6059,7 +6063,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6122,7 +6126,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -6185,7 +6189,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-15T02:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -6248,7 +6252,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -6311,7 +6315,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-15T03:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -6374,7 +6378,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-22T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -6437,7 +6441,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-22T03:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -6500,7 +6504,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -6563,7 +6567,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-22T02:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -6626,7 +6630,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6689,7 +6693,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-29T03:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6752,7 +6756,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T02:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6815,7 +6819,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T23:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -6878,7 +6882,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -6941,7 +6945,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7004,7 +7008,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -7067,7 +7071,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-13T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7130,7 +7134,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7193,7 +7197,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:15:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7256,7 +7260,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-15T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7319,7 +7323,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T21:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7382,7 +7386,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -7445,7 +7449,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-20T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7508,7 +7512,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7571,7 +7575,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7634,7 +7638,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-21T19:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7697,7 +7701,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7760,7 +7764,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -7823,7 +7827,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -7886,7 +7890,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-27T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -7949,7 +7953,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -8012,7 +8016,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-27T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -8075,7 +8079,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -8138,7 +8142,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -8201,7 +8205,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -8264,7 +8268,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-12T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 15
     },
@@ -8327,7 +8331,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -8390,7 +8394,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T04:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -8453,7 +8457,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -8516,7 +8520,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -8579,7 +8583,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-15T03:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -8642,7 +8646,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-22T03:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -8705,7 +8709,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -8768,7 +8772,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -8831,7 +8835,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-22T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -8894,7 +8898,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -8957,7 +8961,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-27T21:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -9020,7 +9024,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T04:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -9083,7 +9087,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-29T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -9146,7 +9150,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-27T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -9209,7 +9213,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -9272,7 +9276,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-11T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9335,7 +9339,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-11T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9398,7 +9402,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-11T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9461,7 +9465,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-12T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9524,7 +9528,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-12T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9587,7 +9591,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-12T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -9650,7 +9654,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-18T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -9713,7 +9717,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-17T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -9776,7 +9780,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-18T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -9839,7 +9843,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-19T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -9902,7 +9906,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -9965,7 +9969,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-19T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -10028,7 +10032,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-25T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10091,7 +10095,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-25T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10154,7 +10158,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-27T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10217,7 +10221,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-27T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10280,7 +10284,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10343,7 +10347,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10406,7 +10410,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-06T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 14
     },
@@ -10469,7 +10473,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-06T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 14
     },
@@ -10532,7 +10536,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-12-05T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 14
     },
@@ -10595,7 +10599,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-05T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 14
     },
@@ -10658,7 +10662,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-14T23:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -10721,7 +10725,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T19:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -10784,7 +10788,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-27T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -10847,7 +10851,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -10910,7 +10914,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-22T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -10973,7 +10977,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11036,7 +11040,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -11099,7 +11103,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11162,7 +11166,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11225,7 +11229,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -11288,7 +11292,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11351,7 +11355,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-21T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -11414,7 +11418,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11477,7 +11481,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-13T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11540,7 +11544,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11603,7 +11607,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-14T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11666,7 +11670,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11729,7 +11733,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11792,7 +11796,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11855,7 +11859,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -11918,7 +11922,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -11981,7 +11985,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -12044,7 +12048,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-21T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12107,7 +12111,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-21T20:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12170,7 +12174,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12233,7 +12237,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-21T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12296,7 +12300,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-21T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12359,7 +12363,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -12422,7 +12426,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-28T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -12485,7 +12489,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-11-14T22:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -12548,7 +12552,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-11-15T00:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 11
     },
@@ -12611,7 +12615,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-11-21T21:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 12
     },
@@ -12674,7 +12678,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -12737,7 +12741,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-11-28T18:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "regular",
       "week": 13
     },
@@ -12800,7 +12804,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-19T01:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -12863,7 +12867,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-12-19T17:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -12926,7 +12930,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-19T20:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -12989,7 +12993,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-20T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13052,7 +13056,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-15T22:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13115,7 +13119,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-16T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13178,7 +13182,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-12-18T16:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13241,7 +13245,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-18T19:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13304,7 +13308,7 @@
       "componentDisagreement": false,
       "outcome": 0,
       "resultKickoff": "2026-12-21T16:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13367,7 +13371,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-21T19:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13430,7 +13434,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-22T18:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13493,7 +13497,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-22T22:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13556,7 +13560,7 @@
       "componentDisagreement": false,
       "outcome": 1,
       "resultKickoff": "2026-12-23T01:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13619,7 +13623,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-12-23T19:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13682,7 +13686,7 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-23T22:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13745,7 +13749,133 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-24T02:00:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
+      "seasonType": "postseason",
+      "week": 1
+    },
+    {
+      "season": 2026,
+      "gameId": "401874415",
+      "home": "2655",
+      "away": "2751",
+      "kickoff": "2026-12-24T19:30:00.000Z",
+      "neutral": true,
+      "asOf": "2026-12-18T19:11:18.307Z",
+      "forecastCapturedAt": "2026-12-18T19:11:38.716Z",
+      "primaryEligible": true,
+      "homeGames": 12,
+      "awayGames": 12,
+      "homeMeasuredGames": 12,
+      "awayMeasuredGames": 12,
+      "models": {
+        "sor": {
+          "indexDifference": -2.189781021897815,
+          "homeWinProbability": 0.4846278480233562,
+          "pick": "away"
+        },
+        "strength": {
+          "indexDifference": 2.1897810218978115,
+          "homeWinProbability": 0.5208412366263784,
+          "pick": "home"
+        },
+        "performance": {
+          "indexDifference": -11.678832116788321,
+          "homeWinProbability": 0.40179155405180217,
+          "pick": "away"
+        },
+        "triple": {
+          "indexDifference": -3.8929440389294427,
+          "homeWinProbability": 0.4612862039634426,
+          "pick": "away"
+        },
+        "sor+strength": {
+          "indexDifference": -7.105427357601002e-15,
+          "homeWinProbability": 0.5,
+          "pick": "tie"
+        },
+        "sor+performance": {
+          "indexDifference": -6.934306569343072,
+          "homeWinProbability": 0.4350430776955491,
+          "pick": "away"
+        },
+        "strength+performance": {
+          "indexDifference": -4.744525547445253,
+          "homeWinProbability": 0.4517810306357127,
+          "pick": "away"
+        }
+      },
+      "observationSha256": "db21ed7cc291e1af6f42131bdcbbab31382070349f2036c9816c55ed03c94376",
+      "snapshotHash": "51159c0e9d3aec04ca7298dd1549f9cd2774a9ef9e96bad22410e03d700a1dcd",
+      "sourceHash": "c35e7296df0ba29e1f199d73f0f014525f201442c2f1c1c41fd6f28d80decc34",
+      "performancePublicationHash": "6f73962182943e6d5e9cf419448e9f2ea37c77bcfd2d4ae713a1e99059eb07d2",
+      "componentTop25": false,
+      "componentDisagreement": true,
+      "outcome": 0,
+      "resultKickoff": "2026-12-24T19:30:00.000Z",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
+      "seasonType": "postseason",
+      "week": 1
+    },
+    {
+      "season": 2026,
+      "gameId": "401874416",
+      "home": "2439",
+      "away": "21",
+      "kickoff": "2026-12-25T00:00:00.000Z",
+      "neutral": true,
+      "asOf": "2026-12-18T19:11:18.307Z",
+      "forecastCapturedAt": "2026-12-18T19:11:38.716Z",
+      "primaryEligible": true,
+      "homeGames": 12,
+      "awayGames": 13,
+      "homeMeasuredGames": 12,
+      "awayMeasuredGames": 13,
+      "models": {
+        "sor": {
+          "indexDifference": 20.437956204379567,
+          "homeWinProbability": 0.6397028337518935,
+          "pick": "home"
+        },
+        "strength": {
+          "indexDifference": 7.299270072992698,
+          "homeWinProbability": 0.5690666824246094,
+          "pick": "home"
+        },
+        "performance": {
+          "indexDifference": 20.43795620437956,
+          "homeWinProbability": 0.667413586745507,
+          "pick": "home"
+        },
+        "triple": {
+          "indexDifference": 16.05839416058394,
+          "homeWinProbability": 0.65476673951135,
+          "pick": "home"
+        },
+        "sor+strength": {
+          "indexDifference": 13.868613138686129,
+          "homeWinProbability": 0.6208072259301775,
+          "pick": "home"
+        },
+        "sor+performance": {
+          "indexDifference": 20.437956204379567,
+          "homeWinProbability": 0.6835555953850506,
+          "pick": "home"
+        },
+        "strength+performance": {
+          "indexDifference": 13.868613138686129,
+          "homeWinProbability": 0.6377354159494705,
+          "pick": "home"
+        }
+      },
+      "observationSha256": "db21ed7cc291e1af6f42131bdcbbab31382070349f2036c9816c55ed03c94376",
+      "snapshotHash": "51159c0e9d3aec04ca7298dd1549f9cd2774a9ef9e96bad22410e03d700a1dcd",
+      "sourceHash": "c35e7296df0ba29e1f199d73f0f014525f201442c2f1c1c41fd6f28d80decc34",
+      "performancePublicationHash": "6f73962182943e6d5e9cf419448e9f2ea37c77bcfd2d4ae713a1e99059eb07d2",
+      "componentTop25": false,
+      "componentDisagreement": false,
+      "outcome": 1,
+      "resultKickoff": "2026-12-25T00:00:00.000Z",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13808,7 +13938,7 @@
       "componentDisagreement": true,
       "outcome": 0,
       "resultKickoff": "2026-12-24T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     },
@@ -13871,11 +14001,11 @@
       "componentDisagreement": true,
       "outcome": 1,
       "resultKickoff": "2026-12-17T00:30:00.000Z",
-      "resultSourceHash": "6a1afda44ed08b97ed6c0881ab4318f1be6e658acc9d3de704b5cfc14248919a",
+      "resultSourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
       "seasonType": "postseason",
       "week": 1
     }
   ],
   "interpretation": "Only immutable forecasts actually captured before kickoff count. No scored games means evidence is pending. This is future-game ordering/probability evidence, not proof of the correct earned-achievement order. Local capture timestamps and public repository history are retained; this is not an external trusted timestamp service.",
-  "reportSha256": "7e17dc7d6f977395e27989b3a53821f01386279baef094b5956c85877ca91b87"
+  "reportSha256": "8a8976736c0f7ed693d09963b9057eb004aac63891125a75ab050cf0457a9a3b"
 }

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-25T20:00:57.343Z",
+  "asOf": "2026-12-25T20:01:00.399Z",
+  "weeklyPicksAsOf": "2026-12-25T20:01:01.582Z",
+  "sourceHash": "2a21c1d407c84860ce70ced1fddf844a7185bd10562da9a600b99a36ea057d4f",
+  "snapshotHash": "401b550df4db990999d307f763b5f7dfe9d6da16eeaa7019f0afaa69a62dfe0b",
+  "inputSha256": {
+    "normalizedSeason": "8cc707e50240eb8a37db7dca563df28f55bdd6e6f0c6f5bc9565e3bb4383248c",
+    "snapshot": "b55d6f733a5280b172f0d38b613ec11ed2dc4899cead58336963443317356850",
+    "weeklyPicks": "110b87a6e0d8d3b4f355847b851601cb03bddeb282e75c65af6d0ffbc6e19f9a",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-25T20:01:02.084Z",
+  "forecasts": [
+    {
+      "gameId": "401874430",
+      "home": "145",
+      "away": "30",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2026-12-31T20:45:00.000Z",
+      "baselineCapturedAt": "2026-12-25T20:01:01.582Z",
+      "baselineProbability": 0.5629976268323416,
+      "challengerProbability": 0.5542429494518759
+    },
+    {
+      "gameId": "401874431",
+      "home": "142",
+      "away": "239",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-01T00:30:00.000Z",
+      "baselineCapturedAt": "2026-12-25T20:01:01.582Z",
+      "baselineProbability": 0.5464176883504086,
+      "challengerProbability": 0.5535421777279299
+    },
+    {
+      "gameId": "401874320",
+      "home": "87",
+      "away": "2294",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-01T17:00:00.000Z",
+      "baselineCapturedAt": "2026-12-25T20:01:01.582Z",
+      "baselineProbability": 0.6913199214192998,
+      "challengerProbability": 0.675679104993523
+    }
+  ],
+  "resultSha256": "1e20f54fc0ea7915b1c164ca514e21fc6a0881e25525fdcf3f1d778064b85b55"
+}
