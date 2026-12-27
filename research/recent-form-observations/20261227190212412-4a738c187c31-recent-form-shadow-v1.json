@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "recent-form-shadow-v1",
+  "protocolSha256": "3b9c35d2ac91b9d11e29f83909bb827797e555e008ddd3c6d4399ff82ccb8ea4",
+  "season": 2026,
+  "sourceFetchedAt": "2026-12-27T19:02:06.683Z",
+  "asOf": "2026-12-27T19:02:10.638Z",
+  "weeklyPicksAsOf": "2026-12-27T19:02:12.412Z",
+  "sourceHash": "158a7abb829b4ecc5ad198c42fcecfc663f70b9830c88055513aa31fcd496d79",
+  "snapshotHash": "4a738c187c314d2f053a1c356f66a1caf2d5ebff0bc6d3675f711b322eeeafdb",
+  "inputSha256": {
+    "normalizedSeason": "65b10538289e31da595f44e433ae47fc4011d975bdf87cc7b5925e1781e97789",
+    "snapshot": "d3611997f020e5adeca46264ca40320cfd747dca4963f126e8427a02da84053a",
+    "weeklyPicks": "2882e763101b5c19936e0de1ed95f9a02dcf7193cad047c18dffffcbe54da6a0",
+    "previous": "85485a24c7cee79b75f3e7b21dcf978a8f26265a82e5030d36c9c3feba262903"
+  },
+  "forecastCapturedAt": "2026-12-27T19:02:13.123Z",
+  "forecasts": [
+    {
+      "gameId": "401874342",
+      "home": "61",
+      "away": "252",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-01T21:00:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.7704108790974828,
+      "challengerProbability": 0.7791258575738458
+    },
+    {
+      "gameId": "401874321",
+      "home": "154",
+      "away": "251",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-02T01:00:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.4359014691316214,
+      "challengerProbability": 0.4586118439652453
+    },
+    {
+      "gameId": "401874432",
+      "home": "275",
+      "away": "201",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.4699493058062773,
+      "challengerProbability": 0.46064048833224025
+    },
+    {
+      "gameId": "401874433",
+      "home": "2348",
+      "away": "235",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-02T20:30:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.4425365132458359,
+      "challengerProbability": 0.4687723883495291
+    },
+    {
+      "gameId": "401923399",
+      "home": "2449",
+      "away": "195",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.7997460127339964,
+      "challengerProbability": 0.8003863014310396
+    },
+    {
+      "gameId": "401874395",
+      "home": "99",
+      "away": "66",
+      "neutral": true,
+      "seasonType": "postseason",
+      "week": 1,
+      "kickoff": "2027-01-03T00:30:00.000Z",
+      "baselineCapturedAt": "2026-12-27T19:02:12.412Z",
+      "baselineProbability": 0.7995529840627466,
+      "challengerProbability": 0.7952399930867243
+    }
+  ],
+  "resultSha256": "bdf6bbe3d6f9d2fdba8e5f80657f496533ed7fac86ffc1efbd3561488410122c"
+}
