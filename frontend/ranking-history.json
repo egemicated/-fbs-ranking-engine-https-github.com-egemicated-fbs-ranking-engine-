@@ -17265,11 +17265,11 @@
       "kind": "saved",
       "complete": false,
       "weekGamesAvailable": true,
-      "gamesThrough": "2026-12-26",
-      "released": "2026-12-27",
-      "asOf": "2026-12-27T19:02:10.638Z",
-      "snapshotHash": "4a738c187c314d2f053a1c356f66a1caf2d5ebff0bc6d3675f711b322eeeafdb",
-      "publicationHash": "c76382d5bda8e997f2dd95888458d649793b554db2a6ae71bd1c8070aba05981",
+      "gamesThrough": "2026-12-28",
+      "released": "2026-12-28",
+      "asOf": "2026-12-28T23:56:07.456Z",
+      "snapshotHash": "bd2c7a548d7e08167a153911930defbe2ee4deda8502135659c529a55ebc1878",
+      "publicationHash": "bff313392b4228dfcc4ada87b62006d1c66b2cc780998f8ba89a01d9515dd8b9",
       "modelId": "division-sor-v2",
       "modelVersion": "0.2.0",
       "rows": [
@@ -17277,7 +17277,7 @@
           "id": "254",
           "team": "Utah",
           "rank": 1,
-          "sor": 5.427513969422209,
+          "sor": 5.42536560955774,
           "wins": 13,
           "losses": 0,
           "ties": 0,
@@ -17289,7 +17289,7 @@
           "id": "61",
           "team": "Georgia",
           "rank": 2,
-          "sor": 4.489660370849225,
+          "sor": 4.487951945441871,
           "wins": 12,
           "losses": 1,
           "ties": 0,
@@ -17301,7 +17301,7 @@
           "id": "251",
           "team": "Texas",
           "rank": 3,
-          "sor": 3.5635327730190625,
+          "sor": 3.5656680043216085,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17323,7 +17323,7 @@
           "id": "2390",
           "team": "Miami",
           "rank": 4,
-          "sor": 3.461053393138755,
+          "sor": 3.420592665710847,
           "wins": 12,
           "losses": 2,
           "ties": 0,
@@ -17345,7 +17345,7 @@
           "id": "154",
           "team": "Wake Forest",
           "rank": 5,
-          "sor": 3.447861972246833,
+          "sor": 3.4152347928534477,
           "wins": 12,
           "losses": 1,
           "ties": 0,
@@ -17357,7 +17357,7 @@
           "id": "87",
           "team": "Notre Dame",
           "rank": 6,
-          "sor": 3.110820887988351,
+          "sor": 3.0953428687981215,
           "wins": 11,
           "losses": 1,
           "ties": 0,
@@ -17369,7 +17369,7 @@
           "id": "252",
           "team": "BYU",
           "rank": 7,
-          "sor": 2.8691550410906506,
+          "sor": 2.8674053076924517,
           "wins": 11,
           "losses": 2,
           "ties": 0,
@@ -17391,7 +17391,7 @@
           "id": "2294",
           "team": "Iowa",
           "rank": 8,
-          "sor": 2.7614755202411096,
+          "sor": 2.7585964744885962,
           "wins": 11,
           "losses": 2,
           "ties": 0,
@@ -17413,7 +17413,7 @@
           "id": "2641",
           "team": "Texas Tech",
           "rank": 9,
-          "sor": 2.602784073917021,
+          "sor": 2.599108848824996,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17435,7 +17435,7 @@
           "id": "84",
           "team": "Indiana",
           "rank": 10,
-          "sor": 2.2357090356814133,
+          "sor": 2.234618073634918,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17457,7 +17457,7 @@
           "id": "333",
           "team": "Alabama",
           "rank": 11,
-          "sor": 2.1405069485263453,
+          "sor": 2.1404542492035876,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17471,7 +17471,7 @@
               "result": "W",
               "margin": 10,
               "venue": "neutral",
-              "opponentRank": 54
+              "opponentRank": 55
             }
           ]
         },
@@ -17479,7 +17479,7 @@
           "id": "2633",
           "team": "Tennessee",
           "rank": 12,
-          "sor": 2.08216051048708,
+          "sor": 2.079192723911488,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17501,7 +17501,7 @@
           "id": "167",
           "team": "New Mexico",
           "rank": 13,
-          "sor": 1.9316478486722375,
+          "sor": 1.9361766484295388,
           "wins": 12,
           "losses": 2,
           "ties": 0,
@@ -17523,19 +17523,7 @@
           "id": "30",
           "team": "USC",
           "rank": 14,
-          "sor": 1.8395038114977547,
-          "wins": 9,
-          "losses": 3,
-          "ties": 0,
-          "games": 12,
-          "record": "9–3",
-          "weekGames": []
-        },
-        {
-          "id": "248",
-          "team": "Houston",
-          "rank": 15,
-          "sor": 1.770434212156521,
+          "sor": 1.837798262982379,
           "wins": 9,
           "losses": 3,
           "ties": 0,
@@ -17546,8 +17534,8 @@
         {
           "id": "201",
           "team": "Oklahoma",
-          "rank": 16,
-          "sor": 1.7701055416266405,
+          "rank": 15,
+          "sor": 1.7700135376440418,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17556,10 +17544,22 @@
           "weekGames": []
         },
         {
+          "id": "248",
+          "team": "Houston",
+          "rank": 16,
+          "sor": 1.769381096817004,
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "games": 12,
+          "record": "9–3",
+          "weekGames": []
+        },
+        {
           "id": "57",
           "team": "Florida",
           "rank": 17,
-          "sor": 1.6679696839569322,
+          "sor": 1.668763322659941,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17571,7 +17571,7 @@
           "id": "26",
           "team": "UCLA",
           "rank": 18,
-          "sor": 1.6166846746609076,
+          "sor": 1.6113629380005718,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17583,7 +17583,7 @@
           "id": "2636",
           "team": "UTSA",
           "rank": 19,
-          "sor": 1.5330771340278213,
+          "sor": 1.5523625993208132,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17605,7 +17605,7 @@
           "id": "145",
           "team": "Ole Miss",
           "rank": 20,
-          "sor": 1.5322818268874587,
+          "sor": 1.5308496739488267,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17617,7 +17617,7 @@
           "id": "68",
           "team": "Boise State",
           "rank": 21,
-          "sor": 1.500215345436089,
+          "sor": 1.5043017419691664,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17639,7 +17639,7 @@
           "id": "2483",
           "team": "Oregon",
           "rank": 22,
-          "sor": 1.4132146364155045,
+          "sor": 1.4117743810650834,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17651,7 +17651,7 @@
           "id": "96",
           "team": "Kentucky",
           "rank": 23,
-          "sor": 1.3806926372390251,
+          "sor": 1.3793196574438036,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17663,7 +17663,7 @@
           "id": "2",
           "team": "Auburn",
           "rank": 24,
-          "sor": 1.369551005066142,
+          "sor": 1.369474910983302,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17675,7 +17675,7 @@
           "id": "194",
           "team": "Ohio State",
           "rank": 25,
-          "sor": 1.3690927654720857,
+          "sor": 1.3668960419053993,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17687,7 +17687,7 @@
           "id": "12",
           "team": "Arizona",
           "rank": 26,
-          "sor": 1.3481002960126334,
+          "sor": 1.3474001838526235,
           "wins": 9,
           "losses": 3,
           "ties": 0,
@@ -17699,7 +17699,7 @@
           "id": "264",
           "team": "Washington",
           "rank": 27,
-          "sor": 1.134397045780069,
+          "sor": 1.1333186728487257,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -17721,7 +17721,7 @@
           "id": "2005",
           "team": "Air Force",
           "rank": 28,
-          "sor": 1.0829897276395255,
+          "sor": 1.1066625151400695,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17743,7 +17743,7 @@
           "id": "2449",
           "team": "North Dakota State",
           "rank": 29,
-          "sor": 1.027038936544377,
+          "sor": 1.0300321744449985,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17755,7 +17755,7 @@
           "id": "99",
           "team": "LSU",
           "rank": 30,
-          "sor": 1.0047541409747098,
+          "sor": 1.0037623701502307,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -17767,7 +17767,7 @@
           "id": "197",
           "team": "Oklahoma State",
           "rank": 31,
-          "sor": 0.8966308585801028,
+          "sor": 0.8978475688403708,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17779,7 +17779,7 @@
           "id": "290",
           "team": "Georgia Southern",
           "rank": 32,
-          "sor": 0.8678861582303019,
+          "sor": 0.8680749923731685,
           "wins": 10,
           "losses": 4,
           "ties": 0,
@@ -17801,7 +17801,7 @@
           "id": "97",
           "team": "Louisville",
           "rank": 33,
-          "sor": 0.864970616170661,
+          "sor": 0.8532464876567845,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17813,7 +17813,7 @@
           "id": "275",
           "team": "Wisconsin",
           "rank": 34,
-          "sor": 0.8364520426837654,
+          "sor": 0.8339930483111857,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -17825,7 +17825,7 @@
           "id": "142",
           "team": "Missouri",
           "rank": 35,
-          "sor": 0.7773800946122484,
+          "sor": 0.7774872683733305,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -17834,44 +17834,10 @@
           "weekGames": []
         },
         {
-          "id": "24",
-          "team": "Stanford",
-          "rank": 36,
-          "sor": 0.7336736102428549,
-          "wins": 8,
-          "losses": 5,
-          "ties": 0,
-          "games": 13,
-          "record": "8–5",
-          "weekGames": [
-            {
-              "id": "401915245",
-              "opponentId": "204",
-              "opponentName": "Oregon State",
-              "result": "W",
-              "margin": 15,
-              "venue": "neutral",
-              "opponentRank": 65
-            }
-          ]
-        },
-        {
-          "id": "228",
-          "team": "Clemson",
-          "rank": 37,
-          "sor": 0.7324503753968123,
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "games": 12,
-          "record": "8–4",
-          "weekGames": []
-        },
-        {
           "id": "249",
           "team": "North Texas",
-          "rank": 38,
-          "sor": 0.7241063709390794,
+          "rank": 36,
+          "sor": 0.7341645669018761,
           "wins": 9,
           "losses": 5,
           "ties": 0,
@@ -17885,15 +17851,15 @@
               "result": "W",
               "margin": 9,
               "venue": "neutral",
-              "opponentRank": 63
+              "opponentRank": 64
             }
           ]
         },
         {
           "id": "256",
           "team": "James Madison",
-          "rank": 39,
-          "sor": 0.719795829900517,
+          "rank": 37,
+          "sor": 0.7180672715517795,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -17912,10 +17878,44 @@
           ]
         },
         {
+          "id": "228",
+          "team": "Clemson",
+          "rank": 38,
+          "sor": 0.7172977082117052,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "games": 12,
+          "record": "8–4",
+          "weekGames": []
+        },
+        {
+          "id": "24",
+          "team": "Stanford",
+          "rank": 39,
+          "sor": 0.708315564082732,
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "games": 13,
+          "record": "8–5",
+          "weekGames": [
+            {
+              "id": "401915245",
+              "opponentId": "204",
+              "opponentName": "Oregon State",
+              "result": "W",
+              "margin": 15,
+              "venue": "neutral",
+              "opponentRank": 66
+            }
+          ]
+        },
+        {
           "id": "77",
           "team": "Northwestern",
           "rank": 40,
-          "sor": 0.6762917967571402,
+          "sor": 0.6737611257851672,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -17937,7 +17937,7 @@
           "id": "2649",
           "team": "Toledo",
           "rank": 41,
-          "sor": 0.662049093784558,
+          "sor": 0.6631468089642812,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -17959,7 +17959,7 @@
           "id": "2439",
           "team": "UNLV",
           "rank": 42,
-          "sor": 0.6416409240071796,
+          "sor": 0.6446469479262205,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -17973,7 +17973,7 @@
               "result": "W",
               "margin": 22,
               "venue": "neutral",
-              "opponentRank": 87
+              "opponentRank": 86
             }
           ]
         },
@@ -17981,7 +17981,7 @@
           "id": "2348",
           "team": "Louisiana Tech",
           "rank": 43,
-          "sor": 0.6068334326759512,
+          "sor": 0.6202050352521308,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -17993,7 +17993,7 @@
           "id": "309",
           "team": "Louisiana",
           "rank": 44,
-          "sor": 0.5722070239463619,
+          "sor": 0.5750375749858567,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -18015,7 +18015,7 @@
           "id": "326",
           "team": "Texas State",
           "rank": 45,
-          "sor": 0.5188435777292065,
+          "sor": 0.5208890169893999,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18029,7 +18029,7 @@
               "result": "W",
               "margin": 48,
               "venue": "neutral",
-              "opponentRank": 62
+              "opponentRank": 63
             }
           ]
         },
@@ -18037,7 +18037,7 @@
           "id": "2335",
           "team": "Liberty",
           "rank": 46,
-          "sor": 0.5091198800086081,
+          "sor": 0.5093438283537015,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -18059,7 +18059,7 @@
           "id": "150",
           "team": "Duke",
           "rank": 47,
-          "sor": 0.48633438411476493,
+          "sor": 0.4788078962999206,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -18071,7 +18071,7 @@
           "id": "158",
           "team": "Nebraska",
           "rank": 48,
-          "sor": 0.47915055089518277,
+          "sor": 0.4778764321158543,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -18083,7 +18083,7 @@
           "id": "55",
           "team": "Jacksonville State",
           "rank": 49,
-          "sor": 0.45575184154165527,
+          "sor": 0.4563193445788639,
           "wins": 10,
           "losses": 4,
           "ties": 0,
@@ -18105,7 +18105,7 @@
           "id": "2579",
           "team": "South Carolina",
           "rank": 50,
-          "sor": 0.4440036164321689,
+          "sor": 0.4426289444897103,
           "wins": 6,
           "losses": 6,
           "ties": 0,
@@ -18117,7 +18117,7 @@
           "id": "356",
           "team": "Illinois",
           "rank": 51,
-          "sor": 0.4130613255691008,
+          "sor": 0.4110916626698228,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18131,7 +18131,7 @@
               "result": "W",
               "margin": 21,
               "venue": "neutral",
-              "opponentRank": 66
+              "opponentRank": 68
             }
           ]
         },
@@ -18139,7 +18139,7 @@
           "id": "130",
           "team": "Michigan",
           "rank": 52,
-          "sor": 0.3897349807550865,
+          "sor": 0.38925331426291354,
           "wins": 6,
           "losses": 6,
           "ties": 0,
@@ -18151,7 +18151,7 @@
           "id": "213",
           "team": "Penn State",
           "rank": 53,
-          "sor": 0.3864737699065742,
+          "sor": 0.38600928028596543,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -18160,10 +18160,22 @@
           "weekGames": []
         },
         {
+          "id": "239",
+          "team": "Baylor",
+          "rank": 54,
+          "sor": 0.37438118026830514,
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "games": 12,
+          "record": "6–6",
+          "weekGames": []
+        },
+        {
           "id": "2132",
           "team": "Cincinnati",
-          "rank": 54,
-          "sor": 0.37417495685529145,
+          "rank": 55,
+          "sor": 0.3727424881197571,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18182,22 +18194,10 @@
           ]
         },
         {
-          "id": "239",
-          "team": "Baylor",
-          "rank": 55,
-          "sor": 0.3740511916592001,
-          "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "games": 12,
-          "record": "6–6",
-          "weekGames": []
-        },
-        {
           "id": "66",
           "team": "Iowa State",
           "rank": 56,
-          "sor": 0.36379594488038336,
+          "sor": 0.3635633319737602,
           "wins": 6,
           "losses": 6,
           "ties": 0,
@@ -18209,7 +18209,7 @@
           "id": "193",
           "team": "Miami (OH)",
           "rank": 57,
-          "sor": 0.35331043650908805,
+          "sor": 0.3524195016179803,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -18228,22 +18228,10 @@
           ]
         },
         {
-          "id": "2567",
-          "team": "SMU",
-          "rank": 58,
-          "sor": 0.34891651155272496,
-          "wins": 7,
-          "losses": 5,
-          "ties": 0,
-          "games": 12,
-          "record": "7–5",
-          "weekGames": []
-        },
-        {
           "id": "235",
           "team": "Memphis",
-          "rank": 59,
-          "sor": 0.3353403772645277,
+          "rank": 58,
+          "sor": 0.35067787594281163,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -18252,10 +18240,22 @@
           "weekGames": []
         },
         {
+          "id": "2567",
+          "team": "SMU",
+          "rank": 59,
+          "sor": 0.3337249498898863,
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "games": 12,
+          "record": "7–5",
+          "weekGames": []
+        },
+        {
           "id": "2226",
           "team": "Florida Atlantic",
           "rank": 60,
-          "sor": 0.31670277214337095,
+          "sor": 0.3323849332091944,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18277,7 +18277,7 @@
           "id": "2116",
           "team": "UCF",
           "rank": 61,
-          "sor": 0.2794382381914338,
+          "sor": 0.27836651143196506,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18291,15 +18291,37 @@
               "result": "W",
               "margin": 21,
               "venue": "neutral",
-              "opponentRank": 68
+              "opponentRank": 69
+            }
+          ]
+        },
+        {
+          "id": "349",
+          "team": "Army",
+          "rank": 62,
+          "sor": 0.25923882145403915,
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "games": 13,
+          "record": "8–5",
+          "weekGames": [
+            {
+              "id": "401874423",
+              "opponentId": "259",
+              "opponentName": "Virginia Tech",
+              "result": "W",
+              "margin": 16,
+              "venue": "neutral",
+              "opponentRank": 96
             }
           ]
         },
         {
           "id": "2711",
           "team": "Western Michigan",
-          "rank": 62,
-          "sor": 0.24449280133896212,
+          "rank": 63,
+          "sor": 0.2454350622491372,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18320,8 +18342,8 @@
         {
           "id": "2084",
           "team": "Buffalo",
-          "rank": 63,
-          "sor": 0.23754418652902107,
+          "rank": 64,
+          "sor": 0.23823510470720155,
           "wins": 9,
           "losses": 5,
           "ties": 0,
@@ -18335,15 +18357,15 @@
               "result": "L",
               "margin": -9,
               "venue": "neutral",
-              "opponentRank": 38
+              "opponentRank": 36
             }
           ]
         },
         {
           "id": "2751",
           "team": "Wyoming",
-          "rank": 64,
-          "sor": 0.23376776406908972,
+          "rank": 65,
+          "sor": 0.2355306113463434,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18357,15 +18379,15 @@
               "result": "W",
               "margin": 8,
               "venue": "neutral",
-              "opponentRank": 94
+              "opponentRank": 93
             }
           ]
         },
         {
           "id": "204",
           "team": "Oregon State",
-          "rank": 65,
-          "sor": 0.23210171573142355,
+          "rank": 66,
+          "sor": 0.23178673653142076,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18379,29 +18401,7 @@
               "result": "L",
               "margin": -15,
               "venue": "neutral",
-              "opponentRank": 36
-            }
-          ]
-        },
-        {
-          "id": "153",
-          "team": "North Carolina",
-          "rank": 66,
-          "sor": 0.2247976911008808,
-          "wins": 6,
-          "losses": 7,
-          "ties": 0,
-          "games": 13,
-          "record": "6–7",
-          "weekGames": [
-            {
-              "id": "401874419",
-              "opponentId": "356",
-              "opponentName": "Illinois",
-              "result": "L",
-              "margin": -21,
-              "venue": "neutral",
-              "opponentRank": 51
+              "opponentRank": 39
             }
           ]
         },
@@ -18409,7 +18409,7 @@
           "id": "41",
           "team": "UConn",
           "rank": 67,
-          "sor": 0.22466557131784168,
+          "sor": 0.2253816548494456,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18428,10 +18428,32 @@
           ]
         },
         {
+          "id": "153",
+          "team": "North Carolina",
+          "rank": 68,
+          "sor": 0.22085624664231462,
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "games": 13,
+          "record": "6–7",
+          "weekGames": [
+            {
+              "id": "401874419",
+              "opponentId": "356",
+              "opponentName": "Illinois",
+              "result": "L",
+              "margin": -21,
+              "venue": "neutral",
+              "opponentRank": 51
+            }
+          ]
+        },
+        {
           "id": "135",
           "team": "Minnesota",
-          "rank": 68,
-          "sor": 0.21854261239539036,
+          "rank": 69,
+          "sor": 0.21800708344151545,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18450,34 +18472,10 @@
           ]
         },
         {
-          "id": "195",
-          "team": "Ohio",
-          "rank": 69,
-          "sor": 0.21319759484003853,
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "games": 12,
-          "record": "8–4",
-          "weekGames": []
-        },
-        {
-          "id": "344",
-          "team": "Mississippi State",
-          "rank": 70,
-          "sor": 0.2082469980265489,
-          "wins": 5,
-          "losses": 7,
-          "ties": 0,
-          "games": 12,
-          "record": "5–7",
-          "weekGames": []
-        },
-        {
           "id": "202",
           "team": "Tulsa",
-          "rank": 71,
-          "sor": 0.20704233881464143,
+          "rank": 70,
+          "sor": 0.21800035714065472,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18496,10 +18494,22 @@
           ]
         },
         {
-          "id": "38",
-          "team": "Colorado",
+          "id": "195",
+          "team": "Ohio",
+          "rank": 71,
+          "sor": 0.21338312812360152,
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "games": 12,
+          "record": "8–4",
+          "weekGames": []
+        },
+        {
+          "id": "344",
+          "team": "Mississippi State",
           "rank": 72,
-          "sor": 0.20019283136046417,
+          "sor": 0.2081536791222268,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18508,22 +18518,22 @@
           "weekGames": []
         },
         {
-          "id": "349",
-          "team": "Army",
+          "id": "38",
+          "team": "Colorado",
           "rank": 73,
-          "sor": 0.1843896905602741,
-          "wins": 7,
-          "losses": 5,
+          "sor": 0.19915837864161723,
+          "wins": 5,
+          "losses": 7,
           "ties": 0,
           "games": 12,
-          "record": "7–5",
+          "record": "5–7",
           "weekGames": []
         },
         {
           "id": "258",
           "team": "Virginia",
           "rank": 74,
-          "sor": 0.17252282261638574,
+          "sor": 0.16400659218439465,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18545,7 +18555,7 @@
           "id": "278",
           "team": "Fresno State",
           "rank": 75,
-          "sor": 0.16239247812924446,
+          "sor": 0.16305260301233718,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18567,7 +18577,7 @@
           "id": "2026",
           "team": "App State",
           "rank": 76,
-          "sor": 0.1525815499650872,
+          "sor": 0.15299270697041642,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18589,7 +18599,7 @@
           "id": "9",
           "team": "Arizona State",
           "rank": 77,
-          "sor": 0.15230408833266185,
+          "sor": 0.1521979724789416,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18611,7 +18621,7 @@
           "id": "276",
           "team": "Marshall",
           "rank": 78,
-          "sor": 0.14034603945642699,
+          "sor": 0.14024010286319924,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -18633,7 +18643,7 @@
           "id": "277",
           "team": "West Virginia",
           "rank": 79,
-          "sor": 0.1305007888334036,
+          "sor": 0.12984948552150039,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18645,7 +18655,7 @@
           "id": "8",
           "team": "Arkansas",
           "rank": 80,
-          "sor": 0.11949082141249036,
+          "sor": 0.11992217617650006,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18657,7 +18667,7 @@
           "id": "151",
           "team": "East Carolina",
           "rank": 81,
-          "sor": 0.10967030246818801,
+          "sor": 0.11506317014480784,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -18669,7 +18679,7 @@
           "id": "58",
           "team": "South Florida",
           "rank": 82,
-          "sor": 0.10876557491301575,
+          "sor": 0.11448251881980465,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -18681,7 +18691,7 @@
           "id": "6",
           "team": "South Alabama",
           "rank": 83,
-          "sor": 0.10254585964184017,
+          "sor": 0.10357156060435124,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18700,22 +18710,10 @@
           ]
         },
         {
-          "id": "259",
-          "team": "Virginia Tech",
-          "rank": 84,
-          "sor": 0.09917509131033257,
-          "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "games": 12,
-          "record": "6–6",
-          "weekGames": []
-        },
-        {
           "id": "127",
           "team": "Michigan State",
-          "rank": 85,
-          "sor": 0.09603734078606317,
+          "rank": 84,
+          "sor": 0.0957420062587013,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18726,8 +18724,8 @@
         {
           "id": "2628",
           "team": "TCU",
-          "rank": 86,
-          "sor": 0.09437146977316757,
+          "rank": 85,
+          "sor": 0.09416124203481217,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18738,8 +18736,8 @@
         {
           "id": "21",
           "team": "San Diego State",
-          "rank": 87,
-          "sor": 0.0936846719160262,
+          "rank": 86,
+          "sor": 0.09388448301038656,
           "wins": 6,
           "losses": 8,
           "ties": 0,
@@ -18760,8 +18758,8 @@
         {
           "id": "238",
           "team": "Vanderbilt",
-          "rank": 88,
-          "sor": 0.0872402549119096,
+          "rank": 87,
+          "sor": 0.08699746818861542,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18772,8 +18770,8 @@
         {
           "id": "183",
           "team": "Syracuse",
-          "rank": 89,
-          "sor": 0.08287439029520903,
+          "rank": 88,
+          "sor": 0.08021744701093984,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18784,8 +18782,8 @@
         {
           "id": "52",
           "team": "Florida State",
-          "rank": 90,
-          "sor": 0.08246444641668031,
+          "rank": 89,
+          "sor": 0.08004013374684152,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18794,10 +18792,22 @@
           "weekGames": []
         },
         {
+          "id": "5",
+          "team": "UAB",
+          "rank": 90,
+          "sor": 0.0786021727261167,
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "games": 12,
+          "record": "6–6",
+          "weekGames": []
+        },
+        {
           "id": "221",
           "team": "Pittsburgh",
           "rank": 91,
-          "sor": 0.08187796554884198,
+          "sor": 0.07681546095975321,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18811,27 +18821,15 @@
               "result": "L",
               "margin": -14,
               "venue": "neutral",
-              "opponentRank": 39
+              "opponentRank": 37
             }
           ]
         },
         {
-          "id": "5",
-          "team": "UAB",
-          "rank": 92,
-          "sor": 0.07619703187175923,
-          "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "games": 12,
-          "record": "6–6",
-          "weekGames": []
-        },
-        {
           "id": "245",
           "team": "Texas A&M",
-          "rank": 93,
-          "sor": 0.07593046005292561,
+          "rank": 92,
+          "sor": 0.07587268931020058,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18842,8 +18840,8 @@
         {
           "id": "2655",
           "team": "Tulane",
-          "rank": 94,
-          "sor": 0.06848535834239251,
+          "rank": 93,
+          "sor": 0.07264971665028985,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18857,15 +18855,15 @@
               "result": "L",
               "margin": -8,
               "venue": "neutral",
-              "opponentRank": 64
+              "opponentRank": 65
             }
           ]
         },
         {
           "id": "152",
           "team": "NC State",
-          "rank": 95,
-          "sor": 0.06790368879847451,
+          "rank": 94,
+          "sor": 0.06628170934131691,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18876,8 +18874,8 @@
         {
           "id": "328",
           "team": "Utah State",
-          "rank": 96,
-          "sor": 0.06564351040505634,
+          "rank": 95,
+          "sor": 0.06582146991896737,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18886,10 +18884,32 @@
           "weekGames": []
         },
         {
+          "id": "259",
+          "team": "Virginia Tech",
+          "rank": 96,
+          "sor": 0.06332167560418328,
+          "wins": 6,
+          "losses": 7,
+          "ties": 0,
+          "games": 13,
+          "record": "6–7",
+          "weekGames": [
+            {
+              "id": "401874423",
+              "opponentId": "349",
+              "opponentName": "Army",
+              "result": "L",
+              "margin": -16,
+              "venue": "neutral",
+              "opponentRank": 62
+            }
+          ]
+        },
+        {
           "id": "2426",
           "team": "Navy",
           "rank": 97,
-          "sor": 0.05450739964070511,
+          "sor": 0.059006212582203725,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18901,7 +18921,7 @@
           "id": "103",
           "team": "Boston College",
           "rank": 98,
-          "sor": 0.05215152662249556,
+          "sor": 0.04884691022897325,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -18913,7 +18933,7 @@
           "id": "2117",
           "team": "Central Michigan",
           "rank": 99,
-          "sor": 0.03823881649517696,
+          "sor": 0.038269007617836,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -18932,10 +18952,10 @@
           ]
         },
         {
-          "id": "25",
-          "team": "California",
+          "id": "2305",
+          "team": "Kansas",
           "rank": 100,
-          "sor": 0.03270097368501635,
+          "sor": 0.03049792943712422,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18944,10 +18964,10 @@
           "weekGames": []
         },
         {
-          "id": "2305",
-          "team": "Kansas",
+          "id": "25",
+          "team": "California",
           "rank": 101,
-          "sor": 0.030513196847588284,
+          "sor": 0.029878660893881845,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -18959,7 +18979,7 @@
           "id": "2393",
           "team": "Middle Tennessee",
           "rank": 102,
-          "sor": 0.027528386534901843,
+          "sor": 0.02759266157614951,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -18981,7 +19001,7 @@
           "id": "2509",
           "team": "Purdue",
           "rank": 103,
-          "sor": 0.027085098710359277,
+          "sor": 0.026836367015036826,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -18990,22 +19010,10 @@
           "weekGames": []
         },
         {
-          "id": "120",
-          "team": "Maryland",
-          "rank": 104,
-          "sor": 0.025282819828731633,
-          "wins": 4,
-          "losses": 8,
-          "ties": 0,
-          "games": 12,
-          "record": "4–8",
-          "weekGames": []
-        },
-        {
           "id": "2440",
           "team": "Nevada",
-          "rank": 105,
-          "sor": 0.023883370620690975,
+          "rank": 104,
+          "sor": 0.024031161554728245,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -19014,10 +19022,22 @@
           "weekGames": []
         },
         {
+          "id": "120",
+          "team": "Maryland",
+          "rank": 105,
+          "sor": 0.023924539218040594,
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "games": 12,
+          "record": "4–8",
+          "weekGames": []
+        },
+        {
           "id": "2306",
           "team": "Kansas State",
           "rank": 106,
-          "sor": 0.01649794630854344,
+          "sor": 0.016586306647211647,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19029,7 +19049,7 @@
           "id": "59",
           "team": "Georgia Tech",
           "rank": 107,
-          "sor": 0.014183519858651808,
+          "sor": 0.013031189439993087,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19041,7 +19061,7 @@
           "id": "2247",
           "team": "Georgia State",
           "rank": 108,
-          "sor": 0.012212851098190614,
+          "sor": 0.012212004652810662,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -19053,7 +19073,7 @@
           "id": "48",
           "team": "Delaware",
           "rank": 109,
-          "sor": 0.01181848688283312,
+          "sor": 0.011774927504272092,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -19075,7 +19095,7 @@
           "id": "23",
           "team": "San José State",
           "rank": 110,
-          "sor": 0.011104805844257564,
+          "sor": 0.011185715689965106,
           "wins": 5,
           "losses": 8,
           "ties": 0,
@@ -19087,7 +19107,7 @@
           "id": "338",
           "team": "Kennesaw State",
           "rank": 111,
-          "sor": 0.009089736663924368,
+          "sor": 0.009167210342931078,
           "wins": 6,
           "losses": 7,
           "ties": 0,
@@ -19101,7 +19121,7 @@
               "result": "L",
               "margin": -6,
               "venue": "neutral",
-              "opponentRank": 71
+              "opponentRank": 70
             }
           ]
         },
@@ -19109,7 +19129,7 @@
           "id": "113",
           "team": "Massachusetts",
           "rank": 112,
-          "sor": 0.007735277522804962,
+          "sor": 0.007740355829061993,
           "wins": 6,
           "losses": 6,
           "ties": 0,
@@ -19121,7 +19141,7 @@
           "id": "2199",
           "team": "Eastern Michigan",
           "rank": 113,
-          "sor": 0.006918890709218562,
+          "sor": 0.0069280663342377825,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -19133,7 +19153,7 @@
           "id": "2032",
           "team": "Arkansas State",
           "rank": 114,
-          "sor": 0.006687122084079561,
+          "sor": 0.006774532883617956,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -19145,7 +19165,7 @@
           "id": "36",
           "team": "Colorado State",
           "rank": 115,
-          "sor": 0.006498733328456349,
+          "sor": 0.006533029644276654,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19157,7 +19177,7 @@
           "id": "324",
           "team": "Coastal Carolina",
           "rank": 116,
-          "sor": 0.005092545868675537,
+          "sor": 0.005085797884052145,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19169,7 +19189,7 @@
           "id": "2229",
           "team": "Florida International",
           "rank": 117,
-          "sor": 0.004881197363002452,
+          "sor": 0.004949610111547933,
           "wins": 5,
           "losses": 7,
           "ties": 0,
@@ -19181,7 +19201,7 @@
           "id": "164",
           "team": "Rutgers",
           "rank": 118,
-          "sor": 0.0034877119762057175,
+          "sor": 0.003430078507439609,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19193,7 +19213,7 @@
           "id": "2572",
           "team": "Southern Miss",
           "rank": 119,
-          "sor": 0.002960927306654237,
+          "sor": 0.0029969451031874525,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19205,7 +19225,7 @@
           "id": "265",
           "team": "Washington State",
           "rank": 120,
-          "sor": 0.0028370588225402715,
+          "sor": 0.002848020990529168,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19217,7 +19237,7 @@
           "id": "62",
           "team": "Hawai'i",
           "rank": 121,
-          "sor": 0.0026914448794081907,
+          "sor": 0.00269667020920737,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19229,7 +19249,7 @@
           "id": "2653",
           "team": "Troy",
           "rank": 122,
-          "sor": 0.0026042120335410444,
+          "sor": 0.0026330861773680644,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19241,7 +19261,7 @@
           "id": "98",
           "team": "Western Kentucky",
           "rank": 123,
-          "sor": 0.0009910213074539086,
+          "sor": 0.000992817684345851,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19253,7 +19273,7 @@
           "id": "295",
           "team": "Old Dominion",
           "rank": 124,
-          "sor": 0.000721421553122621,
+          "sor": 0.0006848905333538418,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19265,7 +19285,7 @@
           "id": "2623",
           "team": "Missouri State",
           "rank": 125,
-          "sor": 0.00044153870312662046,
+          "sor": 0.00044026626118755203,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -19277,7 +19297,7 @@
           "id": "189",
           "team": "Bowling Green",
           "rank": 126,
-          "sor": 0.00035953428043780644,
+          "sor": 0.00036414244102712473,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19289,7 +19309,7 @@
           "id": "2050",
           "team": "Ball State",
           "rank": 127,
-          "sor": 0.00032731844773964446,
+          "sor": 0.00032829958991381164,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19301,7 +19321,7 @@
           "id": "242",
           "team": "Rice",
           "rank": 128,
-          "sor": 0.00020665875387695026,
+          "sor": 0.0002381042070742683,
           "wins": 2,
           "losses": 10,
           "ties": 0,
@@ -19313,7 +19333,7 @@
           "id": "218",
           "team": "Temple",
           "rank": 129,
-          "sor": 0.00019073403725073596,
+          "sor": 0.00021762306674315634,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19325,7 +19345,7 @@
           "id": "2309",
           "team": "Kent State",
           "rank": 130,
-          "sor": 0.00008330645087717261,
+          "sor": 0.00008407937743923996,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19334,10 +19354,10 @@
           "weekGames": []
         },
         {
-          "id": "2006",
-          "team": "Akron",
+          "id": "2433",
+          "team": "UL Monroe",
           "rank": 131,
-          "sor": 0.0000467675391064311,
+          "sor": 0.00004720884860038275,
           "wins": 2,
           "losses": 10,
           "ties": 0,
@@ -19346,10 +19366,10 @@
           "weekGames": []
         },
         {
-          "id": "2433",
-          "team": "UL Monroe",
+          "id": "2006",
+          "team": "Akron",
           "rank": 132,
-          "sor": 0.000045942033459523436,
+          "sor": 0.000046889111931396997,
           "wins": 2,
           "losses": 10,
           "ties": 0,
@@ -19361,7 +19381,7 @@
           "id": "166",
           "team": "New Mexico State",
           "rank": 133,
-          "sor": 0.00003769289177109536,
+          "sor": 0.00003765463907248968,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -19373,7 +19393,7 @@
           "id": "16",
           "team": "Sacramento State",
           "rank": 134,
-          "sor": 0.000001965578819121972,
+          "sor": 0.000001975768473144953,
           "wins": 2,
           "losses": 10,
           "ties": 0,
@@ -19385,7 +19405,7 @@
           "id": "2459",
           "team": "Northern Illinois",
           "rank": 135,
-          "sor": 0.000001442356409834974,
+          "sor": 0.0000014573335443760031,
           "wins": 1,
           "losses": 11,
           "ties": 0,
@@ -19397,7 +19417,7 @@
           "id": "2429",
           "team": "Charlotte",
           "rank": 136,
-          "sor": 4.986968089962753e-7,
+          "sor": 5.378750102551512e-7,
           "wins": 1,
           "losses": 11,
           "ties": 0,
@@ -19409,7 +19429,7 @@
           "id": "2638",
           "team": "UTEP",
           "rank": 137,
-          "sor": 3.387625996226946e-7,
+          "sor": 3.4217069409671573e-7,
           "wins": 1,
           "losses": 11,
           "ties": 0,
@@ -19421,7 +19441,7 @@
           "id": "2534",
           "team": "Sam Houston",
           "rank": 138,
-          "sor": 1.2861677852447337e-8,
+          "sor": 1.3064364834189242e-8,
           "wins": 1,
           "losses": 11,
           "ties": 0,
@@ -35883,6 +35903,575 @@
         {
           "id": "52",
           "rank": 90
+        },
+        {
+          "id": "55",
+          "rank": 49
+        },
+        {
+          "id": "57",
+          "rank": 17
+        },
+        {
+          "id": "58",
+          "rank": 82
+        },
+        {
+          "id": "59",
+          "rank": 107
+        },
+        {
+          "id": "6",
+          "rank": 83
+        },
+        {
+          "id": "61",
+          "rank": 2
+        },
+        {
+          "id": "62",
+          "rank": 121
+        },
+        {
+          "id": "66",
+          "rank": 56
+        },
+        {
+          "id": "68",
+          "rank": 21
+        },
+        {
+          "id": "77",
+          "rank": 40
+        },
+        {
+          "id": "8",
+          "rank": 80
+        },
+        {
+          "id": "84",
+          "rank": 10
+        },
+        {
+          "id": "87",
+          "rank": 6
+        },
+        {
+          "id": "9",
+          "rank": 77
+        },
+        {
+          "id": "96",
+          "rank": 23
+        },
+        {
+          "id": "97",
+          "rank": 33
+        },
+        {
+          "id": "98",
+          "rank": 123
+        },
+        {
+          "id": "99",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "kind": "saved",
+      "modelId": "division-sor-v2",
+      "modelVersion": "0.2.0",
+      "asOf": "2026-12-28T23:56:07.456Z",
+      "recordedAt": "2026-12-28T23:56:08.609Z",
+      "availableBefore": "2026-12-29T07:00:00.000Z",
+      "snapshotHash": "bd2c7a548d7e08167a153911930defbe2ee4deda8502135659c529a55ebc1878",
+      "publicationHash": "bff313392b4228dfcc4ada87b62006d1c66b2cc780998f8ba89a01d9515dd8b9",
+      "rowsHash": "bec07c553f1a212c5e072b88059de3ae7366d8580820cfd190493eaee23914bd",
+      "source": {
+        "basis": "pipeline-recorded snapshot",
+        "path": "frontend/ranking-history.json"
+      },
+      "rows": [
+        {
+          "id": "103",
+          "rank": 98
+        },
+        {
+          "id": "113",
+          "rank": 112
+        },
+        {
+          "id": "12",
+          "rank": 26
+        },
+        {
+          "id": "120",
+          "rank": 105
+        },
+        {
+          "id": "127",
+          "rank": 84
+        },
+        {
+          "id": "130",
+          "rank": 52
+        },
+        {
+          "id": "135",
+          "rank": 69
+        },
+        {
+          "id": "142",
+          "rank": 35
+        },
+        {
+          "id": "145",
+          "rank": 20
+        },
+        {
+          "id": "150",
+          "rank": 47
+        },
+        {
+          "id": "151",
+          "rank": 81
+        },
+        {
+          "id": "152",
+          "rank": 94
+        },
+        {
+          "id": "153",
+          "rank": 68
+        },
+        {
+          "id": "154",
+          "rank": 5
+        },
+        {
+          "id": "158",
+          "rank": 48
+        },
+        {
+          "id": "16",
+          "rank": 134
+        },
+        {
+          "id": "164",
+          "rank": 118
+        },
+        {
+          "id": "166",
+          "rank": 133
+        },
+        {
+          "id": "167",
+          "rank": 13
+        },
+        {
+          "id": "183",
+          "rank": 88
+        },
+        {
+          "id": "189",
+          "rank": 126
+        },
+        {
+          "id": "193",
+          "rank": 57
+        },
+        {
+          "id": "194",
+          "rank": 25
+        },
+        {
+          "id": "195",
+          "rank": 71
+        },
+        {
+          "id": "197",
+          "rank": 31
+        },
+        {
+          "id": "2",
+          "rank": 24
+        },
+        {
+          "id": "2005",
+          "rank": 28
+        },
+        {
+          "id": "2006",
+          "rank": 132
+        },
+        {
+          "id": "201",
+          "rank": 15
+        },
+        {
+          "id": "202",
+          "rank": 70
+        },
+        {
+          "id": "2026",
+          "rank": 76
+        },
+        {
+          "id": "2032",
+          "rank": 114
+        },
+        {
+          "id": "204",
+          "rank": 66
+        },
+        {
+          "id": "2050",
+          "rank": 127
+        },
+        {
+          "id": "2084",
+          "rank": 64
+        },
+        {
+          "id": "21",
+          "rank": 86
+        },
+        {
+          "id": "2116",
+          "rank": 61
+        },
+        {
+          "id": "2117",
+          "rank": 99
+        },
+        {
+          "id": "213",
+          "rank": 53
+        },
+        {
+          "id": "2132",
+          "rank": 55
+        },
+        {
+          "id": "218",
+          "rank": 129
+        },
+        {
+          "id": "2199",
+          "rank": 113
+        },
+        {
+          "id": "221",
+          "rank": 91
+        },
+        {
+          "id": "2226",
+          "rank": 60
+        },
+        {
+          "id": "2229",
+          "rank": 117
+        },
+        {
+          "id": "2247",
+          "rank": 108
+        },
+        {
+          "id": "228",
+          "rank": 38
+        },
+        {
+          "id": "2294",
+          "rank": 8
+        },
+        {
+          "id": "23",
+          "rank": 110
+        },
+        {
+          "id": "2305",
+          "rank": 100
+        },
+        {
+          "id": "2306",
+          "rank": 106
+        },
+        {
+          "id": "2309",
+          "rank": 130
+        },
+        {
+          "id": "2335",
+          "rank": 46
+        },
+        {
+          "id": "2348",
+          "rank": 43
+        },
+        {
+          "id": "235",
+          "rank": 58
+        },
+        {
+          "id": "238",
+          "rank": 87
+        },
+        {
+          "id": "239",
+          "rank": 54
+        },
+        {
+          "id": "2390",
+          "rank": 4
+        },
+        {
+          "id": "2393",
+          "rank": 102
+        },
+        {
+          "id": "24",
+          "rank": 39
+        },
+        {
+          "id": "242",
+          "rank": 128
+        },
+        {
+          "id": "2426",
+          "rank": 97
+        },
+        {
+          "id": "2429",
+          "rank": 136
+        },
+        {
+          "id": "2433",
+          "rank": 131
+        },
+        {
+          "id": "2439",
+          "rank": 42
+        },
+        {
+          "id": "2440",
+          "rank": 104
+        },
+        {
+          "id": "2449",
+          "rank": 29
+        },
+        {
+          "id": "245",
+          "rank": 92
+        },
+        {
+          "id": "2459",
+          "rank": 135
+        },
+        {
+          "id": "248",
+          "rank": 16
+        },
+        {
+          "id": "2483",
+          "rank": 22
+        },
+        {
+          "id": "249",
+          "rank": 36
+        },
+        {
+          "id": "25",
+          "rank": 101
+        },
+        {
+          "id": "2509",
+          "rank": 103
+        },
+        {
+          "id": "251",
+          "rank": 3
+        },
+        {
+          "id": "252",
+          "rank": 7
+        },
+        {
+          "id": "2534",
+          "rank": 138
+        },
+        {
+          "id": "254",
+          "rank": 1
+        },
+        {
+          "id": "256",
+          "rank": 37
+        },
+        {
+          "id": "2567",
+          "rank": 59
+        },
+        {
+          "id": "2572",
+          "rank": 119
+        },
+        {
+          "id": "2579",
+          "rank": 50
+        },
+        {
+          "id": "258",
+          "rank": 74
+        },
+        {
+          "id": "259",
+          "rank": 96
+        },
+        {
+          "id": "26",
+          "rank": 18
+        },
+        {
+          "id": "2623",
+          "rank": 125
+        },
+        {
+          "id": "2628",
+          "rank": 85
+        },
+        {
+          "id": "2633",
+          "rank": 12
+        },
+        {
+          "id": "2636",
+          "rank": 19
+        },
+        {
+          "id": "2638",
+          "rank": 137
+        },
+        {
+          "id": "264",
+          "rank": 27
+        },
+        {
+          "id": "2641",
+          "rank": 9
+        },
+        {
+          "id": "2649",
+          "rank": 41
+        },
+        {
+          "id": "265",
+          "rank": 120
+        },
+        {
+          "id": "2653",
+          "rank": 122
+        },
+        {
+          "id": "2655",
+          "rank": 93
+        },
+        {
+          "id": "2711",
+          "rank": 63
+        },
+        {
+          "id": "275",
+          "rank": 34
+        },
+        {
+          "id": "2751",
+          "rank": 65
+        },
+        {
+          "id": "276",
+          "rank": 78
+        },
+        {
+          "id": "277",
+          "rank": 79
+        },
+        {
+          "id": "278",
+          "rank": 75
+        },
+        {
+          "id": "290",
+          "rank": 32
+        },
+        {
+          "id": "295",
+          "rank": 124
+        },
+        {
+          "id": "30",
+          "rank": 14
+        },
+        {
+          "id": "309",
+          "rank": 44
+        },
+        {
+          "id": "324",
+          "rank": 116
+        },
+        {
+          "id": "326",
+          "rank": 45
+        },
+        {
+          "id": "328",
+          "rank": 95
+        },
+        {
+          "id": "333",
+          "rank": 11
+        },
+        {
+          "id": "338",
+          "rank": 111
+        },
+        {
+          "id": "344",
+          "rank": 72
+        },
+        {
+          "id": "349",
+          "rank": 62
+        },
+        {
+          "id": "356",
+          "rank": 51
+        },
+        {
+          "id": "36",
+          "rank": 115
+        },
+        {
+          "id": "38",
+          "rank": 73
+        },
+        {
+          "id": "41",
+          "rank": 67
+        },
+        {
+          "id": "48",
+          "rank": 109
+        },
+        {
+          "id": "5",
+          "rank": 90
+        },
+        {
+          "id": "52",
+          "rank": 89
         },
         {
           "id": "55",
