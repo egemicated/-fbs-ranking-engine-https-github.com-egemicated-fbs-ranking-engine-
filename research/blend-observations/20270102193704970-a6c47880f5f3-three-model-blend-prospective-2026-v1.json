@@ -1,0 +1,3020 @@
+{
+  "schemaVersion": 1,
+  "protocolId": "three-model-blend-prospective-2026-v1",
+  "protocolSha256": "667669f3315fabd1eb9c0ee28642f05e6f8d475971f68410cf320a982fd4b5eb",
+  "frozenAt": "2026-11-06T22:49:59.146Z",
+  "season": 2026,
+  "asOf": "2027-01-02T19:37:04.970Z",
+  "sourceFetchedAt": "2027-01-02T19:37:04.100Z",
+  "performanceGeneratedAt": "2027-01-02T19:37:21.121Z",
+  "performanceSourceFetchedAt": "2027-01-02T19:37:20.984Z",
+  "forecastCapturedAt": "2027-01-02T19:37:23.458Z",
+  "sourceHash": "961091b728a95eac3f0907ee6831415560189ef98e9dd2ecdc5e69bd8dcfe476",
+  "snapshotHash": "a6c47880f5f3a2980c6d5e3f418f5be7e7c418a90c1aa7ed0be1e088451db63f",
+  "publicationHash": "072f43e35bfd574961c6b42212d8970139774102aea2fca6e7f72f7298d12ea1",
+  "performancePublicationHash": "65032b2c2d252584d42029c5d549b0f739d26ebcd72205f267982e7f4a2946c0",
+  "normalizedInputSha256": "bade3698385c07db486c99ae756a5ed09c6431ddd4bf486df416371097c0e90b",
+  "snapshotInputSha256": "bf780d316c09211f45d6357bac2a0e8c524f03f0a4855979a89c5dafe291eb77",
+  "performanceInputSha256": "d1f8c915a6eb521182c08cddfc3d90ca0558986e02b83def513972963df82e7b",
+  "implementationSha256": {
+    "scripts/record-blend-comparison.js": "df74e3e308ecb352d7c97a356f7b1619bddd39bf838b9094ea5cf43fc644d67e",
+    "src/engine.js": "8a1e5de4c96474ea4b999293fe2576b4a369fb9ef7e9720833c54779166f71b1",
+    "src/publication.js": "6ee52b8ceef086930f6d6e9462e8508b61925c20ea63da41d484650b59488421",
+    "src/performance-publication.js": "37f28801089f9b9c156b8184f6b5685a593789e5e0dea91b3b3e1c9731e8016a",
+    "research/lib/division_candidate.mjs": "dcf3e3e7b9c5029b1c46c3e52a0f150f4855c53a24bec57ab184016b070442a5",
+    "data/model.json": "dfae27e9a2b56a6df6d696c21be2f3a2cc841d631ecaf98813dc8c7c5db2d33a",
+    "data/publication-model.json": "177ef4d5248bc56f133944edd80bf6db76a304f5662b5e9c741672ddaa331bc9",
+    "data/performance-model.json": "f768d939f97ee5cad5bbcafb90f38df4188afc3f588ab3f59fb15efba1afea35",
+    "scripts/publish-performance.py": "676f6e5c59a1b05dc2ac366f7cae41c7d53136595a2293af6f9d3a863b318887",
+    "research/advanced_performance_ingest.py": "0c8a8534f1c90f08cd23b22a1159b479e8cecfdbe2df7bb369c35ca7fe99b0b7",
+    "research/advanced_performance_model.py": "9efc9ca486b0ec5961e336bc04468bf90299b187aeb1adf86c41452e1ddd9a9c",
+    "research/adaptive_performance_model.py": "c3b298c70de75a76860eac3c4c515d945511003c1186060516f51d0701dcb156"
+  },
+  "commonFbsTeams": 138,
+  "rows": [
+    {
+      "id": "103",
+      "team": "Boston College",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 98,
+        "strength": 103,
+        "performance": 101
+      },
+      "indices": {
+        "sor": 29.197080291970803,
+        "strength": 25.547445255474454,
+        "performance": 27.00729927007299,
+        "triple": 27.25060827250608,
+        "sor+strength": 27.37226277372263,
+        "sor+performance": 28.1021897810219,
+        "strength+performance": 26.277372262773724
+      }
+    },
+    {
+      "id": "113",
+      "team": "Massachusetts",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 112,
+        "strength": 122,
+        "performance": 113
+      },
+      "indices": {
+        "sor": 18.978102189781023,
+        "strength": 11.678832116788321,
+        "performance": 18.248175182481752,
+        "triple": 16.301703163017034,
+        "sor+strength": 15.328467153284672,
+        "sor+performance": 18.613138686131386,
+        "strength+performance": 14.963503649635037
+      }
+    },
+    {
+      "id": "12",
+      "team": "Arizona",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 20,
+        "strength": 17,
+        "performance": 26
+      },
+      "indices": {
+        "sor": 86.13138686131387,
+        "strength": 88.32116788321167,
+        "performance": 81.75182481751825,
+        "triple": 85.4014598540146,
+        "sor+strength": 87.22627737226277,
+        "sor+performance": 83.94160583941607,
+        "strength+performance": 85.03649635036496
+      }
+    },
+    {
+      "id": "120",
+      "team": "Maryland",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 102,
+        "strength": 90,
+        "performance": 74
+      },
+      "indices": {
+        "sor": 26.277372262773724,
+        "strength": 35.03649635036496,
+        "performance": 46.715328467153284,
+        "triple": 36.009732360097324,
+        "sor+strength": 30.656934306569344,
+        "sor+performance": 36.496350364963504,
+        "strength+performance": 40.87591240875912
+      }
+    },
+    {
+      "id": "127",
+      "team": "Michigan State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 81,
+        "strength": 79,
+        "performance": 51
+      },
+      "indices": {
+        "sor": 41.605839416058394,
+        "strength": 43.065693430656935,
+        "performance": 63.503649635036496,
+        "triple": 49.39172749391728,
+        "sor+strength": 42.33576642335767,
+        "sor+performance": 52.55474452554745,
+        "strength+performance": 53.284671532846716
+      }
+    },
+    {
+      "id": "130",
+      "team": "Michigan",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 52,
+        "strength": 55,
+        "performance": 43
+      },
+      "indices": {
+        "sor": 62.77372262773723,
+        "strength": 60.583941605839414,
+        "performance": 69.34306569343066,
+        "triple": 64.23357664233576,
+        "sor+strength": 61.67883211678832,
+        "sor+performance": 66.05839416058394,
+        "strength+performance": 64.96350364963504
+      }
+    },
+    {
+      "id": "135",
+      "team": "Minnesota",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 65,
+        "strength": 83,
+        "performance": 82
+      },
+      "indices": {
+        "sor": 53.284671532846716,
+        "strength": 40.14598540145985,
+        "performance": 40.87591240875913,
+        "triple": 44.76885644768856,
+        "sor+strength": 46.715328467153284,
+        "sor+performance": 47.08029197080292,
+        "strength+performance": 40.51094890510949
+      }
+    },
+    {
+      "id": "142",
+      "team": "Missouri",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 32,
+        "strength": 23,
+        "performance": 56
+      },
+      "indices": {
+        "sor": 77.37226277372262,
+        "strength": 83.94160583941606,
+        "performance": 59.85401459854015,
+        "triple": 73.72262773722628,
+        "sor+strength": 80.65693430656934,
+        "sor+performance": 68.61313868613138,
+        "strength+performance": 71.8978102189781
+      }
+    },
+    {
+      "id": "145",
+      "team": "Ole Miss",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 13,
+        "strength": 15,
+        "performance": 8
+      },
+      "indices": {
+        "sor": 91.24087591240875,
+        "strength": 89.78102189781022,
+        "performance": 94.8905109489051,
+        "triple": 91.97080291970804,
+        "sor+strength": 90.51094890510949,
+        "sor+performance": 93.06569343065692,
+        "strength+performance": 92.33576642335765
+      }
+    },
+    {
+      "id": "150",
+      "team": "Duke",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 53,
+        "strength": 39,
+        "performance": 69
+      },
+      "indices": {
+        "sor": 62.043795620437955,
+        "strength": 72.26277372262774,
+        "performance": 50.36496350364963,
+        "triple": 61.55717761557177,
+        "sor+strength": 67.15328467153284,
+        "sor+performance": 56.2043795620438,
+        "strength+performance": 61.31386861313869
+      }
+    },
+    {
+      "id": "151",
+      "team": "East Carolina",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 87,
+        "strength": 89,
+        "performance": 96
+      },
+      "indices": {
+        "sor": 37.22627737226277,
+        "strength": 35.76642335766423,
+        "performance": 30.656934306569344,
+        "triple": 34.54987834549878,
+        "sor+strength": 36.496350364963504,
+        "sor+performance": 33.941605839416056,
+        "strength+performance": 33.21167883211679
+      }
+    },
+    {
+      "id": "152",
+      "team": "NC State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 96,
+        "strength": 82,
+        "performance": 72
+      },
+      "indices": {
+        "sor": 30.656934306569344,
+        "strength": 40.87591240875913,
+        "performance": 48.175182481751825,
+        "triple": 39.90267639902677,
+        "sor+strength": 35.76642335766424,
+        "sor+performance": 39.416058394160586,
+        "strength+performance": 44.52554744525548
+      }
+    },
+    {
+      "id": "153",
+      "team": "North Carolina",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 72,
+        "strength": 49,
+        "performance": 45
+      },
+      "indices": {
+        "sor": 48.175182481751825,
+        "strength": 64.96350364963503,
+        "performance": 67.88321167883211,
+        "triple": 60.34063260340633,
+        "sor+strength": 56.56934306569343,
+        "sor+performance": 58.029197080291965,
+        "strength+performance": 66.42335766423358
+      }
+    },
+    {
+      "id": "154",
+      "team": "Wake Forest",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 5,
+        "strength": 11,
+        "performance": 17
+      },
+      "indices": {
+        "sor": 97.08029197080292,
+        "strength": 92.7007299270073,
+        "performance": 88.32116788321167,
+        "triple": 92.70072992700729,
+        "sor+strength": 94.8905109489051,
+        "sor+performance": 92.7007299270073,
+        "strength+performance": 90.51094890510949
+      }
+    },
+    {
+      "id": "158",
+      "team": "Nebraska",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 35,
+        "strength": 21,
+        "performance": 23
+      },
+      "indices": {
+        "sor": 75.18248175182482,
+        "strength": 85.4014598540146,
+        "performance": 83.94160583941606,
+        "triple": 81.50851581508516,
+        "sor+strength": 80.2919708029197,
+        "sor+performance": 79.56204379562044,
+        "strength+performance": 84.67153284671534
+      }
+    },
+    {
+      "id": "16",
+      "team": "Sacramento State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 134,
+        "strength": 136,
+        "performance": 130
+      },
+      "indices": {
+        "sor": 2.9197080291970803,
+        "strength": 1.4598540145985401,
+        "performance": 5.839416058394161,
+        "triple": 3.40632603406326,
+        "sor+strength": 2.18978102189781,
+        "sor+performance": 4.37956204379562,
+        "strength+performance": 3.6496350364963503
+      }
+    },
+    {
+      "id": "164",
+      "team": "Rutgers",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 118,
+        "strength": 105,
+        "performance": 110
+      },
+      "indices": {
+        "sor": 14.598540145985401,
+        "strength": 24.087591240875913,
+        "performance": 20.437956204379564,
+        "triple": 19.708029197080293,
+        "sor+strength": 19.343065693430656,
+        "sor+performance": 17.51824817518248,
+        "strength+performance": 22.26277372262774
+      }
+    },
+    {
+      "id": "166",
+      "team": "New Mexico State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 133,
+        "strength": 130,
+        "performance": 115
+      },
+      "indices": {
+        "sor": 3.6496350364963503,
+        "strength": 5.839416058394161,
+        "performance": 16.78832116788321,
+        "triple": 8.75912408759124,
+        "sor+strength": 4.744525547445256,
+        "sor+performance": 10.21897810218978,
+        "strength+performance": 11.313868613138686
+      }
+    },
+    {
+      "id": "167",
+      "team": "New Mexico",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 15,
+        "strength": 33,
+        "performance": 40
+      },
+      "indices": {
+        "sor": 89.78102189781022,
+        "strength": 76.64233576642336,
+        "performance": 71.53284671532846,
+        "triple": 79.31873479318735,
+        "sor+strength": 83.21167883211679,
+        "sor+performance": 80.65693430656934,
+        "strength+performance": 74.08759124087591
+      }
+    },
+    {
+      "id": "183",
+      "team": "Syracuse",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 93,
+        "strength": 91,
+        "performance": 66
+      },
+      "indices": {
+        "sor": 32.846715328467155,
+        "strength": 34.306569343065696,
+        "performance": 52.55474452554745,
+        "triple": 39.90267639902677,
+        "sor+strength": 33.57664233576642,
+        "sor+performance": 42.7007299270073,
+        "strength+performance": 43.43065693430657
+      }
+    },
+    {
+      "id": "189",
+      "team": "Bowling Green",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 126,
+        "strength": 126,
+        "performance": 124
+      },
+      "indices": {
+        "sor": 8.75912408759124,
+        "strength": 8.75912408759124,
+        "performance": 10.218978102189782,
+        "triple": 9.245742092457421,
+        "sor+strength": 8.75912408759124,
+        "sor+performance": 9.489051094890511,
+        "strength+performance": 9.489051094890511
+      }
+    },
+    {
+      "id": "193",
+      "team": "Miami (OH)",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 56,
+        "strength": 81,
+        "performance": 112
+      },
+      "indices": {
+        "sor": 59.85401459854015,
+        "strength": 41.605839416058394,
+        "performance": 18.978102189781023,
+        "triple": 40.14598540145985,
+        "sor+strength": 50.72992700729927,
+        "sor+performance": 39.416058394160586,
+        "strength+performance": 30.291970802919707
+      }
+    },
+    {
+      "id": "194",
+      "team": "Ohio State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 24,
+        "strength": 6,
+        "performance": 3
+      },
+      "indices": {
+        "sor": 83.21167883211679,
+        "strength": 96.35036496350365,
+        "performance": 98.54014598540147,
+        "triple": 92.70072992700732,
+        "sor+strength": 89.78102189781022,
+        "sor+performance": 90.87591240875912,
+        "strength+performance": 97.44525547445255
+      }
+    },
+    {
+      "id": "195",
+      "team": "Ohio",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 69,
+        "strength": 92,
+        "performance": 84
+      },
+      "indices": {
+        "sor": 50.36496350364963,
+        "strength": 33.57664233576642,
+        "performance": 39.416058394160586,
+        "triple": 41.119221411192214,
+        "sor+strength": 41.97080291970803,
+        "sor+performance": 44.89051094890511,
+        "strength+performance": 36.496350364963504
+      }
+    },
+    {
+      "id": "197",
+      "team": "Oklahoma State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 27,
+        "strength": 35,
+        "performance": 14
+      },
+      "indices": {
+        "sor": 81.02189781021897,
+        "strength": 75.18248175182482,
+        "performance": 90.51094890510949,
+        "triple": 82.23844282238444,
+        "sor+strength": 78.1021897810219,
+        "sor+performance": 85.76642335766422,
+        "strength+performance": 82.84671532846716
+      }
+    },
+    {
+      "id": "2",
+      "team": "Auburn",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 19,
+        "strength": 19,
+        "performance": 21
+      },
+      "indices": {
+        "sor": 86.86131386861314,
+        "strength": 86.86131386861314,
+        "performance": 85.4014598540146,
+        "triple": 86.37469586374696,
+        "sor+strength": 86.86131386861314,
+        "sor+performance": 86.13138686131387,
+        "strength+performance": 86.13138686131387
+      }
+    },
+    {
+      "id": "2005",
+      "team": "Air Force",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 28,
+        "strength": 54,
+        "performance": 55
+      },
+      "indices": {
+        "sor": 80.2919708029197,
+        "strength": 61.31386861313869,
+        "performance": 60.583941605839414,
+        "triple": 67.39659367396594,
+        "sor+strength": 70.8029197080292,
+        "sor+performance": 70.43795620437956,
+        "strength+performance": 60.94890510948905
+      }
+    },
+    {
+      "id": "2006",
+      "team": "Akron",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 131,
+        "strength": 134,
+        "performance": 116
+      },
+      "indices": {
+        "sor": 5.109489051094891,
+        "strength": 2.9197080291970803,
+        "performance": 16.05839416058394,
+        "triple": 8.02919708029197,
+        "sor+strength": 4.014598540145986,
+        "sor+performance": 10.583941605839415,
+        "strength+performance": 9.48905109489051
+      }
+    },
+    {
+      "id": "201",
+      "team": "Oklahoma",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 17,
+        "strength": 25,
+        "performance": 12
+      },
+      "indices": {
+        "sor": 88.32116788321167,
+        "strength": 82.48175182481752,
+        "performance": 91.97080291970804,
+        "triple": 87.59124087591242,
+        "sor+strength": 85.4014598540146,
+        "sor+performance": 90.14598540145985,
+        "strength+performance": 87.22627737226279
+      }
+    },
+    {
+      "id": "202",
+      "team": "Tulsa",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 70,
+        "strength": 67,
+        "performance": 67
+      },
+      "indices": {
+        "sor": 49.63503649635037,
+        "strength": 51.824817518248175,
+        "performance": 51.824817518248175,
+        "triple": 51.09489051094891,
+        "sor+strength": 50.72992700729927,
+        "sor+performance": 50.72992700729927,
+        "strength+performance": 51.824817518248175
+      }
+    },
+    {
+      "id": "2026",
+      "team": "App State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 78,
+        "strength": 106,
+        "performance": 98
+      },
+      "indices": {
+        "sor": 43.7956204379562,
+        "strength": 23.357664233576642,
+        "performance": 29.197080291970803,
+        "triple": 32.11678832116788,
+        "sor+strength": 33.57664233576642,
+        "sor+performance": 36.496350364963504,
+        "strength+performance": 26.277372262773724
+      }
+    },
+    {
+      "id": "2032",
+      "team": "Arkansas State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 114,
+        "strength": 113,
+        "performance": 95
+      },
+      "indices": {
+        "sor": 17.51824817518248,
+        "strength": 18.248175182481752,
+        "performance": 31.386861313868614,
+        "triple": 22.38442822384428,
+        "sor+strength": 17.88321167883212,
+        "sor+performance": 24.45255474452555,
+        "strength+performance": 24.817518248175183
+      }
+    },
+    {
+      "id": "204",
+      "team": "Oregon State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 68,
+        "strength": 53,
+        "performance": 47
+      },
+      "indices": {
+        "sor": 51.09489051094891,
+        "strength": 62.043795620437955,
+        "performance": 66.42335766423358,
+        "triple": 59.85401459854015,
+        "sor+strength": 56.56934306569343,
+        "sor+performance": 58.759124087591246,
+        "strength+performance": 64.23357664233576
+      }
+    },
+    {
+      "id": "2050",
+      "team": "Ball State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 127,
+        "strength": 129,
+        "performance": 121
+      },
+      "indices": {
+        "sor": 8.02919708029197,
+        "strength": 6.569343065693431,
+        "performance": 12.408759124087592,
+        "triple": 9.002433090024331,
+        "sor+strength": 7.299270072992701,
+        "sor+performance": 10.21897810218978,
+        "strength+performance": 9.489051094890511
+      }
+    },
+    {
+      "id": "2084",
+      "team": "Buffalo",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 62,
+        "strength": 97,
+        "performance": 123
+      },
+      "indices": {
+        "sor": 55.47445255474452,
+        "strength": 29.927007299270073,
+        "performance": 10.94890510948905,
+        "triple": 32.11678832116788,
+        "sor+strength": 42.7007299270073,
+        "sor+performance": 33.21167883211679,
+        "strength+performance": 20.43795620437956
+      }
+    },
+    {
+      "id": "21",
+      "team": "San Diego State",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 84,
+        "strength": 94,
+        "performance": 125
+      },
+      "indices": {
+        "sor": 39.416058394160586,
+        "strength": 32.11678832116788,
+        "performance": 9.489051094890511,
+        "triple": 27.007299270072995,
+        "sor+strength": 35.76642335766424,
+        "sor+performance": 24.45255474452555,
+        "strength+performance": 20.802919708029197
+      }
+    },
+    {
+      "id": "2116",
+      "team": "UCF",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 60,
+        "strength": 63,
+        "performance": 65
+      },
+      "indices": {
+        "sor": 56.934306569343065,
+        "strength": 54.74452554744526,
+        "performance": 53.284671532846716,
+        "triple": 54.98783454987835,
+        "sor+strength": 55.839416058394164,
+        "sor+performance": 55.10948905109489,
+        "strength+performance": 54.01459854014598
+      }
+    },
+    {
+      "id": "2117",
+      "team": "Central Michigan",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 99,
+        "strength": 110,
+        "performance": 119
+      },
+      "indices": {
+        "sor": 28.467153284671532,
+        "strength": 20.437956204379564,
+        "performance": 13.86861313868613,
+        "triple": 20.924574209245744,
+        "sor+strength": 24.45255474452555,
+        "sor+performance": 21.16788321167883,
+        "strength+performance": 17.153284671532848
+      }
+    },
+    {
+      "id": "213",
+      "team": "Penn State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 43,
+        "strength": 34,
+        "performance": 53
+      },
+      "indices": {
+        "sor": 69.34306569343066,
+        "strength": 75.91240875912409,
+        "performance": 62.043795620437955,
+        "triple": 69.09975669099757,
+        "sor+strength": 72.62773722627738,
+        "sor+performance": 65.69343065693431,
+        "strength+performance": 68.97810218978103
+      }
+    },
+    {
+      "id": "2132",
+      "team": "Cincinnati",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 54,
+        "strength": 59,
+        "performance": 62
+      },
+      "indices": {
+        "sor": 61.31386861313869,
+        "strength": 57.66423357664234,
+        "performance": 55.47445255474452,
+        "triple": 58.15085158150851,
+        "sor+strength": 59.48905109489051,
+        "sor+performance": 58.394160583941606,
+        "strength+performance": 56.56934306569343
+      }
+    },
+    {
+      "id": "218",
+      "team": "Temple",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 128,
+        "strength": 116,
+        "performance": 126
+      },
+      "indices": {
+        "sor": 7.299270072992701,
+        "strength": 16.05839416058394,
+        "performance": 8.75912408759124,
+        "triple": 10.70559610705596,
+        "sor+strength": 11.678832116788321,
+        "sor+performance": 8.02919708029197,
+        "strength+performance": 12.408759124087592
+      }
+    },
+    {
+      "id": "2199",
+      "team": "Eastern Michigan",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 113,
+        "strength": 128,
+        "performance": 133
+      },
+      "indices": {
+        "sor": 18.248175182481752,
+        "strength": 7.299270072992701,
+        "performance": 3.6496350364963503,
+        "triple": 9.732360097323602,
+        "sor+strength": 12.773722627737227,
+        "sor+performance": 10.94890510948905,
+        "strength+performance": 5.474452554744525
+      }
+    },
+    {
+      "id": "221",
+      "team": "Pittsburgh",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 92,
+        "strength": 78,
+        "performance": 50
+      },
+      "indices": {
+        "sor": 33.57664233576642,
+        "strength": 43.7956204379562,
+        "performance": 64.23357664233576,
+        "triple": 47.201946472019465,
+        "sor+strength": 38.68613138686131,
+        "sor+performance": 48.90510948905109,
+        "strength+performance": 54.01459854014598
+      }
+    },
+    {
+      "id": "2226",
+      "team": "Florida Atlantic",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 58,
+        "strength": 86,
+        "performance": 64
+      },
+      "indices": {
+        "sor": 58.394160583941606,
+        "strength": 37.956204379562045,
+        "performance": 54.01459854014598,
+        "triple": 50.12165450121654,
+        "sor+strength": 48.175182481751825,
+        "sor+performance": 56.2043795620438,
+        "strength+performance": 45.98540145985402
+      }
+    },
+    {
+      "id": "2229",
+      "team": "Florida International",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 117,
+        "strength": 112,
+        "performance": 111
+      },
+      "indices": {
+        "sor": 15.328467153284672,
+        "strength": 18.978102189781023,
+        "performance": 19.708029197080293,
+        "triple": 18.004866180048662,
+        "sor+strength": 17.153284671532848,
+        "sor+performance": 17.51824817518248,
+        "strength+performance": 19.34306569343066
+      }
+    },
+    {
+      "id": "2247",
+      "team": "Georgia State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 107,
+        "strength": 98,
+        "performance": 83
+      },
+      "indices": {
+        "sor": 22.62773722627737,
+        "strength": 29.197080291970803,
+        "performance": 40.14598540145985,
+        "triple": 30.656934306569344,
+        "sor+strength": 25.912408759124087,
+        "sor+performance": 31.386861313868614,
+        "strength+performance": 34.67153284671533
+      }
+    },
+    {
+      "id": "228",
+      "team": "Clemson",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 46,
+        "strength": 57,
+        "performance": 77
+      },
+      "indices": {
+        "sor": 67.15328467153284,
+        "strength": 59.12408759124087,
+        "performance": 44.52554744525548,
+        "triple": 56.93430656934307,
+        "sor+strength": 63.13868613138686,
+        "sor+performance": 55.839416058394164,
+        "strength+performance": 51.824817518248175
+      }
+    },
+    {
+      "id": "2294",
+      "team": "Iowa",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 8,
+        "strength": 14,
+        "performance": 25
+      },
+      "indices": {
+        "sor": 94.8905109489051,
+        "strength": 90.51094890510949,
+        "performance": 82.48175182481752,
+        "triple": 89.29440389294405,
+        "sor+strength": 92.7007299270073,
+        "sor+performance": 88.68613138686132,
+        "strength+performance": 86.4963503649635
+      }
+    },
+    {
+      "id": "23",
+      "team": "San José State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 109,
+        "strength": 111,
+        "performance": 134
+      },
+      "indices": {
+        "sor": 21.16788321167883,
+        "strength": 19.708029197080293,
+        "performance": 2.9197080291970803,
+        "triple": 14.598540145985401,
+        "sor+strength": 20.43795620437956,
+        "sor+performance": 12.043795620437955,
+        "strength+performance": 11.313868613138688
+      }
+    },
+    {
+      "id": "2305",
+      "team": "Kansas",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 101,
+        "strength": 51,
+        "performance": 31
+      },
+      "indices": {
+        "sor": 27.00729927007299,
+        "strength": 63.503649635036496,
+        "performance": 78.10218978102189,
+        "triple": 56.20437956204379,
+        "sor+strength": 45.25547445255474,
+        "sor+performance": 52.55474452554744,
+        "strength+performance": 70.8029197080292
+      }
+    },
+    {
+      "id": "2306",
+      "team": "Kansas State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 106,
+        "strength": 76,
+        "performance": 29
+      },
+      "indices": {
+        "sor": 23.357664233576642,
+        "strength": 45.25547445255474,
+        "performance": 79.56204379562044,
+        "triple": 49.39172749391727,
+        "sor+strength": 34.30656934306569,
+        "sor+performance": 51.45985401459854,
+        "strength+performance": 62.408759124087595
+      }
+    },
+    {
+      "id": "2309",
+      "team": "Kent State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 130,
+        "strength": 131,
+        "performance": 136
+      },
+      "indices": {
+        "sor": 5.839416058394161,
+        "strength": 5.109489051094891,
+        "performance": 1.4598540145985401,
+        "triple": 4.13625304136253,
+        "sor+strength": 5.474452554744525,
+        "sor+performance": 3.6496350364963503,
+        "strength+performance": 3.2846715328467155
+      }
+    },
+    {
+      "id": "2335",
+      "team": "Liberty",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 49,
+        "strength": 48,
+        "performance": 30
+      },
+      "indices": {
+        "sor": 64.96350364963503,
+        "strength": 65.69343065693431,
+        "performance": 78.83211678832117,
+        "triple": 69.82968369829683,
+        "sor+strength": 65.32846715328466,
+        "sor+performance": 71.8978102189781,
+        "strength+performance": 72.26277372262774
+      }
+    },
+    {
+      "id": "2348",
+      "team": "Louisiana Tech",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 44,
+        "strength": 62,
+        "performance": 70
+      },
+      "indices": {
+        "sor": 68.61313868613139,
+        "strength": 55.47445255474452,
+        "performance": 49.63503649635037,
+        "triple": 57.907542579075425,
+        "sor+strength": 62.04379562043796,
+        "sor+performance": 59.12408759124088,
+        "strength+performance": 52.55474452554745
+      }
+    },
+    {
+      "id": "235",
+      "team": "Memphis",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 57,
+        "strength": 52,
+        "performance": 46
+      },
+      "indices": {
+        "sor": 59.12408759124087,
+        "strength": 62.77372262773723,
+        "performance": 67.15328467153284,
+        "triple": 63.017031630170315,
+        "sor+strength": 60.94890510948905,
+        "sor+performance": 63.13868613138686,
+        "strength+performance": 64.96350364963504
+      }
+    },
+    {
+      "id": "238",
+      "team": "Vanderbilt",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 86,
+        "strength": 69,
+        "performance": 79
+      },
+      "indices": {
+        "sor": 37.956204379562045,
+        "strength": 50.36496350364963,
+        "performance": 43.065693430656935,
+        "triple": 43.79562043795621,
+        "sor+strength": 44.160583941605836,
+        "sor+performance": 40.51094890510949,
+        "strength+performance": 46.715328467153284
+      }
+    },
+    {
+      "id": "239",
+      "team": "Baylor",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 59,
+        "strength": 30,
+        "performance": 33
+      },
+      "indices": {
+        "sor": 57.66423357664234,
+        "strength": 78.83211678832117,
+        "performance": 76.64233576642336,
+        "triple": 71.04622871046229,
+        "sor+strength": 68.24817518248176,
+        "sor+performance": 67.15328467153284,
+        "strength+performance": 77.73722627737226
+      }
+    },
+    {
+      "id": "2390",
+      "team": "Miami",
+      "games": 15,
+      "measuredGames": 15,
+      "componentRanks": {
+        "sor": 6,
+        "strength": 10,
+        "performance": 10
+      },
+      "indices": {
+        "sor": 96.35036496350365,
+        "strength": 93.43065693430657,
+        "performance": 93.43065693430657,
+        "triple": 94.40389294403893,
+        "sor+strength": 94.8905109489051,
+        "sor+performance": 94.8905109489051,
+        "strength+performance": 93.43065693430657
+      }
+    },
+    {
+      "id": "2393",
+      "team": "Middle Tennessee",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 103,
+        "strength": 121,
+        "performance": 128
+      },
+      "indices": {
+        "sor": 25.547445255474454,
+        "strength": 12.408759124087592,
+        "performance": 7.299270072992701,
+        "triple": 15.085158150851582,
+        "sor+strength": 18.978102189781023,
+        "sor+performance": 16.423357664233578,
+        "strength+performance": 9.854014598540147
+      }
+    },
+    {
+      "id": "24",
+      "team": "Stanford",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 42,
+        "strength": 85,
+        "performance": 103
+      },
+      "indices": {
+        "sor": 70.07299270072993,
+        "strength": 38.68613138686131,
+        "performance": 25.547445255474454,
+        "triple": 44.76885644768856,
+        "sor+strength": 54.379562043795616,
+        "sor+performance": 47.81021897810219,
+        "strength+performance": 32.11678832116788
+      }
+    },
+    {
+      "id": "242",
+      "team": "Rice",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 129,
+        "strength": 124,
+        "performance": 94
+      },
+      "indices": {
+        "sor": 6.569343065693431,
+        "strength": 10.218978102189782,
+        "performance": 32.11678832116788,
+        "triple": 16.30170316301703,
+        "sor+strength": 8.394160583941606,
+        "sor+performance": 19.343065693430656,
+        "strength+performance": 21.16788321167883
+      }
+    },
+    {
+      "id": "2426",
+      "team": "Navy",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 95,
+        "strength": 84,
+        "performance": 60
+      },
+      "indices": {
+        "sor": 31.386861313868614,
+        "strength": 39.416058394160586,
+        "performance": 56.934306569343065,
+        "triple": 42.579075425790755,
+        "sor+strength": 35.401459854014604,
+        "sor+performance": 44.160583941605836,
+        "strength+performance": 48.175182481751825
+      }
+    },
+    {
+      "id": "2429",
+      "team": "Charlotte",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 136,
+        "strength": 132,
+        "performance": 138
+      },
+      "indices": {
+        "sor": 1.4598540145985401,
+        "strength": 4.37956204379562,
+        "performance": 0,
+        "triple": 1.9464720194647203,
+        "sor+strength": 2.9197080291970803,
+        "sor+performance": 0.7299270072992701,
+        "strength+performance": 2.18978102189781
+      }
+    },
+    {
+      "id": "2433",
+      "team": "UL Monroe",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 132,
+        "strength": 135,
+        "performance": 118
+      },
+      "indices": {
+        "sor": 4.37956204379562,
+        "strength": 2.18978102189781,
+        "performance": 14.598540145985401,
+        "triple": 7.055961070559611,
+        "sor+strength": 3.2846715328467155,
+        "sor+performance": 9.489051094890511,
+        "strength+performance": 8.394160583941606
+      }
+    },
+    {
+      "id": "2439",
+      "team": "UNLV",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 41,
+        "strength": 72,
+        "performance": 90
+      },
+      "indices": {
+        "sor": 70.8029197080292,
+        "strength": 48.175182481751825,
+        "performance": 35.03649635036496,
+        "triple": 51.338199513381994,
+        "sor+strength": 59.48905109489051,
+        "sor+performance": 52.91970802919708,
+        "strength+performance": 41.605839416058394
+      }
+    },
+    {
+      "id": "2440",
+      "team": "Nevada",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 105,
+        "strength": 100,
+        "performance": 107
+      },
+      "indices": {
+        "sor": 24.087591240875913,
+        "strength": 27.73722627737226,
+        "performance": 22.62773722627737,
+        "triple": 24.81751824817518,
+        "sor+strength": 25.912408759124087,
+        "sor+performance": 23.357664233576642,
+        "strength+performance": 25.182481751824817
+      }
+    },
+    {
+      "id": "2449",
+      "team": "North Dakota State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 30,
+        "strength": 38,
+        "performance": 89
+      },
+      "indices": {
+        "sor": 78.83211678832117,
+        "strength": 72.99270072992701,
+        "performance": 35.76642335766423,
+        "triple": 62.530413625304135,
+        "sor+strength": 75.91240875912409,
+        "sor+performance": 57.2992700729927,
+        "strength+performance": 54.379562043795616
+      }
+    },
+    {
+      "id": "245",
+      "team": "Texas A&M",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 88,
+        "strength": 44,
+        "performance": 34
+      },
+      "indices": {
+        "sor": 36.496350364963504,
+        "strength": 68.61313868613139,
+        "performance": 75.91240875912409,
+        "triple": 60.340632603406334,
+        "sor+strength": 52.55474452554745,
+        "sor+performance": 56.2043795620438,
+        "strength+performance": 72.26277372262774
+      }
+    },
+    {
+      "id": "2459",
+      "team": "Northern Illinois",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 135,
+        "strength": 133,
+        "performance": 132
+      },
+      "indices": {
+        "sor": 2.18978102189781,
+        "strength": 3.6496350364963503,
+        "performance": 4.37956204379562,
+        "triple": 3.40632603406326,
+        "sor+strength": 2.9197080291970803,
+        "sor+performance": 3.2846715328467155,
+        "strength+performance": 4.014598540145985
+      }
+    },
+    {
+      "id": "248",
+      "team": "Houston",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 23,
+        "strength": 29,
+        "performance": 13
+      },
+      "indices": {
+        "sor": 83.94160583941606,
+        "strength": 79.56204379562044,
+        "performance": 91.24087591240875,
+        "triple": 84.9148418491484,
+        "sor+strength": 81.75182481751824,
+        "sor+performance": 87.5912408759124,
+        "strength+performance": 85.4014598540146
+      }
+    },
+    {
+      "id": "2483",
+      "team": "Oregon",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 14,
+        "strength": 8,
+        "performance": 20
+      },
+      "indices": {
+        "sor": 90.51094890510949,
+        "strength": 94.8905109489051,
+        "performance": 86.13138686131387,
+        "triple": 90.51094890510949,
+        "sor+strength": 92.7007299270073,
+        "sor+performance": 88.32116788321167,
+        "strength+performance": 90.51094890510949
+      }
+    },
+    {
+      "id": "249",
+      "team": "North Texas",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 36,
+        "strength": 46,
+        "performance": 59
+      },
+      "indices": {
+        "sor": 74.45255474452554,
+        "strength": 67.15328467153284,
+        "performance": 57.66423357664234,
+        "triple": 66.42335766423358,
+        "sor+strength": 70.8029197080292,
+        "sor+performance": 66.05839416058394,
+        "strength+performance": 62.408759124087595
+      }
+    },
+    {
+      "id": "25",
+      "team": "California",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 104,
+        "strength": 115,
+        "performance": 99
+      },
+      "indices": {
+        "sor": 24.817518248175183,
+        "strength": 16.78832116788321,
+        "performance": 28.467153284671532,
+        "triple": 23.357664233576642,
+        "sor+strength": 20.802919708029197,
+        "sor+performance": 26.642335766423358,
+        "strength+performance": 22.62773722627737
+      }
+    },
+    {
+      "id": "2509",
+      "team": "Purdue",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 100,
+        "strength": 88,
+        "performance": 85
+      },
+      "indices": {
+        "sor": 27.73722627737226,
+        "strength": 36.496350364963504,
+        "performance": 38.68613138686131,
+        "triple": 34.30656934306569,
+        "sor+strength": 32.11678832116788,
+        "sor+performance": 33.21167883211679,
+        "strength+performance": 37.591240875912405
+      }
+    },
+    {
+      "id": "251",
+      "team": "Texas",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 3,
+        "strength": 4,
+        "performance": 5
+      },
+      "indices": {
+        "sor": 98.54014598540147,
+        "strength": 97.81021897810218,
+        "performance": 97.08029197080292,
+        "triple": 97.81021897810218,
+        "sor+strength": 98.17518248175182,
+        "sor+performance": 97.8102189781022,
+        "strength+performance": 97.44525547445255
+      }
+    },
+    {
+      "id": "252",
+      "team": "BYU",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 7,
+        "strength": 16,
+        "performance": 16
+      },
+      "indices": {
+        "sor": 95.62043795620438,
+        "strength": 89.05109489051095,
+        "performance": 89.05109489051095,
+        "triple": 91.24087591240875,
+        "sor+strength": 92.33576642335767,
+        "sor+performance": 92.33576642335767,
+        "strength+performance": 89.05109489051095
+      }
+    },
+    {
+      "id": "2534",
+      "team": "Sam Houston",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 138,
+        "strength": 137,
+        "performance": 127
+      },
+      "indices": {
+        "sor": 0,
+        "strength": 0.7299270072992701,
+        "performance": 8.02919708029197,
+        "triple": 2.9197080291970803,
+        "sor+strength": 0.36496350364963503,
+        "sor+performance": 4.014598540145985,
+        "strength+performance": 4.37956204379562
+      }
+    },
+    {
+      "id": "254",
+      "team": "Utah",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 1,
+        "strength": 3,
+        "performance": 6
+      },
+      "indices": {
+        "sor": 100,
+        "strength": 98.54014598540147,
+        "performance": 96.35036496350365,
+        "triple": 98.29683698296837,
+        "sor+strength": 99.27007299270073,
+        "sor+performance": 98.17518248175182,
+        "strength+performance": 97.44525547445255
+      }
+    },
+    {
+      "id": "256",
+      "team": "James Madison",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 38,
+        "strength": 32,
+        "performance": 35
+      },
+      "indices": {
+        "sor": 72.99270072992701,
+        "strength": 77.37226277372262,
+        "performance": 75.18248175182482,
+        "triple": 75.18248175182481,
+        "sor+strength": 75.18248175182481,
+        "sor+performance": 74.08759124087592,
+        "strength+performance": 76.27737226277372
+      }
+    },
+    {
+      "id": "2567",
+      "team": "SMU",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 61,
+        "strength": 50,
+        "performance": 63
+      },
+      "indices": {
+        "sor": 56.2043795620438,
+        "strength": 64.23357664233576,
+        "performance": 54.74452554744526,
+        "triple": 58.394160583941606,
+        "sor+strength": 60.21897810218978,
+        "sor+performance": 55.47445255474453,
+        "strength+performance": 59.48905109489051
+      }
+    },
+    {
+      "id": "2572",
+      "team": "Southern Miss",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 120,
+        "strength": 120,
+        "performance": 117
+      },
+      "indices": {
+        "sor": 13.138686131386862,
+        "strength": 13.138686131386862,
+        "performance": 15.328467153284672,
+        "triple": 13.86861313868613,
+        "sor+strength": 13.138686131386862,
+        "sor+performance": 14.233576642335766,
+        "strength+performance": 14.233576642335766
+      }
+    },
+    {
+      "id": "2579",
+      "team": "South Carolina",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 47,
+        "strength": 42,
+        "performance": 32
+      },
+      "indices": {
+        "sor": 66.42335766423358,
+        "strength": 70.07299270072993,
+        "performance": 77.37226277372262,
+        "triple": 71.28953771289538,
+        "sor+strength": 68.24817518248176,
+        "sor+performance": 71.8978102189781,
+        "strength+performance": 73.72262773722628
+      }
+    },
+    {
+      "id": "258",
+      "team": "Virginia",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 76,
+        "strength": 47,
+        "performance": 49
+      },
+      "indices": {
+        "sor": 45.25547445255474,
+        "strength": 66.42335766423358,
+        "performance": 64.96350364963503,
+        "triple": 58.88077858880778,
+        "sor+strength": 55.839416058394164,
+        "sor+performance": 55.10948905109488,
+        "strength+performance": 65.69343065693431
+      }
+    },
+    {
+      "id": "259",
+      "team": "Virginia Tech",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 97,
+        "strength": 93,
+        "performance": 80
+      },
+      "indices": {
+        "sor": 29.927007299270073,
+        "strength": 32.846715328467155,
+        "performance": 42.33576642335766,
+        "triple": 35.03649635036496,
+        "sor+strength": 31.386861313868614,
+        "sor+performance": 36.13138686131387,
+        "strength+performance": 37.591240875912405
+      }
+    },
+    {
+      "id": "26",
+      "team": "UCLA",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 16,
+        "strength": 20,
+        "performance": 22
+      },
+      "indices": {
+        "sor": 89.05109489051095,
+        "strength": 86.13138686131387,
+        "performance": 84.67153284671532,
+        "triple": 86.61800486618004,
+        "sor+strength": 87.5912408759124,
+        "sor+performance": 86.86131386861314,
+        "strength+performance": 85.4014598540146
+      }
+    },
+    {
+      "id": "2623",
+      "team": "Missouri State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 125,
+        "strength": 127,
+        "performance": 131
+      },
+      "indices": {
+        "sor": 9.489051094890511,
+        "strength": 8.02919708029197,
+        "performance": 5.109489051094891,
+        "triple": 7.542579075425791,
+        "sor+strength": 8.75912408759124,
+        "sor+performance": 7.299270072992702,
+        "strength+performance": 6.569343065693431
+      }
+    },
+    {
+      "id": "2628",
+      "team": "TCU",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 85,
+        "strength": 43,
+        "performance": 37
+      },
+      "indices": {
+        "sor": 38.68613138686131,
+        "strength": 69.34306569343066,
+        "performance": 73.72262773722628,
+        "triple": 60.583941605839414,
+        "sor+strength": 54.01459854014598,
+        "sor+performance": 56.2043795620438,
+        "strength+performance": 71.53284671532847
+      }
+    },
+    {
+      "id": "2633",
+      "team": "Tennessee",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 12,
+        "strength": 7,
+        "performance": 9
+      },
+      "indices": {
+        "sor": 91.97080291970804,
+        "strength": 95.62043795620438,
+        "performance": 94.16058394160584,
+        "triple": 93.91727493917274,
+        "sor+strength": 93.79562043795622,
+        "sor+performance": 93.06569343065694,
+        "strength+performance": 94.8905109489051
+      }
+    },
+    {
+      "id": "2636",
+      "team": "UTSA",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 21,
+        "strength": 60,
+        "performance": 61
+      },
+      "indices": {
+        "sor": 85.4014598540146,
+        "strength": 56.934306569343065,
+        "performance": 56.2043795620438,
+        "triple": 66.18004866180048,
+        "sor+strength": 71.16788321167883,
+        "sor+performance": 70.80291970802921,
+        "strength+performance": 56.56934306569343
+      }
+    },
+    {
+      "id": "2638",
+      "team": "UTEP",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 137,
+        "strength": 138,
+        "performance": 137
+      },
+      "indices": {
+        "sor": 0.7299270072992701,
+        "strength": 0,
+        "performance": 0.7299270072992701,
+        "triple": 0.48661800486618007,
+        "sor+strength": 0.36496350364963503,
+        "sor+performance": 0.7299270072992701,
+        "strength+performance": 0.36496350364963503
+      }
+    },
+    {
+      "id": "264",
+      "team": "Washington",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 26,
+        "strength": 31,
+        "performance": 42
+      },
+      "indices": {
+        "sor": 81.75182481751825,
+        "strength": 78.10218978102189,
+        "performance": 70.07299270072993,
+        "triple": 76.64233576642336,
+        "sor+strength": 79.92700729927007,
+        "sor+performance": 75.91240875912409,
+        "strength+performance": 74.08759124087591
+      }
+    },
+    {
+      "id": "2641",
+      "team": "Texas Tech",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 9,
+        "strength": 9,
+        "performance": 19
+      },
+      "indices": {
+        "sor": 94.16058394160584,
+        "strength": 94.16058394160584,
+        "performance": 86.86131386861314,
+        "triple": 91.72749391727494,
+        "sor+strength": 94.16058394160584,
+        "sor+performance": 90.51094890510949,
+        "strength+performance": 90.51094890510949
+      }
+    },
+    {
+      "id": "2649",
+      "team": "Toledo",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 40,
+        "strength": 64,
+        "performance": 68
+      },
+      "indices": {
+        "sor": 71.53284671532846,
+        "strength": 54.01459854014598,
+        "performance": 51.09489051094891,
+        "triple": 58.88077858880778,
+        "sor+strength": 62.77372262773722,
+        "sor+performance": 61.31386861313868,
+        "strength+performance": 52.55474452554745
+      }
+    },
+    {
+      "id": "265",
+      "team": "Washington State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 119,
+        "strength": 96,
+        "performance": 78
+      },
+      "indices": {
+        "sor": 13.86861313868613,
+        "strength": 30.656934306569344,
+        "performance": 43.7956204379562,
+        "triple": 29.44038929440389,
+        "sor+strength": 22.26277372262774,
+        "sor+performance": 28.832116788321166,
+        "strength+performance": 37.22627737226277
+      }
+    },
+    {
+      "id": "2653",
+      "team": "Troy",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 122,
+        "strength": 125,
+        "performance": 114
+      },
+      "indices": {
+        "sor": 11.678832116788321,
+        "strength": 9.489051094890511,
+        "performance": 17.51824817518248,
+        "triple": 12.895377128953774,
+        "sor+strength": 10.583941605839417,
+        "sor+performance": 14.598540145985401,
+        "strength+performance": 13.503649635036496
+      }
+    },
+    {
+      "id": "2655",
+      "team": "Tulane",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 90,
+        "strength": 104,
+        "performance": 120
+      },
+      "indices": {
+        "sor": 35.03649635036496,
+        "strength": 24.817518248175183,
+        "performance": 13.138686131386862,
+        "triple": 24.330900243309003,
+        "sor+strength": 29.927007299270073,
+        "sor+performance": 24.087591240875913,
+        "strength+performance": 18.978102189781023
+      }
+    },
+    {
+      "id": "2711",
+      "team": "Western Michigan",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 63,
+        "strength": 80,
+        "performance": 104
+      },
+      "indices": {
+        "sor": 54.74452554744526,
+        "strength": 42.33576642335766,
+        "performance": 24.817518248175183,
+        "triple": 40.632603406326034,
+        "sor+strength": 48.54014598540146,
+        "sor+performance": 39.78102189781022,
+        "strength+performance": 33.57664233576642
+      }
+    },
+    {
+      "id": "275",
+      "team": "Wisconsin",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 33,
+        "strength": 28,
+        "performance": 39
+      },
+      "indices": {
+        "sor": 76.64233576642336,
+        "strength": 80.2919708029197,
+        "performance": 72.26277372262774,
+        "triple": 76.39902676399026,
+        "sor+strength": 78.46715328467153,
+        "sor+performance": 74.45255474452554,
+        "strength+performance": 76.27737226277372
+      }
+    },
+    {
+      "id": "2751",
+      "team": "Wyoming",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 67,
+        "strength": 99,
+        "performance": 105
+      },
+      "indices": {
+        "sor": 51.824817518248175,
+        "strength": 28.467153284671532,
+        "performance": 24.087591240875913,
+        "triple": 34.79318734793187,
+        "sor+strength": 40.14598540145985,
+        "sor+performance": 37.956204379562045,
+        "strength+performance": 26.277372262773724
+      }
+    },
+    {
+      "id": "276",
+      "team": "Marshall",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 77,
+        "strength": 109,
+        "performance": 106
+      },
+      "indices": {
+        "sor": 44.52554744525548,
+        "strength": 21.16788321167883,
+        "performance": 23.357664233576642,
+        "triple": 29.683698296836983,
+        "sor+strength": 32.846715328467155,
+        "sor+performance": 33.941605839416056,
+        "strength+performance": 22.262773722627735
+      }
+    },
+    {
+      "id": "277",
+      "team": "West Virginia",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 80,
+        "strength": 75,
+        "performance": 75
+      },
+      "indices": {
+        "sor": 42.33576642335766,
+        "strength": 45.98540145985402,
+        "performance": 45.98540145985402,
+        "triple": 44.76885644768856,
+        "sor+strength": 44.160583941605836,
+        "sor+performance": 44.160583941605836,
+        "strength+performance": 45.98540145985402
+      }
+    },
+    {
+      "id": "278",
+      "team": "Fresno State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 74,
+        "strength": 65,
+        "performance": 102
+      },
+      "indices": {
+        "sor": 46.715328467153284,
+        "strength": 53.284671532846716,
+        "performance": 26.277372262773724,
+        "triple": 42.092457420924575,
+        "sor+strength": 50,
+        "sor+performance": 36.496350364963504,
+        "strength+performance": 39.78102189781022
+      }
+    },
+    {
+      "id": "290",
+      "team": "Georgia Southern",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 34,
+        "strength": 41,
+        "performance": 36
+      },
+      "indices": {
+        "sor": 75.91240875912409,
+        "strength": 70.8029197080292,
+        "performance": 74.45255474452554,
+        "triple": 73.72262773722628,
+        "sor+strength": 73.35766423357664,
+        "sor+performance": 75.18248175182481,
+        "strength+performance": 72.62773722627736
+      }
+    },
+    {
+      "id": "295",
+      "team": "Old Dominion",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 124,
+        "strength": 118,
+        "performance": 109
+      },
+      "indices": {
+        "sor": 10.218978102189782,
+        "strength": 14.598540145985401,
+        "performance": 21.16788321167883,
+        "triple": 15.328467153284672,
+        "sor+strength": 12.408759124087592,
+        "sor+performance": 15.693430656934307,
+        "strength+performance": 17.883211678832115
+      }
+    },
+    {
+      "id": "30",
+      "team": "USC",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 18,
+        "strength": 18,
+        "performance": 11
+      },
+      "indices": {
+        "sor": 87.5912408759124,
+        "strength": 87.5912408759124,
+        "performance": 92.7007299270073,
+        "triple": 89.29440389294405,
+        "sor+strength": 87.5912408759124,
+        "sor+performance": 90.14598540145985,
+        "strength+performance": 90.14598540145985
+      }
+    },
+    {
+      "id": "309",
+      "team": "Louisiana",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 45,
+        "strength": 71,
+        "performance": 71
+      },
+      "indices": {
+        "sor": 67.88321167883211,
+        "strength": 48.90510948905109,
+        "performance": 48.90510948905109,
+        "triple": 55.23114355231143,
+        "sor+strength": 58.3941605839416,
+        "sor+performance": 58.3941605839416,
+        "strength+performance": 48.90510948905109
+      }
+    },
+    {
+      "id": "324",
+      "team": "Coastal Carolina",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 116,
+        "strength": 114,
+        "performance": 122
+      },
+      "indices": {
+        "sor": 16.05839416058394,
+        "strength": 17.51824817518248,
+        "performance": 11.678832116788321,
+        "triple": 15.085158150851582,
+        "sor+strength": 16.78832116788321,
+        "sor+performance": 13.86861313868613,
+        "strength+performance": 14.598540145985401
+      }
+    },
+    {
+      "id": "326",
+      "team": "Texas State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 48,
+        "strength": 36,
+        "performance": 28
+      },
+      "indices": {
+        "sor": 65.69343065693431,
+        "strength": 74.45255474452554,
+        "performance": 80.2919708029197,
+        "triple": 73.47931873479318,
+        "sor+strength": 70.07299270072993,
+        "sor+performance": 72.99270072992701,
+        "strength+performance": 77.37226277372262
+      }
+    },
+    {
+      "id": "328",
+      "team": "Utah State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 91,
+        "strength": 87,
+        "performance": 86
+      },
+      "indices": {
+        "sor": 34.306569343065696,
+        "strength": 37.22627737226277,
+        "performance": 37.956204379562045,
+        "triple": 36.49635036496351,
+        "sor+strength": 35.76642335766424,
+        "sor+performance": 36.13138686131387,
+        "strength+performance": 37.591240875912405
+      }
+    },
+    {
+      "id": "333",
+      "team": "Alabama",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 11,
+        "strength": 5,
+        "performance": 7
+      },
+      "indices": {
+        "sor": 92.7007299270073,
+        "strength": 97.08029197080292,
+        "performance": 95.62043795620438,
+        "triple": 95.1338199513382,
+        "sor+strength": 94.8905109489051,
+        "sor+performance": 94.16058394160584,
+        "strength+performance": 96.35036496350365
+      }
+    },
+    {
+      "id": "338",
+      "team": "Kennesaw State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 111,
+        "strength": 101,
+        "performance": 97
+      },
+      "indices": {
+        "sor": 19.708029197080293,
+        "strength": 27.00729927007299,
+        "performance": 29.927007299270073,
+        "triple": 25.547445255474454,
+        "sor+strength": 23.357664233576642,
+        "sor+performance": 24.817518248175183,
+        "strength+performance": 28.467153284671532
+      }
+    },
+    {
+      "id": "344",
+      "team": "Mississippi State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 66,
+        "strength": 70,
+        "performance": 48
+      },
+      "indices": {
+        "sor": 52.55474452554745,
+        "strength": 49.63503649635037,
+        "performance": 65.69343065693431,
+        "triple": 55.96107055961071,
+        "sor+strength": 51.09489051094891,
+        "sor+performance": 59.12408759124088,
+        "strength+performance": 57.66423357664234
+      }
+    },
+    {
+      "id": "349",
+      "team": "Army",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 64,
+        "strength": 61,
+        "performance": 76
+      },
+      "indices": {
+        "sor": 54.01459854014598,
+        "strength": 56.2043795620438,
+        "performance": 45.25547445255474,
+        "triple": 51.824817518248175,
+        "sor+strength": 55.10948905109489,
+        "sor+performance": 49.63503649635037,
+        "strength+performance": 50.72992700729927
+      }
+    },
+    {
+      "id": "356",
+      "team": "Illinois",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 51,
+        "strength": 40,
+        "performance": 57
+      },
+      "indices": {
+        "sor": 63.503649635036496,
+        "strength": 71.53284671532846,
+        "performance": 59.12408759124087,
+        "triple": 64.72019464720195,
+        "sor+strength": 67.51824817518248,
+        "sor+performance": 61.31386861313868,
+        "strength+performance": 65.32846715328466
+      }
+    },
+    {
+      "id": "36",
+      "team": "Colorado State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 115,
+        "strength": 123,
+        "performance": 135
+      },
+      "indices": {
+        "sor": 16.78832116788321,
+        "strength": 10.94890510948905,
+        "performance": 2.18978102189781,
+        "triple": 9.975669099756692,
+        "sor+strength": 13.86861313868613,
+        "sor+performance": 9.489051094890511,
+        "strength+performance": 6.56934306569343
+      }
+    },
+    {
+      "id": "38",
+      "team": "Colorado",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 73,
+        "strength": 74,
+        "performance": 44
+      },
+      "indices": {
+        "sor": 47.44525547445255,
+        "strength": 46.715328467153284,
+        "performance": 68.61313868613139,
+        "triple": 54.25790754257908,
+        "sor+strength": 47.08029197080292,
+        "sor+performance": 58.02919708029197,
+        "strength+performance": 57.66423357664234
+      }
+    },
+    {
+      "id": "41",
+      "team": "UConn",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 71,
+        "strength": 56,
+        "performance": 88
+      },
+      "indices": {
+        "sor": 48.90510948905109,
+        "strength": 59.85401459854015,
+        "performance": 36.496350364963504,
+        "triple": 48.418491484184905,
+        "sor+strength": 54.379562043795616,
+        "sor+performance": 42.7007299270073,
+        "strength+performance": 48.175182481751825
+      }
+    },
+    {
+      "id": "48",
+      "team": "Delaware",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 108,
+        "strength": 107,
+        "performance": 93
+      },
+      "indices": {
+        "sor": 21.8978102189781,
+        "strength": 22.62773722627737,
+        "performance": 32.846715328467155,
+        "triple": 25.79075425790754,
+        "sor+strength": 22.262773722627735,
+        "sor+performance": 27.37226277372263,
+        "strength+performance": 27.737226277372265
+      }
+    },
+    {
+      "id": "5",
+      "team": "UAB",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 89,
+        "strength": 108,
+        "performance": 92
+      },
+      "indices": {
+        "sor": 35.76642335766423,
+        "strength": 21.8978102189781,
+        "performance": 33.57664233576642,
+        "triple": 30.41362530413625,
+        "sor+strength": 28.832116788321166,
+        "sor+performance": 34.67153284671532,
+        "strength+performance": 27.73722627737226
+      }
+    },
+    {
+      "id": "52",
+      "team": "Florida State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 94,
+        "strength": 68,
+        "performance": 52
+      },
+      "indices": {
+        "sor": 32.11678832116788,
+        "strength": 51.09489051094891,
+        "performance": 62.77372262773723,
+        "triple": 48.661800486618006,
+        "sor+strength": 41.605839416058394,
+        "sor+performance": 47.44525547445255,
+        "strength+performance": 56.934306569343065
+      }
+    },
+    {
+      "id": "55",
+      "team": "Jacksonville State",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 50,
+        "strength": 77,
+        "performance": 73
+      },
+      "indices": {
+        "sor": 64.23357664233576,
+        "strength": 44.52554744525548,
+        "performance": 47.44525547445255,
+        "triple": 52.06812652068126,
+        "sor+strength": 54.379562043795616,
+        "sor+performance": 55.83941605839416,
+        "strength+performance": 45.98540145985402
+      }
+    },
+    {
+      "id": "57",
+      "team": "Florida",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 25,
+        "strength": 27,
+        "performance": 24
+      },
+      "indices": {
+        "sor": 82.48175182481752,
+        "strength": 81.02189781021897,
+        "performance": 83.21167883211679,
+        "triple": 82.23844282238441,
+        "sor+strength": 81.75182481751824,
+        "sor+performance": 82.84671532846716,
+        "strength+performance": 82.11678832116789
+      }
+    },
+    {
+      "id": "58",
+      "team": "South Florida",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 82,
+        "strength": 73,
+        "performance": 91
+      },
+      "indices": {
+        "sor": 40.87591240875913,
+        "strength": 47.44525547445255,
+        "performance": 34.306569343065696,
+        "triple": 40.87591240875912,
+        "sor+strength": 44.160583941605836,
+        "sor+performance": 37.59124087591241,
+        "strength+performance": 40.87591240875912
+      }
+    },
+    {
+      "id": "59",
+      "team": "Georgia Tech",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 110,
+        "strength": 95,
+        "performance": 87
+      },
+      "indices": {
+        "sor": 20.437956204379564,
+        "strength": 31.386861313868614,
+        "performance": 37.22627737226277,
+        "triple": 29.683698296836983,
+        "sor+strength": 25.91240875912409,
+        "sor+performance": 28.832116788321166,
+        "strength+performance": 34.30656934306569
+      }
+    },
+    {
+      "id": "6",
+      "team": "South Alabama",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 83,
+        "strength": 102,
+        "performance": 129
+      },
+      "indices": {
+        "sor": 40.14598540145985,
+        "strength": 26.277372262773724,
+        "performance": 6.569343065693431,
+        "triple": 24.330900243309003,
+        "sor+strength": 33.21167883211679,
+        "sor+performance": 23.357664233576642,
+        "strength+performance": 16.423357664233578
+      }
+    },
+    {
+      "id": "61",
+      "team": "Georgia",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 2,
+        "strength": 1,
+        "performance": 1
+      },
+      "indices": {
+        "sor": 99.27007299270073,
+        "strength": 100,
+        "performance": 100,
+        "triple": 99.75669099756692,
+        "sor+strength": 99.63503649635037,
+        "sor+performance": 99.63503649635037,
+        "strength+performance": 100
+      }
+    },
+    {
+      "id": "62",
+      "team": "Hawai'i",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 121,
+        "strength": 117,
+        "performance": 108
+      },
+      "indices": {
+        "sor": 12.408759124087592,
+        "strength": 15.328467153284672,
+        "performance": 21.8978102189781,
+        "triple": 16.54501216545012,
+        "sor+strength": 13.868613138686133,
+        "sor+performance": 17.153284671532845,
+        "strength+performance": 18.613138686131386
+      }
+    },
+    {
+      "id": "66",
+      "team": "Iowa State",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 55,
+        "strength": 45,
+        "performance": 81
+      },
+      "indices": {
+        "sor": 60.583941605839414,
+        "strength": 67.88321167883211,
+        "performance": 41.605839416058394,
+        "triple": 56.69099756690997,
+        "sor+strength": 64.23357664233576,
+        "sor+performance": 51.0948905109489,
+        "strength+performance": 54.74452554744525
+      }
+    },
+    {
+      "id": "68",
+      "team": "Boise State",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 22,
+        "strength": 26,
+        "performance": 38
+      },
+      "indices": {
+        "sor": 84.67153284671532,
+        "strength": 81.75182481751825,
+        "performance": 72.99270072992701,
+        "triple": 79.80535279805353,
+        "sor+strength": 83.21167883211679,
+        "sor+performance": 78.83211678832117,
+        "strength+performance": 77.37226277372264
+      }
+    },
+    {
+      "id": "77",
+      "team": "Northwestern",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 37,
+        "strength": 24,
+        "performance": 54
+      },
+      "indices": {
+        "sor": 73.72262773722628,
+        "strength": 83.21167883211679,
+        "performance": 61.31386861313869,
+        "triple": 72.74939172749392,
+        "sor+strength": 78.46715328467153,
+        "sor+performance": 67.51824817518248,
+        "strength+performance": 72.26277372262774
+      }
+    },
+    {
+      "id": "8",
+      "team": "Arkansas",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 79,
+        "strength": 58,
+        "performance": 58
+      },
+      "indices": {
+        "sor": 43.065693430656935,
+        "strength": 58.394160583941606,
+        "performance": 58.394160583941606,
+        "triple": 53.284671532846716,
+        "sor+strength": 50.72992700729927,
+        "sor+performance": 50.72992700729927,
+        "strength+performance": 58.394160583941606
+      }
+    },
+    {
+      "id": "84",
+      "team": "Indiana",
+      "games": 14,
+      "measuredGames": 14,
+      "componentRanks": {
+        "sor": 10,
+        "strength": 12,
+        "performance": 18
+      },
+      "indices": {
+        "sor": 93.43065693430657,
+        "strength": 91.97080291970804,
+        "performance": 87.5912408759124,
+        "triple": 90.99756690997567,
+        "sor+strength": 92.7007299270073,
+        "sor+performance": 90.51094890510949,
+        "strength+performance": 89.78102189781022
+      }
+    },
+    {
+      "id": "87",
+      "team": "Notre Dame",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 4,
+        "strength": 2,
+        "performance": 2
+      },
+      "indices": {
+        "sor": 97.81021897810218,
+        "strength": 99.27007299270073,
+        "performance": 99.27007299270073,
+        "triple": 98.78345498783456,
+        "sor+strength": 98.54014598540147,
+        "sor+performance": 98.54014598540147,
+        "strength+performance": 99.27007299270073
+      }
+    },
+    {
+      "id": "9",
+      "team": "Arizona State",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 75,
+        "strength": 66,
+        "performance": 41
+      },
+      "indices": {
+        "sor": 45.98540145985402,
+        "strength": 52.55474452554745,
+        "performance": 70.8029197080292,
+        "triple": 56.44768856447689,
+        "sor+strength": 49.27007299270073,
+        "sor+performance": 58.394160583941606,
+        "strength+performance": 61.67883211678832
+      }
+    },
+    {
+      "id": "96",
+      "team": "Kentucky",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 29,
+        "strength": 37,
+        "performance": 27
+      },
+      "indices": {
+        "sor": 79.56204379562044,
+        "strength": 73.72262773722628,
+        "performance": 81.02189781021897,
+        "triple": 78.10218978102189,
+        "sor+strength": 76.64233576642336,
+        "sor+performance": 80.2919708029197,
+        "strength+performance": 77.37226277372262
+      }
+    },
+    {
+      "id": "97",
+      "team": "Louisville",
+      "games": 13,
+      "measuredGames": 13,
+      "componentRanks": {
+        "sor": 39,
+        "strength": 22,
+        "performance": 15
+      },
+      "indices": {
+        "sor": 72.26277372262774,
+        "strength": 84.67153284671532,
+        "performance": 89.78102189781022,
+        "triple": 82.23844282238441,
+        "sor+strength": 78.46715328467153,
+        "sor+performance": 81.02189781021897,
+        "strength+performance": 87.22627737226277
+      }
+    },
+    {
+      "id": "98",
+      "team": "Western Kentucky",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 123,
+        "strength": 119,
+        "performance": 100
+      },
+      "indices": {
+        "sor": 10.94890510948905,
+        "strength": 13.86861313868613,
+        "performance": 27.73722627737226,
+        "triple": 17.51824817518248,
+        "sor+strength": 12.408759124087592,
+        "sor+performance": 19.343065693430656,
+        "strength+performance": 20.802919708029197
+      }
+    },
+    {
+      "id": "99",
+      "team": "LSU",
+      "games": 12,
+      "measuredGames": 12,
+      "componentRanks": {
+        "sor": 31,
+        "strength": 13,
+        "performance": 4
+      },
+      "indices": {
+        "sor": 78.10218978102189,
+        "strength": 91.24087591240875,
+        "performance": 97.81021897810218,
+        "triple": 89.05109489051095,
+        "sor+strength": 84.67153284671532,
+        "sor+performance": 87.95620437956204,
+        "strength+performance": 94.52554744525547
+      }
+    }
+  ],
+  "forecasts": [
+    {
+      "season": 2026,
+      "gameId": "401874321",
+      "home": "154",
+      "away": "251",
+      "kickoff": "2027-01-02T21:00:00.000Z",
+      "neutral": true,
+      "asOf": "2027-01-02T19:37:04.970Z",
+      "forecastCapturedAt": "2027-01-02T19:37:23.458Z",
+      "primaryEligible": true,
+      "homeGames": 13,
+      "awayGames": 14,
+      "homeMeasuredGames": 13,
+      "awayMeasuredGames": 14,
+      "models": {
+        "sor": {
+          "indexDifference": -1.4598540145985481,
+          "homeWinProbability": 0.489750104145472,
+          "pick": "away"
+        },
+        "strength": {
+          "indexDifference": -5.109489051094883,
+          "homeWinProbability": 0.4514952766018153,
+          "pick": "away"
+        },
+        "performance": {
+          "indexDifference": -8.759124087591246,
+          "homeWinProbability": 0.42592314182746677,
+          "pick": "away"
+        },
+        "triple": {
+          "indexDifference": -5.109489051094897,
+          "homeWinProbability": 0.44926148183246795,
+          "pick": "away"
+        },
+        "sor+strength": {
+          "indexDifference": -3.2846715328467155,
+          "homeWinProbability": 0.47084375256063743,
+          "pick": "away"
+        },
+        "sor+performance": {
+          "indexDifference": -5.109489051094897,
+          "homeWinProbability": 0.45201312827285944,
+          "pick": "away"
+        },
+        "strength+performance": {
+          "indexDifference": -6.9343065693430646,
+          "homeWinProbability": 0.4297737451204743,
+          "pick": "away"
+        }
+      }
+    },
+    {
+      "season": 2026,
+      "gameId": "401874395",
+      "home": "99",
+      "away": "66",
+      "kickoff": "2027-01-03T00:30:00.000Z",
+      "neutral": true,
+      "asOf": "2027-01-02T19:37:04.970Z",
+      "forecastCapturedAt": "2027-01-02T19:37:23.458Z",
+      "primaryEligible": true,
+      "homeGames": 12,
+      "awayGames": 12,
+      "homeMeasuredGames": 12,
+      "awayMeasuredGames": 12,
+      "models": {
+        "sor": {
+          "indexDifference": 17.518248175182478,
+          "homeWinProbability": 0.6205925225562019,
+          "pick": "home"
+        },
+        "strength": {
+          "indexDifference": 23.357664233576642,
+          "homeWinProbability": 0.7088368496473808,
+          "pick": "home"
+        },
+        "performance": {
+          "indexDifference": 56.20437956204379,
+          "homeWinProbability": 0.8716249389898388,
+          "pick": "home"
+        },
+        "triple": {
+          "indexDifference": 32.36009732360098,
+          "homeWinProbability": 0.7841159330250416,
+          "pick": "home"
+        },
+        "sor+strength": {
+          "indexDifference": 20.43795620437956,
+          "homeWinProbability": 0.6740347289848868,
+          "pick": "home"
+        },
+        "sor+performance": {
+          "indexDifference": 36.86131386861314,
+          "homeWinProbability": 0.8004388340019865,
+          "pick": "home"
+        },
+        "strength+performance": {
+          "indexDifference": 39.78102189781022,
+          "homeWinProbability": 0.835102671767881,
+          "pick": "home"
+        }
+      }
+    },
+    {
+      "season": 2026,
+      "gameId": "401874433",
+      "home": "2348",
+      "away": "235",
+      "kickoff": "2027-01-02T21:00:00.000Z",
+      "neutral": true,
+      "asOf": "2027-01-02T19:37:04.970Z",
+      "forecastCapturedAt": "2027-01-02T19:37:23.458Z",
+      "primaryEligible": true,
+      "homeGames": 13,
+      "awayGames": 12,
+      "homeMeasuredGames": 13,
+      "awayMeasuredGames": 12,
+      "models": {
+        "sor": {
+          "indexDifference": 9.48905109489052,
+          "homeWinProbability": 0.566241965353158,
+          "pick": "home"
+        },
+        "strength": {
+          "indexDifference": -7.299270072992705,
+          "homeWinProbability": 0.43093331757539044,
+          "pick": "away"
+        },
+        "performance": {
+          "indexDifference": -17.518248175182478,
+          "homeWinProbability": 0.35502834248263415,
+          "pick": "away"
+        },
+        "triple": {
+          "indexDifference": -5.10948905109489,
+          "homeWinProbability": 0.44926148183246795,
+          "pick": "away"
+        },
+        "sor+strength": {
+          "indexDifference": 1.0948905109489147,
+          "homeWinProbability": 0.5097285594256368,
+          "pick": "home"
+        },
+        "sor+performance": {
+          "indexDifference": -4.0145985401459825,
+          "homeWinProbability": 0.4622515874649729,
+          "pick": "away"
+        },
+        "strength+performance": {
+          "indexDifference": -12.408759124087595,
+          "homeWinProbability": 0.37612764709608076,
+          "pick": "away"
+        }
+      }
+    },
+    {
+      "season": 2026,
+      "gameId": "401923399",
+      "home": "2449",
+      "away": "195",
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "neutral": true,
+      "asOf": "2027-01-02T19:37:04.970Z",
+      "forecastCapturedAt": "2027-01-02T19:37:23.458Z",
+      "primaryEligible": true,
+      "homeGames": 13,
+      "awayGames": 12,
+      "homeMeasuredGames": 13,
+      "awayMeasuredGames": 12,
+      "models": {
+        "sor": {
+          "indexDifference": 28.46715328467154,
+          "homeWinProbability": 0.6898897447175822,
+          "pick": "home"
+        },
+        "strength": {
+          "indexDifference": 39.416058394160586,
+          "homeWinProbability": 0.8177889980791252,
+          "pick": "home"
+        },
+        "performance": {
+          "indexDifference": -3.649635036496356,
+          "homeWinProbability": 0.4689458169343568,
+          "pick": "away"
+        },
+        "triple": {
+          "indexDifference": 21.41119221411192,
+          "homeWinProbability": 0.701282325500611,
+          "pick": "home"
+        },
+        "sor+strength": {
+          "indexDifference": 33.94160583941606,
+          "homeWinProbability": 0.7696779503038029,
+          "pick": "home"
+        },
+        "sor+performance": {
+          "indexDifference": 12.408759124087588,
+          "homeWinProbability": 0.6148149356709381,
+          "pick": "home"
+        },
+        "strength+performance": {
+          "indexDifference": 17.88321167883211,
+          "homeWinProbability": 0.6746428855646717,
+          "pick": "home"
+        }
+      }
+    }
+  ],
+  "forecastSelection": {
+    "forecastHorizonDays": 7,
+    "horizonEnd": "2027-01-09T19:37:23.458Z",
+    "unfinishedFutureSourceGames": 5,
+    "eligibleFbsFbsGames": 4,
+    "primaryEligibleGames": 4,
+    "excludedSubdivision": 1,
+    "excludedUnmeasured": 0,
+    "rule": "Unfinished source FBS-FBS fixtures strictly after actual capture and within seven days; both teams measured in the common population. Available source schedule only; no claim of complete schedule coverage."
+  },
+  "interpretation": "Experimental prospective comparison, with no public ranking replacement. Captured time is local write evidence, not a claim of earlier public registration. Fixed model indices are not win probabilities; separately frozen older-only mappings supply probability forecasts. Repeated captures are checkpoints, not independent games.",
+  "resultSha256": "960daeb1eebc549004e148dfbd3885862bb4d5b0f920ec70408cdeae21f7d88a",
+  "recordedAt": "2027-01-02T19:37:23.458Z",
+  "runtime": "v24.24.0"
+}
